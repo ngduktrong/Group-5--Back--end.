@@ -9,13 +9,17 @@ from fastapi.testclient import TestClient
 from app.db.base import Base
 from app.db.session import get_db
 from app.main import app
+from app.core.config import settings
 
 
 client = TestClient(app)
 
 
 @pytest.fixture(autouse=True)
-def isolate_database() -> Iterator[None]:
+def isolate_database(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
+    monkeypatch.setattr(settings, "llm_api_key", "")
+    monkeypatch.setattr(settings, "llm_model", "")
+    monkeypatch.setattr(settings, "llm_base_url", "")
     existing_overrides = app.dependency_overrides.copy()
     engine = create_engine(
         "sqlite://",
