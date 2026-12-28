@@ -52,8 +52,8 @@ def test_classify_with_llm_returns_fallback_for_unknown_topic(monkeypatch) -> No
     "response",
     [
         "not json",
-        '{"topic":"Dự án","confidence":2}',
-        '{"topic":"Dự án","confidence":"high"}',
+        "[]",
+        "{}",
     ],
 )
 def test_classify_with_llm_rejects_malformed_response(monkeypatch, response: str) -> None:
@@ -65,6 +65,32 @@ def test_classify_with_llm_rejects_malformed_response(monkeypatch, response: str
 
     with pytest.raises(LLMError):
         classification.classify_with_llm("Nội dung", ["Dự án", "Khác"])
+
+
+@pytest.mark.parametrize(
+    ("confidence", "expected"),
+    [
+        ('"high"', None),
+        ("true", None),
+        ("2", 1.0),
+        ("-0.5", 0.0),
+    ],
+)
+def test_confidence_is_normalized(monkeypatch, confidence: str, expected: float | None) -> None:
+    monkeypatch.setattr(
+        classification,
+        "LLMClient",
+        lambda: FakeLLMClient(
+            f'{{"topic":"Dự án","confidence":{confidence}}}'
+        ),
+    )
+
+    result = classification.classify_with_llm(
+        "Nội dung dự án",
+        ["Dự án", "Khác"],
+    )
+
+    assert result.confidence == expected
 
 
 def test_llm_client_maps_timeout_to_llm_error(monkeypatch) -> None:
