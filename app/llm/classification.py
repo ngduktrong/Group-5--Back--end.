@@ -1,9 +1,10 @@
-import json
 from dataclasses import dataclass
 from typing import Literal
 
 from app.llm.client import LLMClient, LLMError
-# Góp ý phân loại 
+from app.llm.parser import normalize_confidence, parse_json_response
+from app.llm.prompt import build_classification_messages
+
 
 FALLBACK_TOPIC = "Khác"
 
@@ -11,36 +12,23 @@ FALLBACK_TOPIC = "Khác"
 @dataclass(frozen=True)
 class ClassificationResult:
     topic: str
-    source: Literal["llm"]
+    source: Literal["llm", "keyword"]
     confidence: float | None
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "confidence", normalize_confidence(self.confidence))
 
 
 def classify_with_llm(content: str, topics: list[str]) -> ClassificationResult:
     canonical_topics = {topic.strip(): topic for topic in topics if topic.strip()}
-    prompt_topics = ", ".join(canonical_topics.values()) or FALLBACK_TOPIC
-    # Hàm nhận nội dung góp ý + danh sách chủ đề 
-    messages = [
-        {
-            "role": "system",
-            "content": (
-                "Classify the feedback into exactly one provided topic. "
-                "Return only valid JSON with keys topic and confidence."
-            ),
-        },
-        {
-            "role": "user",
-            "content": (
-                f"Topics: {prompt_topics}. "
-                f"If there is no suitable topic, use {FALLBACK_TOPIC}. "
-                f"Feedback: {content}"
-            ),
-        },
-    ]
+    if FALLBACK_TOPIC not in canonical_topics:
+        canonical_topics[FALLBACK_TOPIC] = FALLBACK_TOPIC
+    messages = build_classification_messages(content, list(canonical_topics.values()))
 
-    response = LLMClient().chat_completion(messages) # Gọi LLM 
+    response = LLMClient().chat_completion(messages)
     try:
-        parsed = json.loads(response)
-    except (json.JSONDecodeError, TypeError) as exc:
+        parsed = parse_json_response(response)
+    except (ValueError, TypeError) as exc:
         raise LLMError("LLM response JSON is malformed") from exc
 
     if not isinstance(parsed, dict) or "topic" not in parsed:
@@ -52,12 +40,8 @@ def classify_with_llm(content: str, topics: list[str]) -> ClassificationResult:
     returned_topic = raw_topic.strip()
     topic = canonical_topics.get(returned_topic, FALLBACK_TOPIC)
 
-    confidence = parsed.get("confidence")
-    if confidence is not None:
-        if isinstance(confidence, bool) or not isinstance(confidence, (int, float)):
-            raise LLMError("LLM confidence is malformed")
-        confidence = float(confidence)
-        if not 0.0 <= confidence <= 1.0:
-            raise LLMError("LLM confidence is malformed")
-
-    return ClassificationResult(topic=topic, source="llm", confidence=confidence)
+    return ClassificationResult(
+        topic=topic,
+        source="llm",
+        confidence=normalize_confidence(parsed.get("confidence")),
+    )

@@ -24,9 +24,10 @@ Interactive documentation is available at `/docs` when the application is runnin
   whitespace is trimmed. Shorter, longer or blank content is rejected with
   HTTP 422.
 
-The server assigns the topic from the keywords in
-`app/core/topic_keywords.json`, so clients must not send `topic` or
-`topic_source`. Unknown request fields are rejected with HTTP 422.
+The server assigns the topic using the configured LLM when available, with
+keyword classification from `app/core/topic_keywords.json` as a fallback.
+Both methods use topics already present in the database; clients must not send
+`topic` or `topic_source`. Unknown request fields are rejected with HTTP 422.
 
 ```json
 {

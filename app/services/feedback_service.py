@@ -1,3 +1,5 @@
+import logging
+
 from sqlalchemy.orm import Session
 
 from app.models.feedback import Feedback
@@ -7,31 +9,33 @@ from app.schemas.feedback import FeedbackCreate
 from app.llm.classification import FALLBACK_TOPIC, classify_with_llm
 from app.llm.client import LLMClient, LLMError
 from app.repositories.topic_repository import TopicRepository
-from app.services.topic_classifier import classify, topic_names
+from app.services.keyword_classifier import classify_by_keyword
 
-def create_feedback(db: Session, data: FeedbackCreate): ## LLM trả feedback
+
+logger = logging.getLogger(__name__)
+
+
+def create_feedback(db: Session, data: FeedbackCreate) -> Feedback:
     topic_repository = TopicRepository(db)
     topics = [topic.name for topic in topic_repository.list()]
-    for topic_name in topic_names():
-        if topic_name not in topics:
-            topic_repository.create(name=topic_name)
-            topics.append(topic_name)
+    if FALLBACK_TOPIC not in topics:
+        raise ValueError(f"Required fallback topic {FALLBACK_TOPIC!r} is missing from the database")
 
-    detected_topic = classify(data.content)
-    if LLMClient().is_configured():
+    llm_client = LLMClient()
+    if llm_client.is_configured():
         try:
-            detected_topic = classify_with_llm(data.content, topics).topic
-        except LLMError:
-            detected_topic = classify(data.content)
-
-    if detected_topic not in topics:
-        detected_topic = FALLBACK_TOPIC
+            result = classify_with_llm(data.content, topics)
+        except LLMError as exc:
+            logger.warning("LLM classification failed; using keyword fallback: %s", exc)
+            result = classify_by_keyword(data.content, topics)
+    else:
+        result = classify_by_keyword(data.content, topics)
 
     repository = FeedbackRepository(db)
     return repository.create(
-        topic=detected_topic,
+        topic=result.topic,
         content=data.content,
-        topic_source="classified",
+        topic_source=result.source,
     )
 
 
@@ -44,6 +48,15 @@ def update_feedback_topic(db: Session, feedback_id: int, topic: str) -> Feedback
     if not TopicRepository(db).exists(name=topic):
         raise ValueError("Topic does not exist")
     return repository.update_topic(feedback, topic=topic)
+
+
+def update_feedback_priority(db: Session, feedback_id: int, priority: str) -> Feedback | None:
+    """Change the priority of a feedback; return None when the feedback does not exist."""
+    repository = FeedbackRepository(db)
+    feedback = repository.get(feedback_id)
+    if feedback is None:
+        return None
+    return repository.update_priority(feedback, priority=priority)
 
 
 def list_feedbacks(db: Session) -> list[Feedback]:
