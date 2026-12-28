@@ -67,7 +67,7 @@ class FeedbackResponse(BaseModel):
 
 class FeedbackRead(FeedbackResponse):
     original_topic: str | None = None
-    topic_source: Literal["manual", "classified"] | None = None
+    topic_source: Literal["manual", "classified", "keyword", "llm"] | None = None
     priority: PriorityLevel = "medium"
     updated_at: datetime | None = None
 
