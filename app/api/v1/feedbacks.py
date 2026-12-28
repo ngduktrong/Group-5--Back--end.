@@ -5,6 +5,7 @@ from app.db.session import get_db
 from app.schemas.feedback import (
     FeedbackCreate,
     FeedbackFilterResult,
+    FeedbackPriorityUpdate,
     FeedbackRead,
     FeedbackTopicUpdate,
     InternFeedbackCreate,
@@ -13,6 +14,7 @@ from app.services.feedback_service import (
     create_feedback as save_feedback,
     list_feedbacks as fetch_feedbacks,
     list_feedbacks_by_topic as fetch_feedbacks_by_topic,
+    update_feedback_priority as save_feedback_priority,
     update_feedback_topic as save_feedback_topic,
 )
 
@@ -45,6 +47,19 @@ def update_feedback_topic(
         feedback = save_feedback_topic(session, feedback_id, data.topic)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
+    if feedback is None:
+        raise HTTPException(status_code=404, detail="Feedback not found")
+    return feedback
+
+
+@router.patch("/{feedback_id}/priority", response_model=FeedbackRead)
+def update_feedback_priority(
+    data: FeedbackPriorityUpdate,
+    feedback_id: int = Path(le=2_147_483_647),  # PostgreSQL integer limit
+    session: Session = Depends(get_db),
+) -> FeedbackRead:
+    """Management view: update priority level (high, medium, or low)."""
+    feedback = save_feedback_priority(session, feedback_id, data.priority)
     if feedback is None:
         raise HTTPException(status_code=404, detail="Feedback not found")
     return feedback
