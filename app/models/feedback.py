@@ -11,6 +11,8 @@ class Feedback(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     topic: Mapped[str | None] = mapped_column(String(255), nullable=True, index=True)
+    # Topic assigned before the first manual correction; NULL means never corrected.
+    original_topic: Mapped[str | None] = mapped_column(String(255), nullable=True)
     topic_source: Mapped[str | None] = mapped_column(String(20), nullable=True)
     content: Mapped[str] = mapped_column(Text, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
