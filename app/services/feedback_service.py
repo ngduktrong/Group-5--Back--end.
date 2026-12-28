@@ -50,6 +50,15 @@ def update_feedback_topic(db: Session, feedback_id: int, topic: str) -> Feedback
     return repository.update_topic(feedback, topic=topic)
 
 
+def update_feedback_priority(db: Session, feedback_id: int, priority: str) -> Feedback | None:
+    """Change the priority of a feedback; return None when the feedback does not exist."""
+    repository = FeedbackRepository(db)
+    feedback = repository.get(feedback_id)
+    if feedback is None:
+        return None
+    return repository.update_priority(feedback, priority=priority)
+
+
 def list_feedbacks(db: Session) -> list[Feedback]:
     return FeedbackRepository(db).list()
 

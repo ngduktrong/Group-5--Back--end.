@@ -28,6 +28,15 @@ class FeedbackRepository:
         self.session.refresh(feedback)
         return feedback
 
+    def update_priority(self, feedback: Feedback, *, priority: str) -> Feedback:
+        if priority == feedback.priority:
+            return feedback
+
+        feedback.priority = priority
+        self.session.commit()
+        self.session.refresh(feedback)
+        return feedback
+
     def create(self, *, topic: str | None, content: str, topic_source: str | None) -> Feedback:
         feedback = Feedback(topic=topic, content=content, topic_source=topic_source)
         self.session.add(feedback)
