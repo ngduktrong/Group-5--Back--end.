@@ -11,10 +11,14 @@ from app.db.seed import SAMPLE_TOPICS
 from app.db.session import get_db
 from app.main import app
 from app.models.topic import Topic
+from app.core.config import settings
 
 
 @pytest.fixture()
 def client(monkeypatch: pytest.MonkeyPatch) -> Iterator[TestClient]:
+    monkeypatch.setattr(settings, "llm_api_key", "")
+    monkeypatch.setattr(settings, "llm_model", "")
+    monkeypatch.setattr(settings, "llm_base_url", "")
     engine = create_engine(
         "sqlite://",
         connect_args={"check_same_thread": False},
