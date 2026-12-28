@@ -44,15 +44,18 @@ Successful requests respond with HTTP 201 and the persisted feedback:
   "topic": "Cơ sở vật chất",
   "created_at": "2026-12-24T09:00:00Z",
   "original_topic": null,
-  "topic_source": "classified",
+  "topic_source": "keyword",
+  "priority": "medium",
   "updated_at": "2026-12-24T09:00:00Z"
 }
 ```
 
 `topic` is one of `Cơ sở vật chất`, `Lịch học`, `Dự án`, `Mentor` or `Khác`;
-`Khác` is used when no keyword matches. `topic_source` is `classified` for new
-feedback. Invalid input responds with HTTP 422 and FastAPI's standard `detail`
-array, including the field location and validation message.
+`Khác` is used when no keyword matches. New feedback has `topic_source` set to
+`keyword` when the keyword classifier assigns its topic, or `llm` when the LLM
+classifier succeeds. Older `classified` values remain valid for compatibility.
+Invalid input responds with HTTP 422 and FastAPI's standard `detail` array,
+including the field location and validation message.
 `POST /api/v1/feedbacks/intern` accepts and returns the same payload.
 
 `GET /api/v1/feedbacks` returns persisted feedbacks ordered newest first;
@@ -95,7 +98,8 @@ It returns HTTP 200 with the updated feedback:
   "topic": "Mentor",
   "created_at": "2026-12-24T09:00:00Z",
   "original_topic": "Cơ sở vật chất",
-  "topic_source": "classified",
+  "topic_source": "keyword",
+  "priority": "medium",
   "updated_at": "2026-12-28T03:00:00Z"
 }
 ```
