@@ -98,7 +98,15 @@ def test_list_feedbacks_returns_newest_first_with_id_tie_breaker(isolated_client
 
     # Check fields and ensure no sender identity fields are exposed.
     forbidden_keys = {"name", "email", "user_id", "sender", "author"}
-    expected_keys = {"id", "content", "topic", "topic_source", "created_at", "updated_at"}
+    expected_keys = {
+        "id",
+        "content",
+        "topic",
+        "original_topic",
+        "topic_source",
+        "created_at",
+        "updated_at",
+    }
     for item in items:
         assert set(item.keys()) == expected_keys
         assert forbidden_keys.isdisjoint(item.keys())

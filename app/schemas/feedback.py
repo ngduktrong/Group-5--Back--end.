@@ -41,6 +41,12 @@ class InternFeedbackCreate(BaseModel):
         return value
 
 
+class FeedbackTopicUpdate(BaseModel):
+    topic: str = Field(min_length=1, max_length=255, description="Name of an existing topic.")
+
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+
 class FeedbackResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
@@ -51,6 +57,7 @@ class FeedbackResponse(BaseModel):
 
 
 class FeedbackRead(FeedbackResponse):
+    original_topic: str | None = None
     topic_source: Literal["manual", "classified"] | None = None
     updated_at: datetime | None = None
 
