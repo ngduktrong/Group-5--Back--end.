@@ -154,7 +154,7 @@ phải chạy và database phải được tạo trước.
 Expected `alembic current` output includes the current head, for example:
 
 ```text
-27f463189b6d (head)
+20261228_0001 (head)
 ```
 
 ## 6. Start the API
