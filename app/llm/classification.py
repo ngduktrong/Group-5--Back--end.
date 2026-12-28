@@ -12,7 +12,7 @@ FALLBACK_TOPIC = "Khác"
 @dataclass(frozen=True)
 class ClassificationResult:
     topic: str
-    source: Literal["llm"]
+    source: Literal["llm", "keyword"]
     confidence: float | None
 
     def __post_init__(self) -> None:
