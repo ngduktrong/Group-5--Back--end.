@@ -67,7 +67,7 @@ def test_update_topic_changes_topic_and_keeps_original(client: TestClient, feedb
     body = response.json()
     assert body["topic"] == "Mentor"
     assert body["original_topic"] == "Cơ sở vật chất"
-    assert body["topic_source"] == "classified"
+    assert body["topic_source"] == "keyword"
     assert body["content"] == feedback["content"]
     assert stored(client, feedback["id"]) == body
 
