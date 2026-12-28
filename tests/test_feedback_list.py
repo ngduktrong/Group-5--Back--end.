@@ -104,12 +104,14 @@ def test_list_feedbacks_returns_newest_first_with_id_tie_breaker(isolated_client
         "topic",
         "original_topic",
         "topic_source",
+        "priority",
         "created_at",
         "updated_at",
     }
     for item in items:
         assert set(item.keys()) == expected_keys
         assert forbidden_keys.isdisjoint(item.keys())
+        assert item["priority"] == "medium"
     assert items[0]["topic"] is None
     assert items[0]["topic_source"] is None
     assert items[-1]["topic"] == "Cơ sở vật chất"
