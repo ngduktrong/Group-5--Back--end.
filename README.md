@@ -203,6 +203,27 @@ CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,https://feedback-fronte
 Use the frontend URL as an origin (scheme and host, with a port only when
 needed). Do not put the backend Render URL in `allow_origins`.
 
+## Quy tắc phân loại mức độ ưu tiên (SCRUM-16 / NCL-02-CN-003)
+
+Hệ thống gắn mức ưu tiên cho góp ý bằng một **hàm riêng** (không sửa đổi hàm `classify(text)` dùng cho chủ đề).
+
+### 1. Định nghĩa 3 mức ưu tiên
+
+| Giá trị kỹ thuật (`priority`) | Nhãn hiển thị | Trọng số sắp xếp | Định nghĩa | Ví dụ |
+|---|---|---|---|---|
+| `high` | Cao | 1 (trước nhất) | Vấn đề khẩn cấp, ảnh hưởng trực tiếp đến an toàn, hạ tầng thiết yếu hỏng hoàn toàn, lỗi nghiêm trọng chặn tiến độ hoặc vi phạm thời hạn cần xử lý ngay. | "Mất điện/mạng toàn phòng lab từ sáng, cả nhóm không làm việc được."; "Phòng thực tập bị rò nước gần ổ điện rất nguy hiểm."; "API nộp báo cáo bị lỗi 500 liên tục, sắp đến hạn demo." |
+| `medium` | Trung bình | 2 | Bất tiện ảnh hưởng một phần hiệu suất, lịch học, quy trình phối hợp hoặc tài liệu dự án nhưng vẫn có cách xử lý tạm; cần giải quyết trong sprint. | "Điều hòa phòng buổi chiều hơi nóng."; "Lịch họp đồng bộ buổi sáng đôi khi trùng giờ học trên trường."; "Tài liệu API cần ghi rõ hơn mã lỗi trả về." |
+| `low` | Thấp | 3 (cuối cùng) | Đề xuất cải tiến, góp ý mang tính bổ sung, hoạt động giao lưu hoặc nhận xét tích cực không gây gián đoạn. | "Đề xuất mở thêm kênh chia sẻ tài liệu tự học."; "Mong có thêm buổi giao lưu giữa các nhóm thực tập."; "Mentor giải thích quy trình làm việc rất dễ hiểu." |
+
+### 2. Quy tắc xác định mặc định
+
+- Từ khóa/tín hiệu khẩn cấp (`khẩn`, `gấp`, `mất điện`, `mất mạng`, `rò nước`, `nguy hiểm`, `cháy`, `sập`, `lỗi 500`, `không thể`, `chặn tiến độ`, `hỏng hoàn toàn`, ...) → `high`.
+- Từ khóa/tín hiệu đề xuất hoặc khen ngợi (`đề xuất`, `nên có thêm`, `giao lưu`, `tốt`, `rất dễ hiểu`, `cảm ơn`, `khen`, `hữu ích`, ...) → `low`.
+- Các trường hợp còn lại (hoặc không rõ ràng) → mặc định `medium`.
+- Quy tắc sắp xếp danh sách: ưu tiên từ `high` → `medium` → `low`; cùng mức ưu tiên thì sắp xếp góp ý mới nhất trước (`created_at DESC`, `id DESC`).
+- Quy tắc hiển thị giao diện: luôn hiển thị **chữ hoặc biểu tượng** kèm màu sắc (ví dụ: Cao / Trung bình / Thấp), không chỉ dùng màu.
+- Lưu ý phối hợp: giá trị `high` | `medium` | `low` sẽ được dùng thống nhất cho thiết kế Database/Migration (`16.2`, `16.3`) và API (`16.4`, `16.5`).
+
 
 # Quy ước làm việc nhóm 
 
