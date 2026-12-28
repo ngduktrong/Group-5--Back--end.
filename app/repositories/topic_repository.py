@@ -10,6 +10,9 @@ class TopicRepository:
     def list(self) -> list[Topic]:
         return self.session.query(Topic).order_by(Topic.name.asc(), Topic.id.asc()).all()
 
+    def exists(self, *, name: str) -> bool:
+        return self.session.query(Topic.id).filter(Topic.name == name).first() is not None
+
     def create(self, *, name: str) -> Topic:
         topic = Topic(name=name)
         self.session.add(topic)
