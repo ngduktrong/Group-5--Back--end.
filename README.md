@@ -280,6 +280,83 @@ Ví dụ: `feat: add feedback topic filter`.
 
 Repo có module chuẩn bị cho phân loại từ khóa và LLM, nhưng luồng tạo góp ý hiện chưa tích hợp phân loại tự động. Chỉ ghi nhận đây là công nghệ sử dụng chính thức khi nhóm đã triển khai và xác nhận cấu hình.
 
+#### 15.1 Nghiên cứu LLM, cấu hình API
+
+- **Nhà cung cấp:** Google Gemini.
+- **Mô hình đang dùng để test:** Gemini Helium.
+- **Model ID:** `gemini-helium`.
+- **Endpoint chat completions tương thích OpenAI:**
+  `https://generativelanguage.googleapis.com/v1beta/openai/chat/completions`
+- **Ngày ghi nhận:** 28/12/2026.
+
+**Gói và account**
+
+Gemini Web có thể hiển thị gói Free riêng; gói này không đại diện cho quota
+Gemini Developer API. Theo tài liệu pricing Gemini Developer API, Gemini Helium
+được liệt kê là `Free of charge` trên Free tier. Phiên API thành công đã được
+test bằng project/account đang cấu hình; kết quả test này không thay thế việc
+kiểm tra tier/quota theo từng project trong Google AI Studio.
+
+**Giới hạn và chính sách**
+
+- RPM/TPM/RPD thực tế khác nhau theo model, usage tier và project, và chỉ
+  có thể xác nhận chính xác trên
+  [bảng giới hạn theo project trong Google AI Studio](https://aistudio.google.com/rate-limit).
+- Tài liệu không công bố một mức RPM/TPM/RPD cố định chung cho Helium trong
+  phần công khai đã kiểm tra; không ghi một con số cụ thể nếu chưa lấy từ
+  dashboard của project đang dùng.
+- Rate limits áp dụng theo project, không theo từng API key.
+- RPD reset lúc 00:00 giờ Thái Bình Dương (midnight Pacific time).
+- Chính sách spend-based, tier và quota có thể thay đổi; xem dashboard/rate
+  limits của project thay vì ghi một bảng chung không có trong tài liệu.
+
+**Giá tham khảo**
+
+Theo tài liệu pricing đã kiểm tra, Gemini Helium có:
+
+- Free tier: input/output `Free of charge`.
+- Paid Standard: input `$1.50 / 1M tokens`, output `$7.50 / 1M tokens`
+  (khi sử dụng paid tier).
+
+**Trạng thái kiểm tra**
+
+- Ngày test: 28/12/2026.
+- Endpoint: `https://generativelanguage.googleapis.com/v1beta/openai/chat/completions`.
+- Model: `gemini-helium`.
+- Request mẫu: `Ping`.
+- Kết quả: thành công; provider trả
+  `Pong! How can I help you today?`.
+- Usage trong response test: 35 prompt tokens, 10 completion tokens, 82
+  tổng tokens; các con số usage có thể khác theo request/provider.
+- Kết quả xác nhận key/project có thể gọi thành công model này; chưa xác nhận
+  tier/rate limit cụ thể bằng dashboard của project và không phải là cam kết
+  quota không đổi.
+- Không commit API key, secret hoặc thông tin billing.
+
+**Trạng thái triển khai backend**
+
+- Đã thêm `llm_base_url` vào `Settings`, `.env.example` và cấu hình local.
+- Đã thêm LLM client dùng `httpx`, timeout và ánh xạ lỗi sang `LLMError`.
+- Đã triển khai `classify_with_llm(content, topics)` và
+  `ClassificationResult(topic, source="llm", confidence)`.
+- Topic do LLM trả ngoài danh sách được chuyển thành `Khác`.
+- Timeout, 429, mất mạng và malformed JSON/response được xử lý như
+  `LLMError`; luồng tạo góp ý fallback sang keyword classifier.
+- Đã thêm test mock cho LLM; unit test không gọi Gemini API thật.
+- Kiểm tra test toàn bộ: `51 passed`.
+
+Nếu `LLM_BASE_URL` lưu base URL `.../v1beta/openai`, code ghép
+`/chat/completions`; nếu lưu URL đầy đủ, code không ghép thêm phần đuôi.
+
+**Nguồn chính thức**
+
+- [Latest Gemini models](https://aistudio.google.com/docs/latest-model)
+- [Gemini Helium model](https://aistudio.google.com/docs/models/gemini-helium)
+- [Gemini Developer API pricing](https://aistudio.google.com/docs/pricing)
+- [Gemini API rate limits](https://aistudio.google.com/docs/rate-limits)
+- [Google AI Studio rate limits theo project](https://aistudio.google.com/rate-limit)
+- [OpenAI compatibility cho Gemini API](https://ai.google.dev/gemini-api/docs/openai)
+
 ## 4. Coding convention
 
 ### Python

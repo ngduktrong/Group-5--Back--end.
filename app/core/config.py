@@ -13,10 +13,11 @@ class Settings(BaseSettings):
         "http://127.0.0.1:5173,"
         "http://localhost:5174,"
         "http://127.0.0.1:5174,"
-        "https://feedback-frontend.vercel.app"
+        "https://feedback-frontend.vercel.app" # front end deploy 
     )
     llm_api_key: str = ""
     llm_model: str = ""
+    llm_base_url: str = ""
 
     model_config = SettingsConfigDict(
         env_file=".env",

@@ -9,6 +9,15 @@ KEYWORDS_FILE = (
     / "topic_keywords.json"
 )
 
+
+def topic_names() -> list[str]:
+    with KEYWORDS_FILE.open("r", encoding="utf-8") as file:
+        topic_keywords: dict[str, list[str]] = json.load(file)
+    names = list(topic_keywords)
+    if "Khác" not in names:
+        names.append("Khác")
+    return names
+
 def _remove_accents(text: str) -> str:
     decomposed = unicodedata.normalize("NFD", text)
     return "".join(c for c in decomposed if not unicodedata.combining(c)).replace("đ", "d")
