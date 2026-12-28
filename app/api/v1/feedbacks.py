@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Path, Query
 from sqlalchemy.orm import Session
 
 from app.db.session import get_db
@@ -6,12 +6,14 @@ from app.schemas.feedback import (
     FeedbackCreate,
     FeedbackFilterResult,
     FeedbackRead,
+    FeedbackTopicUpdate,
     InternFeedbackCreate,
 )
 from app.services.feedback_service import (
     create_feedback as save_feedback,
     list_feedbacks as fetch_feedbacks,
     list_feedbacks_by_topic as fetch_feedbacks_by_topic,
+    update_feedback_topic as save_feedback_topic,
 )
 
 
@@ -30,6 +32,22 @@ def submit_intern_feedback(
 ) -> FeedbackRead:
     """Intern submission endpoint: topic is always assigned by the backend."""
     return save_feedback(session, FeedbackCreate(content=feedback.content))
+
+
+@router.patch("/{feedback_id}/topic", response_model=FeedbackRead)
+def update_feedback_topic(
+    data: FeedbackTopicUpdate,
+    feedback_id: int = Path(le=2_147_483_647),  # PostgreSQL integer limit
+    session: Session = Depends(get_db),
+) -> FeedbackRead:
+    """Management view: correct a wrong topic; the original topic is kept."""
+    try:
+        feedback = save_feedback_topic(session, feedback_id, data.topic)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    if feedback is None:
+        raise HTTPException(status_code=404, detail="Feedback not found")
+    return feedback
 
 
 @router.get("/management", response_model=list[FeedbackRead])

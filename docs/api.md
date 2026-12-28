@@ -7,7 +7,11 @@ Interactive documentation is available at `/docs` when the application is runnin
 - `GET /health`
 - `GET /api/v1/feedbacks`
 - `GET /api/v1/feedbacks/by-topic?topic=Mentor`
+- `GET /api/v1/feedbacks/management`
+- `GET /api/v1/feedbacks/owner/by-topic?topic=Mentor`
 - `POST /api/v1/feedbacks`
+- `POST /api/v1/feedbacks/intern`
+- `PATCH /api/v1/feedbacks/{feedback_id}/topic`
 - `GET /api/v1/topics`
 - `POST /api/v1/topics`
 - `DELETE /api/v1/topics/{topic_id}`
@@ -38,6 +42,7 @@ Successful requests respond with HTTP 201 and the persisted feedback:
   "content": "Máy chiếu ở phòng học bị mờ",
   "topic": "Cơ sở vật chất",
   "created_at": "2026-12-24T09:00:00Z",
+  "original_topic": null,
   "topic_source": "classified",
   "updated_at": "2026-12-24T09:00:00Z"
 }
@@ -47,7 +52,10 @@ Successful requests respond with HTTP 201 and the persisted feedback:
 `Khác` is used when no keyword matches. `topic_source` is `classified` for new
 feedback. Invalid input responds with HTTP 422 and FastAPI's standard `detail`
 array, including the field location and validation message.
-`GET /api/v1/feedbacks` returns persisted feedbacks ordered newest first.
+`POST /api/v1/feedbacks/intern` accepts and returns the same payload.
+
+`GET /api/v1/feedbacks` returns persisted feedbacks ordered newest first;
+`GET /api/v1/feedbacks/management` returns the same list.
 
 `GET /api/v1/feedbacks/by-topic` requires a `topic` query parameter containing
 1–255 non-whitespace characters. It returns only feedbacks whose topic exactly
@@ -64,6 +72,44 @@ An unknown topic returns HTTP 200 with an empty `items` list and `count` of
 `0`. The existing unfiltered feedback endpoint keeps its original response
 shape.
 
+`GET /api/v1/feedbacks/owner/by-topic` behaves the same way.
+
+## Update the topic of a feedback
+
+`PATCH /api/v1/feedbacks/{feedback_id}/topic` lets management correct a wrong
+topic:
+
+```json
+{
+  "topic": "Mentor"
+}
+```
+
+It returns HTTP 200 with the updated feedback:
+
+```json
+{
+  "id": 1,
+  "content": "Máy chiếu ở phòng học bị mờ",
+  "topic": "Mentor",
+  "created_at": "2026-12-24T09:00:00Z",
+  "original_topic": "Cơ sở vật chất",
+  "topic_source": "classified",
+  "updated_at": "2026-12-28T03:00:00Z"
+}
+```
+
+- `original_topic` is the topic before the first correction. It is `null` until
+  the topic is changed, and later corrections do not overwrite it.
+- `topic_source` still describes how the original topic was assigned.
+- Sending the current topic changes nothing.
+- When a feedback is changed back, `original_topic` equals `topic`. Treat it as
+  corrected only when `original_topic` is not `null` and differs from `topic`.
+- HTTP 404: the feedback does not exist (`detail` is `"Feedback not found"`).
+- HTTP 422: `detail` is `"Topic does not exist"` when the topic is not in
+  `GET /api/v1/topics`, or FastAPI's `detail` array when `topic` is missing or
+  blank, or the body has unknown fields.
+
 ## Topics
 
 - `GET /api/v1/topics` returns persisted topics alphabetically by name.
@@ -76,7 +122,8 @@ shape.
 
 The compatibility endpoints `GET /api/feedbacks` and `POST /api/feedbacks`
 expose the same newest-first feedback list and creation payload as `/api/v1/feedbacks`.
-The `POST /api/feedbacks` response omits `topic_source` and `updated_at`.
+The `POST /api/feedbacks` response omits `original_topic`, `topic_source` and
+`updated_at`.
 
 ## Frontend integration checklist
 
