@@ -11,7 +11,7 @@ FALLBACK_TOPIC = "Khác"
 @dataclass(frozen=True)
 class ClassificationResult:
     topic: str
-    source: Literal["llm"]
+    source: Literal["llm", "keyword"]
     confidence: float | None
 
 
@@ -56,7 +56,10 @@ def classify_with_llm(content: str, topics: list[str]) -> ClassificationResult:
     if confidence is not None:
         if isinstance(confidence, bool) or not isinstance(confidence, (int, float)):
             raise LLMError("LLM confidence is malformed")
-        confidence = float(confidence)
+        try:
+            confidence = float(confidence)
+        except OverflowError as exc:
+            raise LLMError("LLM confidence is malformed") from exc
         if not 0.0 <= confidence <= 1.0:
             raise LLMError("LLM confidence is malformed")
 

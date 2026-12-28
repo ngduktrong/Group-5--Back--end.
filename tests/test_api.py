@@ -7,9 +7,14 @@ from sqlalchemy.pool import StaticPool
 from fastapi.testclient import TestClient
 
 from app.db.base import Base
+from app.db.seed import SAMPLE_TOPICS
 from app.db.session import get_db
 from app.main import app
 from app.core.config import settings
+from app.models.topic import Topic
+from app.llm.classification import ClassificationResult
+from app.llm.client import LLMError
+from app.services import feedback_service
 
 
 client = TestClient(app)
@@ -28,6 +33,9 @@ def isolate_database(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
     )
     Base.metadata.create_all(bind=engine)
     test_session = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+    with test_session() as session:
+        session.add_all(Topic(name=name) for name in SAMPLE_TOPICS)
+        session.commit()
 
     def override_get_db():
         with test_session() as session:
@@ -48,14 +56,17 @@ def test_health() -> None:
 
 
 def test_delete_topic_returns_no_content_and_removes_topic() -> None:
-    created = client.post("/api/v1/topics", json={"name": "Mentor"})
+    created = client.post("/api/v1/topics", json={"name": "Temporary topic"})
     assert created.status_code == 201
 
     response = client.delete(f"/api/v1/topics/{created.json()['id']}")
 
     assert response.status_code == 204
     assert response.content == b""
-    assert all(topic["name"] != "Mentor" for topic in client.get("/api/v1/topics").json())
+    assert all(
+        topic["name"] != "Temporary topic"
+        for topic in client.get("/api/v1/topics").json()
+    )
 
 
 def test_delete_topic_returns_404_for_missing_id() -> None:
@@ -72,7 +83,7 @@ def test_create_feedback() -> None:
     )
     assert response.status_code == 201
     assert response.json()["topic"] == "Cơ sở vật chất"
-    assert response.json()["topic_source"] == "classified"
+    assert response.json()["topic_source"] == "keyword"
     assert response.json()["id"] > 0
 
 
@@ -84,7 +95,64 @@ def test_create_feedback_without_matching_keyword_uses_other_topic() -> None:
     assert response.status_code == 201
     assert response.json()["content"] == "Feedback without topic"
     assert response.json()["topic"] == "Khác"
-    assert response.json()["topic_source"] == "classified"
+    assert response.json()["topic_source"] == "keyword"
+
+
+def test_create_feedback_records_llm_source(monkeypatch: pytest.MonkeyPatch) -> None:
+    class ConfiguredLLM:
+        def is_configured(self) -> bool:
+            return True
+
+    monkeypatch.setattr(feedback_service, "LLMClient", ConfiguredLLM)
+    monkeypatch.setattr(
+        feedback_service,
+        "classify_with_llm",
+        lambda content, topics: ClassificationResult("Mentor", "llm", 0.9),
+    )
+
+    response = client.post(
+        "/api/v1/feedbacks",
+        json={"content": "Mentor hỗ trợ nhóm rất tốt"},
+    )
+
+    assert response.status_code == 201
+    assert response.json()["topic"] == "Mentor"
+    assert response.json()["topic_source"] == "llm"
+
+
+def test_create_feedback_falls_back_to_keywords_on_llm_error(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    class ConfiguredLLM:
+        def is_configured(self) -> bool:
+            return True
+
+    def fail_classification(content: str, topics: list[str]) -> ClassificationResult:
+        raise LLMError("LLM unavailable")
+
+    monkeypatch.setattr(feedback_service, "LLMClient", ConfiguredLLM)
+    monkeypatch.setattr(feedback_service, "classify_with_llm", fail_classification)
+
+    response = client.post(
+        "/api/v1/feedbacks",
+        json={"content": "Máy tính và wifi bị hỏng"},
+    )
+
+    assert response.status_code == 201
+    assert response.json()["topic"] == "Cơ sở vật chất"
+    assert response.json()["topic_source"] == "keyword"
+
+
+def test_create_feedback_does_not_create_topics(monkeypatch: pytest.MonkeyPatch) -> None:
+    response = client.post(
+        "/api/v1/feedbacks",
+        json={"content": "Góp ý mới về lịch học"},
+    )
+
+    assert response.status_code == 201
+    topics = client.get("/api/v1/topics")
+    assert topics.status_code == 200
+    assert len(topics.json()) == len(SAMPLE_TOPICS)
 
 
 def test_create_feedback_rejects_client_supplied_topic() -> None:
@@ -167,7 +235,7 @@ def test_role_endpoints_split_intern_management_and_owner_views() -> None:
     )
     assert created.status_code == 201
     assert created.json()["topic"] == "Cơ sở vật chất"
-    assert created.json()["topic_source"] == "classified"
+    assert created.json()["topic_source"] == "keyword"
 
     management = client.get("/api/v1/feedbacks/management")
     assert management.status_code == 200

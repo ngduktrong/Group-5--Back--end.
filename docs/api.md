@@ -20,9 +20,10 @@ Interactive documentation is available at `/docs` when the application is runnin
   whitespace is trimmed. Shorter, longer or blank content is rejected with
   HTTP 422.
 
-The server assigns the topic from the keywords in
-`app/core/topic_keywords.json`, so clients must not send `topic` or
-`topic_source`. Unknown request fields are rejected with HTTP 422.
+The server assigns the topic using the configured LLM when available, with
+keyword classification from `app/core/topic_keywords.json` as a fallback.
+Both methods use topics already present in the database; clients must not send
+`topic` or `topic_source`. Unknown request fields are rejected with HTTP 422.
 
 ```json
 {
@@ -38,15 +39,18 @@ Successful requests respond with HTTP 201 and the persisted feedback:
   "content": "Máy chiếu ở phòng học bị mờ",
   "topic": "Cơ sở vật chất",
   "created_at": "2026-12-24T09:00:00Z",
-  "topic_source": "classified",
+  "topic_source": "keyword",
   "updated_at": "2026-12-24T09:00:00Z"
 }
 ```
 
-`topic` is one of `Cơ sở vật chất`, `Lịch học`, `Dự án`, `Mentor` or `Khác`;
-`Khác` is used when no keyword matches. `topic_source` is `classified` for new
-feedback. Invalid input responds with HTTP 422 and FastAPI's standard `detail`
-array, including the field location and validation message.
+`topic` is one of the topics stored in the database; `Khác` must exist as the
+fallback topic. `topic_source` is `llm` when the LLM classifies successfully,
+and `keyword` when keyword classification is used, including when the LLM is
+not configured or returns an `LLMError`. Invalid input responds with HTTP 422
+and FastAPI's standard `detail` array, including the field location and
+validation message. Existing records may retain their historical
+`topic_source` values.
 `GET /api/v1/feedbacks` returns persisted feedbacks ordered newest first.
 
 `GET /api/v1/feedbacks/by-topic` requires a `topic` query parameter containing

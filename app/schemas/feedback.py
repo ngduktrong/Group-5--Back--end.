@@ -51,7 +51,7 @@ class FeedbackResponse(BaseModel):
 
 
 class FeedbackRead(FeedbackResponse):
-    topic_source: Literal["manual", "classified"] | None = None
+    topic_source: Literal["manual", "classified", "llm", "keyword"] | None = None
     updated_at: datetime | None = None
 
 
