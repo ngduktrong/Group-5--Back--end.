@@ -118,6 +118,24 @@ def test_list_feedbacks_returns_newest_first_with_id_tie_breaker(isolated_client
     assert items[-1]["topic_source"] == "manual"
 
 
+def test_list_feedbacks_accepts_keyword_and_llm_classifier_sources(isolated_client) -> None:
+    client, SessionLocal = isolated_client
+    with SessionLocal() as db:
+        db.add_all(
+            [
+                Feedback(content="Góp ý được gắn bằng keyword.", topic="Mentor", topic_source="keyword"),
+                Feedback(content="Góp ý được gắn bằng LLM.", topic="Dự án", topic_source="llm"),
+            ]
+        )
+        db.commit()
+
+    response = client.get("/api/v1/feedbacks")
+
+    assert response.status_code == 200
+    assert {item["topic_source"] for item in response.json()} == {"keyword", "llm"}
+    assert {item["priority"] for item in response.json()} == {"medium"}
+
+
 def test_list_feedbacks_returns_seeded_data_newest_first(isolated_client) -> None:
     client, SessionLocal = isolated_client
 
