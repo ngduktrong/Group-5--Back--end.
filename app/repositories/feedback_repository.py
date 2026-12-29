@@ -37,8 +37,20 @@ class FeedbackRepository:
         self.session.refresh(feedback)
         return feedback
 
-    def create(self, *, topic: str | None, content: str, topic_source: str | None) -> Feedback:
-        feedback = Feedback(topic=topic, content=content, topic_source=topic_source)
+    def create(
+        self,
+        *,
+        topic: str | None,
+        content: str,
+        topic_source: str | None,
+        priority: str = "medium",
+    ) -> Feedback:
+        feedback = Feedback(
+            topic=topic,
+            content=content,
+            topic_source=topic_source,
+            priority=priority,
+        )
         self.session.add(feedback)
         self.session.commit()
         self.session.refresh(feedback)

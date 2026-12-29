@@ -10,6 +10,7 @@ from app.llm.classification import FALLBACK_TOPIC, classify_with_llm
 from app.llm.client import LLMClient, LLMError
 from app.repositories.topic_repository import TopicRepository
 from app.services.keyword_classifier import classify_by_keyword
+from app.services.priority_classifier import assign_priority
 
 
 logger = logging.getLogger(__name__)
@@ -36,6 +37,7 @@ def create_feedback(db: Session, data: FeedbackCreate) -> Feedback:
         topic=result.topic,
         content=data.content,
         topic_source=result.source,
+        priority=assign_priority(data.content),
     )
 
 
