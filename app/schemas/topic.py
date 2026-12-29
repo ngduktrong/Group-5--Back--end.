@@ -9,6 +9,7 @@ class TopicCreate(BaseModel):
     @field_validator("name")
     @classmethod
     def normalize_name(cls, value: str) -> str:
+        """Bỏ khoảng trắng đầu/cuối và từ chối tên chủ đề rỗng."""
         value = value.strip()
         if not value:
             raise ValueError("topic name must not be blank")

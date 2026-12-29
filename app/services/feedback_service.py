@@ -9,6 +9,7 @@ from app.services.priority_classifier import assign_priority
 
 
 def create_feedback(db: Session, data: FeedbackCreate) -> Feedback:
+    """Tạo góp ý: phân loại chủ đề, tính ưu tiên rồi lưu database."""
     topic_repository = TopicRepository(db)
     topics = [topic.name for topic in topic_repository.list()]
     result = classify_feedback_topic(data.content, topics)
@@ -23,7 +24,7 @@ def create_feedback(db: Session, data: FeedbackCreate) -> Feedback:
 
 
 def update_feedback_topic(db: Session, feedback_id: int, topic: str) -> Feedback | None:
-    """Change the topic of a feedback; return None when the feedback does not exist."""
+    """Sửa chủ đề góp ý; trả None nếu feedback không tồn tại."""
     repository = FeedbackRepository(db)
     feedback = repository.get(feedback_id)
     if feedback is None:
@@ -34,7 +35,7 @@ def update_feedback_topic(db: Session, feedback_id: int, topic: str) -> Feedback
 
 
 def update_feedback_priority(db: Session, feedback_id: int, priority: str) -> Feedback | None:
-    """Change the priority of a feedback; return None when the feedback does not exist."""
+    """Cập nhật mức ưu tiên; trả None nếu feedback không tồn tại."""
     repository = FeedbackRepository(db)
     feedback = repository.get(feedback_id)
     if feedback is None:
@@ -43,8 +44,10 @@ def update_feedback_priority(db: Session, feedback_id: int, priority: str) -> Fe
 
 
 def list_feedbacks(db: Session, *, sort: str = "newest") -> list[Feedback]:
+    """Lấy danh sách góp ý theo thời gian hoặc mức ưu tiên."""
     return FeedbackRepository(db).list(sort=sort)
 
 
 def list_feedbacks_by_topic(db: Session, topic: str, *, sort: str = "newest") -> list[Feedback]:
+    """Lấy góp ý thuộc một chủ đề, có thể sắp xếp theo ưu tiên."""
     return FeedbackRepository(db).list(topic=topic, sort=sort)

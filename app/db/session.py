@@ -18,6 +18,7 @@ SessionLocal = sessionmaker(
 
 
 def get_db():
+    """Cung cấp SQLAlchemy session cho request rồi đóng sau khi hoàn tất."""
     db = SessionLocal()
 
     try:

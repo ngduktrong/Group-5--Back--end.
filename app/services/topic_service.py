@@ -7,10 +7,12 @@ from app.schemas.topic import TopicCreate
 
 
 def list_topics(db: Session) -> list[Topic]:
+    """Lấy danh sách chủ đề."""
     return TopicRepository(db).list()
 
 
 def create_topic(db: Session, data: TopicCreate) -> Topic:
+    """Tạo chủ đề mới, từ chối tên trùng."""
     repository = TopicRepository(db)
     if repository.session.query(Topic).filter(Topic.name == data.name).first():
         raise ValueError("A topic with this name already exists")
@@ -22,5 +24,6 @@ def create_topic(db: Session, data: TopicCreate) -> Topic:
 
 
 def delete_topic(db: Session, topic_id: int) -> bool:
+    """Xóa chủ đề theo ID."""
     return TopicRepository(db).delete(topic_id=topic_id)
 

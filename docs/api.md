@@ -197,3 +197,8 @@ Response `POST /api/feedbacks` bỏ `original_topic`, `topic_source` và
 5. Không gửi tên, email, account ID hoặc trường định danh khác trong request.
    Bảng feedback hiện không lưu định danh người gửi.
 
+API tạo góp ý → Feedback Service → Classification Service
+                                  ├─ LLM thành công → source="llm"
+                                  └─ LLM lỗi/chưa cấu hình → Keyword → source="keyword"
+                → Feedback Repository lưu topic + topic_source
+                → trả FeedbackRead về frontend
