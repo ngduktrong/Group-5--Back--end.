@@ -1,302 +1,301 @@
-id,input,expected_topic
-1,"Wifi tầng 4 cứ đến chiều là chập chờn, em tải tài liệu mãi không xong.","Cơ sở vật chất"
-2,"Dãy bàn cuối phòng không có ổ điện, máy hết pin là phải đổi chỗ.","Cơ sở vật chất"
-3,"Điều hoà để lạnh quá, ngồi cả buổi sáng tê hết tay.","Cơ sở vật chất"
-4,"Máy chiếu bị mờ, ngồi từ hàng thứ ba trở xuống là không đọc được chữ.","Cơ sở vật chất"
-5,"Ghế ở Lab nhiều cái bị lung lay, mong được thay.","Cơ sở vật chất"
-6,"phong hoc hoi toi, bat het den roi van thay moi mat","Cơ sở vật chất"
-7,"Cây nước hết nước từ sáng mà đến chiều vẫn chưa có bình mới.","Cơ sở vật chất"
-8,"Nhà vệ sinh tầng 4 hay hết giấy, nhờ ban quản lý để ý giúp.","Cơ sở vật chất"
-9,"Phòng họp nhỏ cách âm kém, nhóm bên cạnh nói gì cũng nghe thấy.","Cơ sở vật chất"
-10,"Em đề nghị lắp thêm một bảng trắng để các nhóm vẽ sơ đồ.","Cơ sở vật chất"
-11,"Mấy bạn dùng laptop màn hình nhỏ rất cần màn hình rời để làm việc.","Cơ sở vật chất"
-12,"Chỗ để xe chật, đến sau 8 giờ gần như không còn chỗ.","Cơ sở vật chất"
-13,"Thang máy giờ cao điểm đợi rất lâu, hôm nào cũng phải leo bộ.","Cơ sở vật chất"
-14,"Cửa ra vào phòng Lab bị kẹt, mỗi lần mở kêu rất to.","Cơ sở vật chất"
-15,"Phòng mới sạch sẽ, rộng rãi, ngồi làm cả ngày vẫn thoải mái.","Cơ sở vật chất"
-16,"Buổi trưa không có chỗ nào để ngả lưng nên chiều ai cũng mệt.","Cơ sở vật chất"
-17,"Đang gọi video với khách thì rớt mạng ba lần liền.","Cơ sở vật chất"
-18,"Hôm trước mưa, nước dột xuống ngay cạnh chỗ em ngồi.","Cơ sở vật chất"
-19,"Chuột với bàn phím dùng chung cái thì liệt phím, cái thì không nhận.","Cơ sở vật chất"
-20,"Lúc cả nhóm cùng cắm sạc là bị nhảy cầu dao.","Cơ sở vật chất"
-21,"Lịch training đổi lúc 10 giờ đêm hôm trước, sáng ra nhiều bạn không biết.","Lịch học"
-22,"Ca chiều bắt đầu 13h30 hơi sớm với các bạn nhà xa về ăn trưa.","Lịch học"
-23,"Mong có lịch cả tuần từ thứ Hai để em sắp xếp ca làm thêm.","Lịch học"
-24,"Buổi học kéo dài hai tiếng không nghỉ, nửa sau em không tập trung nổi.","Lịch học"
-25,"Thứ Năm bị trùng với giờ thi trên trường, em xin được học bù buổi khác.","Lịch học"
-26,"cho em hoi tet duong lich co duoc nghi khong a","Lịch học"
-27,"Nên cho nghỉ giữa giờ khoảng 10 phút mỗi buổi sáng.","Lịch học"
-28,"Hôm qua em đến đúng giờ nhưng lớp đã chuyển sang buổi chiều mà không ai báo.","Lịch học"
-29,"Em thích cách xếp học buổi sáng, tự làm buổi chiều như hiện tại.","Lịch học"
-30,"Bắt đầu lúc 8 giờ thì sớm quá, em đi xe buýt gần một tiếng rưỡi mới tới.","Lịch học"
-31,"Có thể ghi hình buổi training cho bạn nào hôm đó phải lên trường không ạ?","Lịch học"
-32,"Tuần này xếp ba buổi liền nhau nên không còn thời gian ôn lại.","Lịch học"
-33,"Xin ban quản lý chốt sớm ngày 01/01 có phải đi hay không.","Lịch học"
-34,"Buổi thứ Ba kết thúc muộn hơn thông báo gần một tiếng.","Lịch học"
-35,"Thông báo trên nhóm chat ghi 8h30, trên trang web lại ghi 9h, em không biết theo cái nào.","Lịch học"
-36,"Em muốn đổi sang ca sáng vì buổi chiều có môn trên trường.","Lịch học"
-37,"Nên dời buổi cuối tuần sang giữa tuần, thứ Sáu nhiều bạn phải về quê.","Lịch học"
-38,"Các buổi được báo trước ba ngày nên em chủ động được, rất ổn.","Lịch học"
-39,"Có hôm chờ gần nửa tiếng mới bắt đầu vì đợi đủ người.","Lịch học"
-40,"Tuần thi cuối kỳ mong được giảm số buổi phải có mặt.","Lịch học"
-41,"Yêu cầu của đề bài ghi chung chung, nhóm em hiểu mỗi người một kiểu.","Dự án"
-42,"Ba tuần để làm xong cả sản phẩm là quá gấp với nhóm năm người.","Dự án"
-43,"Đề tài sát thực tế, làm xong em có thể đưa vào CV.","Dự án"
-44,"Việc chia chưa đều, có bạn ôm ba phần còn có bạn chưa có gì làm.","Dự án"
-45,"Hạn nộp đề cương với hạn deploy rơi gần như cùng lúc nên nhóm bị dồn việc.","Dự án"
-46,"Mong có một sản phẩm mẫu của khoá trước để biết làm đến mức nào là đạt.","Dự án"
-47,"Em chưa rõ phần thống kê có bắt buộc trong đợt này hay không.","Dự án"
-48,"nhom em bi tre sprint 1 vi phan backend xong muon","Dự án"
-49,"Số lượng biểu mẫu phải điền nhiều quá, mất cả thời gian viết code.","Dự án"
-50,"Nên cho nhóm tự chọn công nghệ thay vì bắt buộc dùng React.","Dự án"
-51,"Tiêu chí chấm điểm sản phẩm chưa được công bố nên nhóm không biết ưu tiên gì.","Dự án"
-52,"Phạm vi vừa sức, nhóm em làm kịp các chức năng chính.","Dự án"
-53,"Giữa chừng thêm yêu cầu mới làm nhóm phải sửa lại khá nhiều.","Dự án"
-54,"Tài khoản gọi AI hết lượt miễn phí, nhóm không thử tiếp chức năng phân loại được.","Dự án"
-55,"Em chỉ được giao viết tài liệu, em muốn thử làm cả phần code.","Dự án"
-56,"Gộp code cuối tuần lần nào cũng xung đột, mất nguyên buổi để sửa.","Dự án"
-57,"Hai nhóm làm đề gần giống hệt nhau, nên đa dạng hơn ở đợt sau.","Dự án"
-58,"Lần đầu em được làm một thứ có người dùng thật, thấy rất hào hứng.","Dự án"
-59,"Đến giờ nhóm em vẫn chưa biết khách hàng thật sự cần gì ở trang này.","Dự án"
-60,"Demo chỉ có 10 phút thì không đủ để trình bày hết những gì đã làm.","Dự án"
-61,"Anh mentor giảng dễ hiểu, hỏi gì cũng trả lời cặn kẽ.","Mentor"
-62,"Em nhắn hỏi từ thứ Hai mà đến thứ Tư mới có phản hồi.","Mentor"
-63,"Mong mentor nhận xét kỹ hơn, em chỉ nhận được đúng chữ OK.","Mentor"
-64,"Chị hướng dẫn rất kiên nhẫn dù em hỏi đi hỏi lại một lỗi.","Mentor"
-65,"Mỗi lần hỏi thì được bảo tự tìm trên mạng, em không biết bắt đầu từ đâu.","Mentor"
-66,"mentor noi hoi nhanh, em ghi khong kip","Mentor"
-67,"Nên có 15 phút hỏi đáp riêng với mentor cho từng nhóm mỗi tuần.","Mentor"
-68,"Hai mentor góp ý ngược nhau, nhóm em không biết sửa theo ai.","Mentor"
-69,"Cách anh ấy chỉ ra lỗi thẳng thắn nhưng vẫn tôn trọng tụi em.","Mentor"
-70,"Em ngại hỏi vì lần trước hỏi bị chê là câu cơ bản.","Mentor"
-71,"Mentor phụ trách nhóm em hay bận, cả tuần chỉ gặp được một lần.","Mentor"
-72,"Nhờ được xem code cùng từng dòng mà em hiểu mình sai ở đâu.","Mentor"
-73,"Người hướng dẫn nên cho ví dụ cụ thể thay vì chỉ nói lý thuyết.","Mentor"
-74,"Cảm ơn anh đã ở lại muộn giúp nhóm em sửa lỗi hôm thứ Sáu.","Mentor"
-75,"Em mong được góp ý ngay trong lúc làm, đừng đợi đến cuối sprint mới nói.","Mentor"
-76,"Có vẻ nhóm nào hỏi nhiều thì được quan tâm hơn, nhóm ít nói bị bỏ quên.","Mentor"
-77,"Anh hướng dẫn giao việc rõ, nói luôn vì sao cần làm như vậy.","Mentor"
-78,"Em cần người chỉ cho cách đọc log lỗi, tự mò mất cả ngày.","Mentor"
-79,"Mentor nên thống nhất một kênh trả lời, lúc thì Slack lúc thì Zalo.","Mentor"
-80,"Buổi 1-1 tuần trước giúp em biết mình cần học thêm gì.","Mentor"
-81,"Nên tổ chức một buổi đá bóng để các nhóm làm quen nhau.","Khác"
-82,"Mọi thứ đều ổn, em không có góp ý gì thêm.","Khác"
-83,"Khi nào thì có giấy xác nhận hoàn thành thực tập ạ?","Khác"
-84,"Em muốn biết sau đợt này có cơ hội ở lại làm chính thức không.","Khác"
-85,"Quán cơm dưới toà nhà dạo này tăng giá, sinh viên ăn hơi đắt.","Khác"
-86,"cam on moi nguoi da tao dieu kien cho em","Khác"
-87,"Có thể phát áo đồng phục cho thực tập sinh không ạ?","Khác"
-88,"Em làm mất thẻ ra vào thì liên hệ ai để làm lại?","Khác"
-89,"Nên có kênh chung để chia sẻ tin tuyển dụng cho sinh viên năm cuối.","Khác"
-90,"Trang gửi góp ý này dùng tiện, em thích vì không phải ghi tên.","Khác"
-91,"Một số bạn nói chuyện riêng to quá, ảnh hưởng người xung quanh.","Khác"
-92,"Em đề xuất chụp ảnh kỷ niệm cả đợt trước khi kết thúc.","Khác"
-93,"Không khí ở đây vui, ai cũng thân thiện.","Khác"
-94,"Em chưa nhận được email mời vào nhóm chung.","Khác"
-95,"Thực tập có được hỗ trợ tiền gửi xe hay ăn trưa không ạ?","Khác"
-96,"Nói chung là tạm được, không có gì đặc biệt.","Khác"
-97,"Mong ban quản lý công khai những góp ý nào đã được xử lý.","Khác"
-98,"Cuối đợt nên có phần thưởng nhỏ cho nhóm làm tốt.","Khác"
-99,"Em bị ghi vắng dù hôm đó có mặt, nhờ kiểm tra lại giúp em.","Khác"
-100,"Em chỉ muốn thử xem hộp góp ý có hoạt động không thôi.","Khác"
-
-101,"Task sprint này chưa rõ yêu cầu, mong mentor giải thích trước deadline.","Dự án"
-102,"Phân công trên Jira chưa hợp lý, nhờ mentor hỗ trợ sắp xếp lại task.","Dự án"
-103,"Tiến độ chức năng bị chậm vì khách hàng đổi yêu cầu, mong mentor góp ý cách xử lý.","Dự án"
-104,"Khối lượng code quá tải trước hạn nộp, em cần mentor hướng dẫn ưu tiên task.","Dự án"
-105,"Quy trình review code chưa rõ, mong mentor thống nhất tiêu chí trước buổi demo.","Dự án"
-106,"Daily kéo dài nhưng task vẫn chưa rõ người phụ trách, mentor giúp nhóm chốt phân công nhé.","Dự án"
-107,"Deadline các chức năng trùng nhau, em mong mentor hỗ trợ lập lại tiến độ sprint.","Dự án"
-108,"Báo cáo Jira chưa phản ánh đúng tiến độ, mong mentor chỉ cách cập nhật task.","Dự án"
-109,"Đề tài có phạm vi rộng hơn kế hoạch, nhờ mentor giúp chia nhỏ khối lượng công việc.","Dự án"
-110,"Khách hàng phản hồi muộn làm trễ demo, mong mentor hướng dẫn cách chốt yêu cầu sớm.","Dự án"
-111,"Task mới được giao sát hạn nộp, em mong mentor xem lại deadline của dự án.","Dự án"
-112,"Sản phẩm chưa có tiêu chí nghiệm thu rõ ràng, nhờ mentor giải thích yêu cầu chức năng.","Dự án"
-113,"Nhóm họp nhiều nhưng tiến độ sprint chậm, mong mentor góp ý cách theo dõi task.","Dự án"
-114,"Biểu mẫu báo cáo có nhiều mục trùng, em muốn mentor hướng dẫn phần nào cần nộp.","Dự án"
-115,"Yêu cầu đổi giữa sprint khiến code phải làm lại, mong mentor hỗ trợ chốt phạm vi.","Dự án"
-116,"Phân công trên Jira chưa ghi rõ deadline, nhờ mentor nhắc nhóm thống nhất tiến độ.","Dự án"
-117,"Khối lượng task chưa chia đều, mong mentor xem lại giao việc trước sprint mới.","Dự án"
-118,"Demo chưa thể hiện đủ chức năng theo yêu cầu khách hàng, em cần mentor góp ý.","Dự án"
-119,"Quy trình nhận task còn thiếu rõ ràng, mong mentor hướng dẫn cách xác nhận yêu cầu.","Dự án"
-120,"Deadline báo cáo và hạn nộp sản phẩm trùng nhau, nhờ mentor tư vấn thứ tự ưu tiên.","Dự án"
-121,"Công nghệ của đề tài chưa được thống nhất, mong mentor hỗ trợ nhóm chốt lựa chọn.","Dự án"
-122,"Task sửa lỗi phát sinh liên tục làm chậm tiến độ, em mong mentor giúp rà lại phạm vi.","Dự án"
-123,"Buổi họp sprint chưa chốt được phân công, nhờ mentor hướng dẫn cách ghi task trên Jira.","Dự án"
-124,"Khách hàng chưa xác nhận biểu mẫu đầu ra, mong mentor giúp làm rõ yêu cầu trước deadline.","Dự án"
-125,"Code tích hợp thường xung đột vào cuối sprint, em cần mentor góp ý quy trình làm việc.","Dự án"
-126,"Sản phẩm có nhiều chức năng ngoài đề tài, mong mentor giúp nhóm xác định phần cần ưu tiên.","Dự án"
-127,"Tiến độ báo cáo bị chậm vì task chưa rõ, nhờ mentor hướng dẫn cách cập nhật Jira.","Dự án"
-128,"Hạn nộp demo quá sát ngày khách hàng đổi yêu cầu, mong mentor hỗ trợ điều chỉnh kế hoạch.","Dự án"
-129,"Daily chưa nêu rõ việc cần làm, mong mentor giúp nhóm phân công task cụ thể hơn.","Dự án"
-130,"Quá tải vì vừa làm chức năng vừa viết biểu mẫu, em cần mentor góp ý giảm phạm vi dự án.","Dự án"
-131,"Task kiểm thử chưa được giao người phụ trách, nhờ mentor bổ sung phân công trên Jira.","Dự án"
-132,"Yêu cầu sản phẩm thay đổi nhiều lần, mong mentor thống nhất quy trình xác nhận với khách hàng.","Dự án"
-133,"Báo cáo tiến độ cần có tiêu chí rõ ràng, em mong mentor cung cấp mẫu theo sprint.","Dự án"
-134,"Nhóm chưa biết ưu tiên chức năng nào cho demo, nhờ mentor tư vấn dựa trên yêu cầu khách hàng.","Dự án"
-135,"Khối lượng task tuần này quá cao, mong mentor xem lại deadline và phân công công việc.","Dự án"
-136,"Quy trình giao việc thiếu thông tin đầu vào, em cần mentor giải thích yêu cầu của task.","Dự án"
-137,"Đề tài chưa có kế hoạch sprint rõ ràng, mong mentor hướng dẫn cách theo dõi tiến độ.","Dự án"
-138,"Khách hàng muốn thêm chức năng sát hạn nộp, nhờ mentor hỗ trợ đánh giá khối lượng phát sinh.","Dự án"
-139,"Code mẫu chưa có hướng dẫn chạy, em mong mentor giải thích quy trình trước khi nhận task.","Dự án"
-140,"Jira có nhiều task trùng nhau, nhờ mentor giúp nhóm dọn backlog và chốt phân công.","Dự án"
-141,"Thời gian họp review chiếm mất buổi làm chức năng, mong mentor góp ý cách tổ chức sprint.","Dự án"
-142,"Tiêu chí hoàn thành task chưa rõ, em cần mentor thống nhất cách nghiệm thu sản phẩm.","Dự án"
-143,"Báo cáo khách hàng chưa khớp với tiến độ thực tế, nhờ mentor hướng dẫn cập nhật số liệu.","Dự án"
-144,"Task sửa giao diện liên tục do yêu cầu chưa rõ, mong mentor giúp chốt mẫu trước khi code.","Dự án"
-145,"Nhóm quá tải vì deadline nhiều môn trùng hạn nộp dự án, em mong mentor tư vấn kế hoạch.","Dự án"
-146,"Phân công chức năng chưa theo chuyên môn, nhờ mentor giúp điều chỉnh task trong sprint.","Dự án"
-147,"Demo bị lùi vì môi trường chạy sản phẩm chưa ổn định, mong mentor hướng dẫn phương án dự phòng.","Dự án"
-148,"Quy trình ghi nhận yêu cầu khách hàng chưa thống nhất, em cần mentor góp ý biểu mẫu.","Dự án"
-149,"Tiến độ sprint khó theo dõi vì task chưa cập nhật, nhờ mentor chỉ cách dùng Jira hiệu quả.","Dự án"
-150,"Hạn nộp báo cáo đến gần nhưng nhóm chưa tổng hợp code, mong mentor hỗ trợ chốt việc cần làm.","Dự án"
-151,"Mentor hướng dẫn cách chia task rõ hơn để nhóm theo kịp deadline sprint.","Mentor"
-152,"Em mong mentor review code sớm để kịp sửa chức năng trước buổi demo.","Mentor"
-153,"Buổi 1-1 giúp em hiểu kiến thức dự án, mong được duy trì đều mỗi sprint.","Mentor"
-154,"Mentor phản hồi về báo cáo còn chung chung, em cần nhận xét cụ thể từng kỹ năng.","Mentor"
-155,"Em mong có workshop hướng dẫn Jira để biết cách cập nhật task và tiến độ.","Mentor"
-156,"Giáo trình hiện chưa giải thích quy trình review code, nhờ mentor bổ sung ví dụ thực hành.","Mentor"
-157,"Mentor hỗ trợ nhanh nhưng chưa giải thích lý do đổi yêu cầu, mong được hướng dẫn kỹ hơn.","Mentor"
-158,"Buổi hỏi đáp về công nghệ của đề tài hơi ngắn, em mong mentor dành thêm thời gian.","Mentor"
-159,"Nhận xét sau khi hoàn thành task chưa nêu điểm cần cải thiện, mong mentor góp ý cụ thể.","Mentor"
-160,"Em cần lộ trình đào tạo để học công cụ trước khi nhận chức năng mới.","Mentor"
-161,"Mentor có thể hướng dẫn cách báo cáo tiến độ và chuẩn bị nội dung cho buổi daily không?","Mentor"
-162,"Bài tập thực hành chưa có lời giải mẫu, mong mentor giải thích cách xử lý lỗi code.","Mentor"
-163,"Phản hồi về sản phẩm đến sau deadline, em mong mentor review bản demo sớm hơn.","Mentor"
-164,"Buổi onboarding chưa hướng dẫn quy trình giao việc, nhờ mentor giới thiệu cách nhận task.","Mentor"
-165,"Mentor nên trả lời câu hỏi trên một kênh thống nhất để nhóm không bỏ lỡ yêu cầu dự án.","Mentor"
-166,"Em mong được hướng dẫn cách đọc log lỗi trước khi tự sửa chức năng.","Mentor"
-167,"Workshop về công nghệ mới khá nhanh, mentor có thể gửi giáo trình để em ôn lại không?","Mentor"
-168,"Buổi review code chưa giải thích các nhận xét, mong mentor hướng dẫn cách sửa từng lỗi.","Mentor"
-169,"Mentor giúp em hiểu yêu cầu khách hàng, nhưng em cần thêm ví dụ để hoàn thành task.","Mentor"
-170,"Lộ trình học chưa gắn với công việc dự án, mong mentor đề xuất bài tập theo sprint.","Mentor"
-171,"Em muốn nhận phản hồi sau mỗi buổi thực hành để cải thiện kỹ năng code.","Mentor"
-172,"Mentor có thể giải đáp cách chuẩn bị demo và trình bày sản phẩm cho khách hàng không?","Mentor"
-173,"Bài giảng về quy trình dự án chưa có phần hỏi đáp, mong mentor bổ sung thời gian trao đổi.","Mentor"
-174,"Em cần mentor nhận xét biểu mẫu báo cáo để biết cách trình bày tiến độ đúng chuẩn.","Mentor"
-175,"Buổi 1-1 thường bị trùng lịch học, mong sắp xếp giờ trao đổi phù hợp hơn.","Mentor"
-176,"Mentor hướng dẫn tốt nhưng lịch hỏi đáp thay đổi sát giờ, em khó chuẩn bị câu hỏi về task.","Mentor"
-177,"Em mong được đào tạo cách dùng công cụ và Jira trước khi bắt đầu sprint mới.","Mentor"
-178,"Phản hồi về chức năng chưa nêu tiêu chí nghiệm thu, nhờ mentor giải thích rõ yêu cầu.","Mentor"
-179,"Mentor có thể chia sẻ lộ trình học để em chuẩn bị kiến thức cho đề tài sắp tới không?","Mentor"
-180,"Bài tập thực hành về API thiếu hướng dẫn, em mong mentor hỗ trợ gỡ lỗi code.","Mentor"
-181,"Nhận xét cuối sprint nên chỉ rõ kỹ năng cần cải thiện và task phù hợp tiếp theo.","Mentor"
-182,"Em muốn có thêm workshop hướng dẫn cách viết báo cáo tiến độ dự án.","Mentor"
-183,"Mentor trả lời câu hỏi muộn nên nhóm chưa kịp chốt chức năng cho buổi demo.","Mentor"
-184,"Giáo trình onboarding chưa hướng dẫn cách nhận task trên Jira, mong được bổ sung.","Mentor"
-185,"Buổi hỏi đáp với mentor nên có lịch cố định để em chủ động sắp xếp công việc.","Mentor"
-186,"Em cần được hướng dẫn cách kiểm thử sản phẩm trước khi gửi khách hàng review.","Mentor"
-187,"Mentor review code kỹ nhưng em mong được giải thích thêm các kiến thức nền liên quan.","Mentor"
-188,"Phản hồi sau bài tập chưa rõ ràng, nhờ mentor nêu ví dụ để em áp dụng vào chức năng.","Mentor"
-189,"Em mong mentor hỗ trợ xác định kỹ năng cần học để hoàn thành đề tài tốt hơn.","Mentor"
-190,"Buổi thực hành thiếu người hướng dẫn, nhóm chưa biết cách xử lý lỗi trong task được giao.","Mentor"
-191,"Mentor nên thống nhất cách đánh giá báo cáo và sản phẩm giữa các nhóm.","Mentor"
-192,"Em cần thêm buổi 1-1 để hỏi về công nghệ và quy trình của dự án.","Mentor"
-193,"Workshop kết thúc chưa có phần giải đáp, mong mentor trả lời các câu hỏi về sprint.","Mentor"
-194,"Mentor có thể góp ý cách viết yêu cầu chức năng để nhóm tránh sửa code nhiều lần không?","Mentor"
-195,"Lộ trình đào tạo chưa đề cập kỹ năng trình bày demo, em mong được hướng dẫn thêm.","Mentor"
-196,"Em muốn nhận xét cụ thể sau mỗi lần review code để tiến bộ qua từng task.","Mentor"
-197,"Mentor hỗ trợ nhiệt tình nhưng tài liệu bài giảng chưa cập nhật công nghệ đang dùng.","Mentor"
-198,"Buổi hỏi đáp về khách hàng thường trùng ca học, mong chuyển sang khung giờ khác.","Mentor"
-199,"Em mong mentor giải thích cách ưu tiên task khi khối lượng công việc tăng cao.","Mentor"
-200,"Onboarding nên có hướng dẫn quy trình báo cáo và kênh nhận phản hồi của mentor.","Mentor"
-201,"Lịch học ca chiều trùng buổi họp dự án, mong đổi sang ca sáng để kịp deadline.","Lịch học"
-202,"Thời khóa biểu tuần này quá dày, em khó hoàn thành task đúng hạn nộp.","Lịch học"
-203,"Lịch nghỉ chưa được thông báo nên nhóm vẫn phân công việc vào ngày nghỉ.","Lịch học"
-204,"Buổi học bù trùng lịch demo sản phẩm, mong đổi lịch để khách hàng tham dự được.","Lịch học"
-205,"Ca sáng bắt đầu quá sớm sau buổi daily tối muộn, mong điều chỉnh giờ học.","Lịch học"
-206,"Lịch học nên tránh ngày hạn nộp báo cáo để nhóm có thời gian hoàn thành dự án.","Lịch học"
-207,"Lịch làm việc và lịch học bù bị trùng, em mong mentor hỗ trợ chọn ca khác.","Lịch học"
-208,"Em xin nghỉ phép buổi sáng vì lịch học ở trường trùng buổi thực hành của công ty.","Lịch học"
-209,"Lịch đổi ca chưa thông báo rõ, em đến nhầm giờ và lỡ buổi hướng dẫn Jira.","Lịch học"
-210,"Buổi học bắt đầu muộn làm trễ lịch review code, mong điều chỉnh giờ cho đúng kế hoạch.","Lịch học"
-211,"Ca làm và ca học liền nhau không có giờ nghỉ, mong sắp xếp lại thời khóa biểu.","Lịch học"
-212,"Lịch nghỉ lễ chưa rõ nên nhóm khó chốt deadline sprint, mong cập nhật sớm.","Lịch học"
-213,"Em muốn đổi sang ca chiều vì buổi sáng có lịch làm việc và họp dự án.","Lịch học"
-214,"Lịch học nên gửi trước một tuần để em sắp xếp buổi 1-1 với mentor.","Lịch học"
-215,"Giờ học thực hành bị trùng buổi demo, mong chuyển buổi để khách hàng vẫn tham dự được.","Lịch học"
-216,"Lịch làm việc tuần tới thay đổi liên tục, em khó dành thời gian hoàn thành task.","Lịch học"
-217,"Ca sáng thiếu thời gian di chuyển sau giờ học ở trường, mong đổi lịch sang buổi chiều.","Lịch học"
-218,"Lịch học bù trùng ngày nghỉ phép đã đăng ký, nhờ kiểm tra và sắp xếp lại giúp em.","Lịch học"
-219,"Thời khóa biểu có hai buổi kiến thức giống nhau, mong thay một buổi bằng workshop thực hành.","Lịch học"
-220,"Em mong lịch nghỉ giữa các buổi rõ hơn để kịp cập nhật báo cáo tiến độ dự án.","Lịch học"
-221,"Buổi học kiến thức nền trùng lịch giao task, mong chuyển giờ để em tham gia đầy đủ.","Lịch học"
-222,"Lịch học bù được báo quá gấp, em không kịp chuẩn bị bài tập và nội dung sprint.","Lịch học"
-223,"Giờ làm thay đổi khiến em trùng ca học với buổi review sản phẩm của nhóm.","Lịch học"
-224,"Lịch học tuần thi nên giảm bớt vì khối lượng task dự án vẫn đang cao.","Lịch học"
-225,"Em xin đổi lịch học vì buổi chiều phải tham gia buổi hỏi đáp với mentor.","Lịch học"
-226,"Ca chiều kết thúc muộn làm em không kịp dự buổi daily của nhóm dự án.","Lịch học"
-227,"Lịch nghỉ chưa cập nhật trên hệ thống, em vẫn nhận task vào ngày đã đăng ký nghỉ phép.","Lịch học"
-228,"Thời khóa biểu nên tránh buổi demo khách hàng để cả nhóm có thể tham gia.","Lịch học"
-229,"Buổi học bù trùng lịch làm việc, mong mentor giúp em chọn một ca học khác.","Lịch học"
-230,"Lịch học thay đổi sát giờ khiến em bỏ lỡ phần thực hành công nghệ mới.","Lịch học"
-231,"Ca học liên tiếp không có nghỉ giữa giờ, em khó tập trung nghe bài giảng.","Lịch học"
-232,"Em muốn đổi lịch nghỉ để tham gia buổi họp chốt yêu cầu với khách hàng.","Lịch học"
-233,"Lịch học nên cố định theo tuần để nhóm chủ động phân công task và deadline.","Lịch học"
-234,"Giờ học buổi sáng trùng lịch làm việc ở trường, mong chuyển sang ca chiều.","Lịch học"
-235,"Lịch đổi ca cần thông báo qua một kênh rõ ràng để em không lỡ workshop.","Lịch học"
-236,"Lịch làm việc và lịch học thực hành quá sát nhau, em không kịp di chuyển đến phòng lab.","Lịch học"
-237,"Buổi học cuối tuần trùng lịch nghỉ phép đã đăng ký, mong được học bù vào ngày khác.","Lịch học"
-238,"Thời khóa biểu chưa ghi rõ giờ bắt đầu, em thường đến muộn phần hướng dẫn task.","Lịch học"
-239,"Lịch học tuần này trùng hai buổi 1-1, mong sắp xếp lại với mentor.","Lịch học"
-240,"Em mong được báo lịch nghỉ sớm để nhóm điều chỉnh tiến độ sprint.","Lịch học"
-241,"Ca sáng bắt đầu đúng giờ nhưng buổi học thường kết thúc muộn, ảnh hưởng lịch làm việc.","Lịch học"
-242,"Buổi học bù nên tránh hạn nộp báo cáo để em có thời gian hoàn thiện nội dung.","Lịch học"
-243,"Lịch học ca chiều trùng buổi review code, mong chuyển sang giờ khác.","Lịch học"
-244,"Em cần lịch làm việc rõ ràng hơn để cân đối giờ học và khối lượng task.","Lịch học"
-245,"Ngày nghỉ giữa các buổi chưa được ghi trong thời khóa biểu, nhóm khó lên kế hoạch sprint.","Lịch học"
-246,"Lịch học thay đổi liên tục làm em lỡ buổi onboarding về quy trình dự án.","Lịch học"
-247,"Em mong có thêm giờ nghỉ giữa ca học để chuẩn bị cho buổi thực hành tiếp theo.","Lịch học"
-248,"Buổi học về Jira trùng giờ làm, mong đổi lịch để em biết cách cập nhật task.","Lịch học"
-249,"Lịch nghỉ phép đã duyệt nhưng vẫn xếp lịch học bù, nhờ kiểm tra lại giúp em.","Lịch học"
-250,"Thời khóa biểu nên gửi sớm để mentor và nhóm thống nhất lịch review sản phẩm.","Lịch học"
-251,"Wifi phòng lab yếu khiến em không tải được giáo trình và tài liệu dự án.","Cơ sở vật chất"
-252,"Máy tính phòng họp chạy chậm, nhóm không kịp sửa code trước buổi demo.","Cơ sở vật chất"
-253,"Phòng học thiếu ổ cắm nên laptop hết pin giữa buổi thực hành.","Cơ sở vật chất"
-254,"Ghế khu vực làm việc bị lung lay, mong sửa trước lịch onboarding tuần tới.","Cơ sở vật chất"
-255,"Màn hình phòng lab bị mờ nên em khó đọc bài giảng của mentor.","Cơ sở vật chất"
-256,"Điều hòa phòng họp quá lạnh, nhóm khó tập trung trao đổi yêu cầu dự án.","Cơ sở vật chất"
-257,"Internet thường mất kết nối lúc daily, làm em không cập nhật được task trên Jira.","Cơ sở vật chất"
-258,"Bàn phím ở chỗ ngồi bị liệt phím, ảnh hưởng việc viết code đúng deadline.","Cơ sở vật chất"
-259,"Phòng học thiếu máy chiếu nên mentor khó trình bày giáo trình cho cả nhóm.","Cơ sở vật chất"
-260,"Tài khoản phần mềm chưa được cấp, em không thể làm bài tập thực hành trên máy công ty.","Cơ sở vật chất"
-261,"Nhà vệ sinh tầng làm việc thiếu giấy, mong kiểm tra thường xuyên như lịch vệ sinh phòng họp.","Cơ sở vật chất"
-262,"Bàn ghế khu vực mentor hướng dẫn đã cũ, mong thay để buổi 1-1 thoải mái hơn.","Cơ sở vật chất"
-263,"Máy chiếu phòng lab không nhận laptop, nhóm không thể trình bày sản phẩm trong buổi demo.","Cơ sở vật chất"
-264,"Chỗ ngồi gần cửa rất ồn, em khó nghe mentor giải thích kiến thức trong giờ học.","Cơ sở vật chất"
-265,"Ổ điện ở phòng thực hành lỏng, máy tính tự ngắt khi em đang sửa chức năng.","Cơ sở vật chất"
-266,"Wifi chập chờn làm buổi workshop trực tuyến bị gián đoạn, mong nâng cấp mạng.","Cơ sở vật chất"
-267,"Phòng họp không có bảng trắng nên nhóm khó vẽ quy trình và thống nhất phân công task.","Cơ sở vật chất"
-268,"Laptop mượn thiếu công cụ lập trình, em cần hỗ trợ cài phần mềm trước sprint mới.","Cơ sở vật chất"
-269,"Đèn phòng học quá tối, em khó đọc tài liệu trong buổi hướng dẫn của mentor.","Cơ sở vật chất"
-270,"Chỗ để xe thường kín khiến em đến muộn ca sáng, ảnh hưởng lịch học thực hành.","Cơ sở vật chất"
-271,"Máy tính phòng lab thiếu RAM nên mở công cụ code và chạy demo rất chậm.","Cơ sở vật chất"
-272,"Phòng họp cách âm kém, tiếng ồn làm mentor và nhóm khó trao đổi về dự án.","Cơ sở vật chất"
-273,"Cây nước gần khu làm việc thường hết nước, mong bổ sung cùng lịch dọn phòng.","Cơ sở vật chất"
-274,"Chuột máy tính bị đơ khi làm bài tập, nhờ thay thiết bị ở phòng thực hành.","Cơ sở vật chất"
-275,"Phần mềm họp trực tuyến chưa có trên máy phòng họp, nhóm khó tham gia hỏi đáp với mentor.","Cơ sở vật chất"
-276,"Mạng văn phòng chậm khiến em không thể nộp báo cáo tiến độ đúng hạn.","Cơ sở vật chất"
-277,"Phòng lab thiếu màn hình rời, nhóm khó review code và kiểm tra chức năng cùng lúc.","Cơ sở vật chất"
-278,"Máy chiếu phòng học bị mờ, mentor khó trình bày sơ đồ quy trình dự án.","Cơ sở vật chất"
-279,"Bàn làm việc thiếu ổ cắm, laptop sắp hết pin khi em đang chạy task.","Cơ sở vật chất"
-280,"Điều hòa văn phòng không hoạt động, em khó tập trung hoàn thành deadline.","Cơ sở vật chất"
-281,"Tài khoản công cụ chưa được cấp nên em không thể tham gia workshop thực hành.","Cơ sở vật chất"
-282,"Phòng họp thiếu ghế, buổi 1-1 với mentor phải dời sang khu vực ồn ào.","Cơ sở vật chất"
-283,"Wifi tầng làm việc không ổn định, cuộc gọi khách hàng về yêu cầu sản phẩm liên tục bị ngắt.","Cơ sở vật chất"
-284,"Bàn phím máy tính phòng lab bị lỗi, em mất nhiều thời gian sửa code cho sprint.","Cơ sở vật chất"
-285,"Phòng học thiếu bảng trắng nên mentor khó giải thích cách phân công task.","Cơ sở vật chất"
-286,"Máy tính mượn không cài phần mềm cần thiết, em chưa làm được bài tập công nghệ mới.","Cơ sở vật chất"
-287,"Màn hình khu vực làm việc bị nhấp nháy, em khó review code trước buổi demo.","Cơ sở vật chất"
-288,"Thang máy thường chờ lâu vào ca sáng, em nhiều lần lỡ giờ học thực hành.","Cơ sở vật chất"
-289,"Phòng họp trực tuyến thiếu tai nghe, nhóm khó nghe mentor hướng dẫn từ xa.","Cơ sở vật chất"
-290,"Ổ cắm ở phòng lab lỏng, máy tự ngắt khi em đang hoàn thành chức năng.","Cơ sở vật chất"
-291,"Khu vực làm việc quá ồn, em khó tập trung viết báo cáo và theo dõi tiến độ.","Cơ sở vật chất"
-292,"Máy chiếu không kết nối được laptop, nhóm không thể trình bày sản phẩm với khách hàng.","Cơ sở vật chất"
-293,"Phần mềm cần cho bài thực hành chưa được cài trên máy, mong hỗ trợ trước buổi học.","Cơ sở vật chất"
-294,"Phòng học quá nóng vì điều hòa hỏng, em khó tập trung nghe mentor giải thích kiến thức.","Cơ sở vật chất"
-295,"Bàn ghế phòng lab không đủ cho cả nhóm, buổi review code phải tổ chức ở hành lang.","Cơ sở vật chất"
-296,"Mạng internet chặn công cụ cần dùng, nhóm không cập nhật được task trên Jira.","Cơ sở vật chất"
-297,"Laptop cấp cho em hết dung lượng, không thể tải dữ liệu để hoàn thành chức năng dự án.","Cơ sở vật chất"
-298,"Phòng họp thiếu bảng trắng nên mentor khó hướng dẫn cách vẽ luồng xử lý.","Cơ sở vật chất"
-299,"Khu để xe quá chật vào giờ học, mong sắp xếp lại để thực tập sinh không bị trễ ca.","Cơ sở vật chất"
-300,"Thiết bị âm thanh phòng học bị rè, em không nghe rõ phần hướng dẫn về deadline và task.","Cơ sở vật chất"
+﻿id,input,expected_topic,annotator_1_priority,annotator_2_priority,expected_priority
+1,Căn tin có thể thêm món ăn chay vào thực đơn buổi trưa không ạ?,Khác,low,low,low
+2,"Dãy bàn cuối phòng không có ổ điện, máy hết pin là phải đổi chỗ.",Cơ sở vật chất,medium,medium,medium
+3,"Điều hoà để lạnh quá, ngồi cả buổi sáng tê hết tay.",Cơ sở vật chất,medium,medium,medium
+4,Em muốn biết thời điểm chuyển khoản phụ cấp hàng tháng để chủ động chi tiêu.,Khác,low,low,low
+5,"Ghế ở Lab nhiều cái bị lung lay, mong được thay.",Cơ sở vật chất,medium,medium,medium
+6,"phong hoc hoi toi, bat het den roi van thay moi mat",Cơ sở vật chất,medium,medium,medium
+7,Cây nước hết nước từ sáng mà đến chiều vẫn chưa có bình mới.,Cơ sở vật chất,medium,medium,medium
+8,"Nhà vệ sinh tầng 4 hay hết giấy, nhờ ban quản lý để ý giúp.",Cơ sở vật chất,medium,medium,medium
+9,"Phòng họp nhỏ cách âm kém, nhóm bên cạnh nói gì cũng nghe thấy.",Cơ sở vật chất,medium,medium,medium
+10,Em đề nghị lắp thêm một bảng trắng để các nhóm vẽ sơ đồ.,Cơ sở vật chất,low,low,low
+11,Mấy bạn dùng laptop màn hình nhỏ rất cần màn hình rời để làm việc.,Cơ sở vật chất,medium,low,medium
+12,"Chỗ để xe chật, đến sau 8 giờ gần như không còn chỗ.",Cơ sở vật chất,medium,medium,medium
+13,"Thang máy giờ cao điểm đợi rất lâu, hôm nào cũng phải leo bộ.",Cơ sở vật chất,medium,medium,medium
+14,"Cửa ra vào phòng Lab bị kẹt, mỗi lần mở kêu rất to.",Cơ sở vật chất,medium,medium,medium
+15,"Phòng mới sạch sẽ, rộng rãi, ngồi làm cả ngày vẫn thoải mái.",Cơ sở vật chất,low,low,low
+16,Buổi trưa không có chỗ nào để ngả lưng nên chiều ai cũng mệt.,Cơ sở vật chất,medium,medium,medium
+17,Đang gọi video với khách thì rớt mạng ba lần liền.,Cơ sở vật chất,medium,medium,medium
+18,"Hôm trước mưa, nước dột xuống ngay cạnh chỗ em ngồi.",Cơ sở vật chất,medium,medium,medium
+19,"Chuột với bàn phím dùng chung cái thì liệt phím, cái thì không nhận.",Cơ sở vật chất,medium,medium,medium
+20,Lúc cả nhóm cùng cắm sạc là bị nhảy cầu dao.,Cơ sở vật chất,high,high,high
+21,"Thông tin người liên hệ khẩn cấp của em đã thay đổi, nhờ cập nhật vào hồ sơ.",Khác,low,medium,medium
+22,Ca chiều bắt đầu 13h30 hơi sớm với các bạn nhà xa về ăn trưa.,Lịch học,medium,medium,medium
+23,Mong có lịch cả tuần từ thứ Hai để em sắp xếp ca làm thêm.,Lịch học,medium,low,low
+24,Công ty có chương trình tặng sách hoặc học bổng cho sinh viên có hoàn cảnh khó khăn không?,Khác,low,low,low
+25,"Thứ Năm bị trùng với giờ thi trên trường, em xin được học bù buổi khác.",Lịch học,medium,medium,medium
+26,cho em hoi tet duong lich co duoc nghi khong a,Lịch học,low,low,low
+27,Nên cho nghỉ giữa giờ khoảng 10 phút mỗi buổi sáng.,Lịch học,low,low,low
+28,Hôm qua em đến đúng giờ nhưng lớp đã chuyển sang buổi chiều mà không ai báo.,Lịch học,medium,medium,medium
+29,"Em thích cách xếp học buổi sáng, tự làm buổi chiều như hiện tại.",Lịch học,low,low,low
+30,"Bắt đầu lúc 8 giờ thì sớm quá, em đi xe buýt gần một tiếng rưỡi mới tới.",Lịch học,medium,medium,medium
+31,Có thể ghi hình buổi training cho bạn nào hôm đó phải lên trường không ạ?,Lịch học,medium,low,medium
+32,Tuần này xếp ba buổi liền nhau nên không còn thời gian ôn lại.,Lịch học,medium,medium,medium
+33,Xin ban quản lý chốt sớm ngày 01/01 có phải đi hay không.,Lịch học,medium,medium,medium
+34,Buổi thứ Ba kết thúc muộn hơn thông báo gần một tiếng.,Lịch học,medium,medium,medium
+35,"Thông báo trên nhóm chat ghi 8h30, trên trang web lại ghi 9h, em không biết theo cái nào.",Lịch học,medium,medium,medium
+36,Em muốn đổi sang ca sáng vì buổi chiều có môn trên trường.,Lịch học,medium,medium,medium
+37,"Nên dời buổi cuối tuần sang giữa tuần, thứ Sáu nhiều bạn phải về quê.",Lịch học,medium,medium,medium
+38,"Các buổi được báo trước ba ngày nên em chủ động được, rất ổn.",Lịch học,low,low,low
+39,Có hôm chờ gần nửa tiếng mới bắt đầu vì đợi đủ người.,Lịch học,medium,medium,medium
+40,Tuần thi cuối kỳ mong được giảm số buổi phải có mặt.,Lịch học,medium,medium,medium
+41,Mong có chương trình thu gom pin cũ để giảm rác thải tại nơi làm việc.,Khác,low,low,low
+42,Ba tuần để làm xong cả sản phẩm là quá gấp với nhóm năm người.,Dự án,medium,medium,medium
+43,"Đề tài sát thực tế, làm xong em có thể đưa vào CV.",Dự án,low,low,low
+44,"Việc chia chưa đều, có bạn ôm ba phần còn có bạn chưa có gì làm.",Dự án,medium,medium,medium
+45,Hạn nộp đề cương với hạn deploy rơi gần như cùng lúc nên nhóm bị dồn việc.,Dự án,medium,medium,medium
+46,Mong có một sản phẩm mẫu của khoá trước để biết làm đến mức nào là đạt.,Dự án,medium,low,low
+47,Em chưa rõ phần thống kê có bắt buộc trong đợt này hay không.,Dự án,medium,medium,medium
+48,nhom em bi tre sprint 1 vi phan backend xong muon,Dự án,medium,medium,medium
+49,"Số lượng biểu mẫu phải điền nhiều quá, mất cả thời gian viết code.",Dự án,medium,medium,medium
+50,Nên cho nhóm tự chọn công nghệ thay vì bắt buộc dùng React.,Dự án,low,low,low
+51,Tiêu chí chấm điểm sản phẩm chưa được công bố nên nhóm không biết ưu tiên gì.,Dự án,medium,medium,medium
+52,"Phạm vi vừa sức, nhóm em làm kịp các chức năng chính.",Dự án,low,low,low
+53,Giữa chừng thêm yêu cầu mới làm nhóm phải sửa lại khá nhiều.,Dự án,medium,medium,medium
+54,"Tài khoản gọi AI hết lượt miễn phí, nhóm không thử tiếp chức năng phân loại được.",Dự án,medium,high,high
+55,"Em chỉ được giao viết tài liệu, em muốn thử làm cả phần code.",Dự án,low,low,low
+56,"Gộp code cuối tuần lần nào cũng xung đột, mất nguyên buổi để sửa.",Dự án,medium,medium,medium
+57,"Hai nhóm làm đề gần giống hệt nhau, nên đa dạng hơn ở đợt sau.",Dự án,low,low,low
+58,"Lần đầu em được làm một thứ có người dùng thật, thấy rất hào hứng.",Dự án,low,low,low
+59,Đến giờ nhóm em vẫn chưa biết khách hàng thật sự cần gì ở trang này.,Dự án,medium,medium,medium
+60,Demo chỉ có 10 phút thì không đủ để trình bày hết những gì đã làm.,Dự án,medium,medium,medium
+61,"Anh mentor giảng dễ hiểu, hỏi gì cũng trả lời cặn kẽ.",Mentor,low,low,low
+62,Có thể cho biết quy định sử dụng ảnh cá nhân trên các kênh truyền thông của công ty không?,Khác,low,low,low
+63,"Mong mentor nhận xét kỹ hơn, em chỉ nhận được đúng chữ OK.",Mentor,medium,medium,medium
+64,Chị hướng dẫn rất kiên nhẫn dù em hỏi đi hỏi lại một lỗi.,Mentor,low,low,low
+65,"Mỗi lần hỏi thì được bảo tự tìm trên mạng, em không biết bắt đầu từ đâu.",Mentor,medium,medium,medium
+66,"mentor noi hoi nhanh, em ghi khong kip",Mentor,medium,medium,medium
+67,"Thẻ nhân viên của em bị in sai tên, nhờ đổi lại thông tin cho đúng.",Khác,medium,medium,medium
+68,"Hai mentor góp ý ngược nhau, nhóm em không biết sửa theo ai.",Mentor,medium,medium,medium
+69,Cách anh ấy chỉ ra lỗi thẳng thắn nhưng vẫn tôn trọng tụi em.,Mentor,low,low,low
+70,Em ngại hỏi vì lần trước hỏi bị chê là câu cơ bản.,Mentor,medium,medium,medium
+71,Em muốn tìm hiểu chính sách bảo hiểm tai nạn áp dụng cho sinh viên trong thời gian tham gia.,Khác,low,low,low
+72,Nhờ được xem code cùng từng dòng mà em hiểu mình sai ở đâu.,Mentor,low,low,low
+73,Người hướng dẫn nên cho ví dụ cụ thể thay vì chỉ nói lý thuyết.,Mentor,medium,medium,medium
+74,Cảm ơn anh đã ở lại muộn giúp nhóm em sửa lỗi hôm thứ Sáu.,Mentor,low,low,low
+75,"Em mong được góp ý ngay trong lúc làm, đừng đợi đến cuối sprint mới nói.",Mentor,medium,medium,medium
+76,"Có vẻ nhóm nào hỏi nhiều thì được quan tâm hơn, nhóm ít nói bị bỏ quên.",Mentor,medium,medium,medium
+77,"Anh hướng dẫn giao việc rõ, nói luôn vì sao cần làm như vậy.",Mentor,low,low,low
+78,"Em cần người chỉ cho cách đọc log lỗi, tự mò mất cả ngày.",Mentor,medium,medium,medium
+79,"Mentor nên thống nhất một kênh trả lời, lúc thì Slack lúc thì Zalo.",Mentor,medium,medium,medium
+80,Buổi 1-1 tuần trước giúp em biết mình cần học thêm gì.,Mentor,low,low,low
+81,Mong có thêm lựa chọn nước uống không đường tại khu ăn uống.,Khác,low,low,low
+82,"Mọi thứ đều ổn, em không có góp ý gì thêm.",Khác,low,low,low
+83,Em đề xuất có kệ trao đổi đồ dùng cũ để sinh viên tặng lại vật dụng không còn sử dụng.,Khác,low,low,low
+84,Em muốn biết sau đợt này có cơ hội ở lại làm chính thức không.,Khác,low,low,low
+85,"Quán cơm dưới toà nhà dạo này tăng giá, sinh viên ăn hơi đắt.",Khác,low,low,low
+86,cam on moi nguoi da tao dieu kien cho em,Khác,low,low,low
+87,Có thể phát áo đồng phục cho thực tập sinh không ạ?,Khác,low,low,low
+88,Em làm mất thẻ ra vào thì liên hệ ai để làm lại?,Khác,medium,medium,medium
+89,Nên có kênh chung để chia sẻ tin tuyển dụng cho sinh viên năm cuối.,Khác,low,low,low
+90,"Trang gửi góp ý này dùng tiện, em thích vì không phải ghi tên.",Khác,low,low,low
+91,"Một số bạn nói chuyện riêng to quá, ảnh hưởng người xung quanh.",Khác,medium,medium,medium
+92,Em đề xuất chụp ảnh kỷ niệm cả đợt trước khi kết thúc.,Khác,low,low,low
+93,"Không khí ở đây vui, ai cũng thân thiện.",Khác,low,low,low
+94,Em chưa nhận được email mời vào nhóm chung.,Khác,medium,medium,medium
+95,Thực tập có được hỗ trợ tiền gửi xe hay ăn trưa không ạ?,Khác,low,low,low
+96,"Nói chung là tạm được, không có gì đặc biệt.",Khác,low,low,low
+97,Mong ban quản lý công khai những góp ý nào đã được xử lý.,Khác,low,low,low
+98,Cuối đợt nên có phần thưởng nhỏ cho nhóm làm tốt.,Khác,low,low,low
+99,"Em bị ghi vắng dù hôm đó có mặt, nhờ kiểm tra lại giúp em.",Khác,medium,medium,medium
+100,Em chỉ muốn thử xem hộp góp ý có hoạt động không thôi.,Khác,low,low,low
+101,Em muốn chuyển buổi demo sang buổi sáng vì ca chiều trùng lịch học ở trường.,Lịch học,medium,medium,medium
+102,"Phân công trên Jira chưa hợp lý, nhờ mentor hỗ trợ sắp xếp lại task.",Dự án,medium,medium,medium
+103,"Khách hàng đề nghị bổ sung báo cáo ngay trước hạn nộp, mong mentor tư vấn cách cập nhật sản phẩm.",Dự án,medium,high,high
+104,"Khối lượng code quá tải trước hạn nộp, em cần mentor hướng dẫn ưu tiên task.",Dự án,high,high,high
+105,"Quy trình review code chưa rõ, mong mentor thống nhất tiêu chí trước buổi demo.",Dự án,medium,medium,medium
+106,"Daily kéo dài nhưng task vẫn chưa rõ người phụ trách, mentor giúp nhóm chốt phân công nhé.",Dự án,medium,medium,medium
+107,"Deadline các chức năng trùng nhau, em mong mentor hỗ trợ lập lại tiến độ sprint.",Dự án,high,medium,medium
+108,"Báo cáo Jira chưa phản ánh đúng tiến độ, mong mentor chỉ cách cập nhật task.",Dự án,medium,medium,medium
+109,Phòng lab đóng cửa sớm khiến em không kịp chạy sản phẩm trước buổi demo.,Cơ sở vật chất,high,medium,high
+110,"Khách hàng phản hồi muộn làm trễ demo, mong mentor hướng dẫn cách chốt yêu cầu sớm.",Dự án,high,medium,high
+111,"Task mới được giao sát hạn nộp, em mong mentor xem lại deadline của dự án.",Dự án,high,high,high
+112,"Sản phẩm chưa có tiêu chí nghiệm thu rõ ràng, nhờ mentor giải thích yêu cầu chức năng.",Dự án,medium,medium,medium
+113,"Nhóm họp nhiều nhưng tiến độ sprint chậm, mong mentor góp ý cách theo dõi task.",Dự án,medium,medium,medium
+114,"Biểu mẫu báo cáo có nhiều mục trùng, em muốn mentor hướng dẫn phần nào cần nộp.",Dự án,medium,medium,medium
+115,"Ca làm của em thường trùng buổi thực hành kiểm thử, mong sắp xếp lại lịch học.",Lịch học,medium,medium,medium
+116,"Phân công trên Jira chưa ghi rõ deadline, nhờ mentor nhắc nhóm thống nhất tiến độ.",Dự án,medium,medium,medium
+117,"Khối lượng task chưa chia đều, mong mentor xem lại giao việc trước sprint mới.",Dự án,medium,medium,medium
+118,"Demo chưa thể hiện đủ chức năng theo yêu cầu khách hàng, em cần mentor góp ý.",Dự án,high,medium,medium
+119,"Lịch nhận task chưa phù hợp với ca học, mong nhóm điều chỉnh thời gian phân công.",Lịch học,medium,medium,medium
+120,"Deadline báo cáo và hạn nộp sản phẩm trùng nhau, nhờ mentor tư vấn thứ tự ưu tiên.",Dự án,high,medium,medium
+121,"Công nghệ của đề tài chưa được thống nhất, mong mentor hỗ trợ nhóm chốt lựa chọn.",Dự án,medium,medium,medium
+122,"Task sửa lỗi phát sinh liên tục làm chậm tiến độ, em mong mentor giúp rà lại phạm vi.",Dự án,medium,medium,medium
+123,"Buổi họp sprint chưa chốt được phân công, nhờ mentor hướng dẫn cách ghi task trên Jira.",Dự án,medium,medium,medium
+124,"Khách hàng chưa xác nhận biểu mẫu đầu ra, mong mentor giúp làm rõ yêu cầu trước deadline.",Dự án,medium,medium,medium
+125,"Code tích hợp thường xung đột vào cuối sprint, em cần mentor góp ý quy trình làm việc.",Dự án,medium,medium,medium
+126,"Laptop dùng chung không đủ cấu hình chạy sản phẩm, mong cấp máy phù hợp cho buổi demo.",Cơ sở vật chất,medium,medium,medium
+127,"Tiến độ báo cáo bị chậm vì task chưa rõ, nhờ mentor hướng dẫn cách cập nhật Jira.",Dự án,medium,medium,medium
+128,"Hạn nộp demo quá sát ngày khách hàng đổi yêu cầu, mong mentor hỗ trợ điều chỉnh kế hoạch.",Dự án,high,high,high
+129,"Daily chưa nêu rõ việc cần làm, mong mentor giúp nhóm phân công task cụ thể hơn.",Dự án,medium,medium,medium
+130,Em mong đổi ca học để tham dự workshop hướng dẫn cách viết báo cáo.,Lịch học,low,low,low
+131,"Task kiểm thử chưa được giao người phụ trách, nhờ mentor bổ sung phân công trên Jira.",Dự án,medium,medium,medium
+132,Mentor có thể hướng dẫn cách chuẩn bị báo cáo kiểm thử sau mỗi chức năng không?,Mentor,low,low,low
+133,"Báo cáo tiến độ cần có tiêu chí rõ ràng, em mong mentor cung cấp mẫu theo sprint.",Dự án,medium,low,low
+134,"Nhóm chưa biết ưu tiên chức năng nào cho demo, nhờ mentor tư vấn dựa trên yêu cầu khách hàng.",Dự án,medium,medium,medium
+135,"Khối lượng task tuần này quá cao, mong mentor xem lại deadline và phân công công việc.",Dự án,medium,medium,medium
+136,"Phân công công việc trên Jira nên ghi rõ người phụ trách, mentor góp ý giúp để tránh bỏ sót task.",Dự án,medium,low,medium
+137,"Buổi 1-1 thường được xếp trong ca học, mong thống nhất lịch hẹn với mentor.",Lịch học,medium,medium,medium
+138,"Khách hàng muốn thêm chức năng sát hạn nộp, nhờ mentor hỗ trợ đánh giá khối lượng phát sinh.",Dự án,high,high,high
+139,"Code mẫu chưa có hướng dẫn chạy, em mong mentor giải thích quy trình trước khi nhận task.",Dự án,medium,medium,medium
+140,"Jira có nhiều task trùng nhau, nhờ mentor giúp nhóm dọn backlog và chốt phân công.",Dự án,medium,medium,medium
+141,"Thời gian họp review chiếm mất buổi làm chức năng, mong mentor góp ý cách tổ chức sprint.",Dự án,medium,medium,medium
+142,Mentor có thể nhận xét bài tập thực hành sau mỗi buổi để em cải thiện kỹ năng code?,Mentor,low,low,low
+143,"Báo cáo khách hàng chưa khớp với tiến độ thực tế, nhờ mentor hướng dẫn cập nhật số liệu.",Dự án,medium,medium,medium
+144,"Phần mềm quản lý backlog thường lỗi khi nhóm giao việc, mong được cấp công cụ ổn định hơn.",Cơ sở vật chất,medium,medium,medium
+145,"Nhóm quá tải vì deadline nhiều môn trùng hạn nộp dự án, em mong mentor tư vấn kế hoạch.",Dự án,medium,medium,medium
+146,"Phân công chức năng chưa theo chuyên môn, nhờ mentor giúp điều chỉnh task trong sprint.",Dự án,medium,medium,medium
+147,"Demo bị lùi vì môi trường chạy sản phẩm chưa ổn định, mong mentor hướng dẫn phương án dự phòng.",Dự án,high,high,high
+148,Em mong có thêm buổi thực hành công nghệ để áp dụng vào chức năng đang code.,Mentor,low,low,low
+149,"Tiến độ sprint khó theo dõi vì task chưa cập nhật, nhờ mentor chỉ cách dùng Jira hiệu quả.",Dự án,medium,medium,medium
+150,"Hạn nộp báo cáo đến gần nhưng nhóm chưa tổng hợp code, mong mentor hỗ trợ chốt việc cần làm.",Dự án,high,high,high
+151,Mentor hướng dẫn cách chia task rõ hơn để nhóm theo kịp deadline sprint.,Mentor,medium,low,medium
+152,Em mong mentor review code sớm để kịp sửa chức năng trước buổi demo.,Mentor,medium,medium,medium
+153,Em muốn mentor góp ý bản trình bày demo để cải thiện kỹ năng thuyết trình sản phẩm.,Mentor,low,low,low
+154,"Mentor phản hồi về báo cáo còn chung chung, em cần nhận xét cụ thể từng kỹ năng.",Mentor,medium,medium,medium
+155,Em mong có workshop hướng dẫn Jira để biết cách cập nhật task và tiến độ.,Mentor,low,low,low
+156,"Giáo trình hiện chưa giải thích quy trình review code, nhờ mentor bổ sung ví dụ thực hành.",Mentor,medium,medium,medium
+157,"Mentor hỗ trợ nhanh nhưng chưa giải thích lý do đổi yêu cầu, mong được hướng dẫn kỹ hơn.",Mentor,medium,medium,medium
+158,Em mong mentor góp ý cách sắp xếp bài tập theo mức độ khó để tự học công nghệ hiệu quả hơn.,Mentor,low,low,low
+159,"Nhận xét sau khi hoàn thành task chưa nêu điểm cần cải thiện, mong mentor góp ý cụ thể.",Mentor,medium,medium,medium
+160,Em cần lộ trình đào tạo để học công cụ trước khi nhận chức năng mới.,Mentor,medium,low,low
+161,Mentor có thể hướng dẫn cách báo cáo tiến độ và chuẩn bị nội dung cho buổi daily không?,Mentor,medium,low,medium
+162,"Bài tập thực hành chưa có lời giải mẫu, mong mentor giải thích cách xử lý lỗi code.",Mentor,medium,medium,medium
+163,"Phản hồi về sản phẩm đến sau deadline, em mong mentor review bản demo sớm hơn.",Mentor,high,medium,medium
+164,"Buổi onboarding chưa hướng dẫn quy trình giao việc, nhờ mentor giới thiệu cách nhận task.",Mentor,medium,medium,medium
+165,Em mong mentor hướng dẫn cách chuẩn bị nội dung báo cáo sau khi hoàn thành task.,Mentor,low,low,low
+166,Em mong được hướng dẫn cách đọc log lỗi trước khi tự sửa chức năng.,Mentor,medium,low,medium
+167,"Workshop về công nghệ mới khá nhanh, mentor có thể gửi giáo trình để em ôn lại không?",Mentor,medium,low,low
+168,"Buổi review code chưa giải thích các nhận xét, mong mentor hướng dẫn cách sửa từng lỗi trong task.",Mentor,medium,medium,medium
+169,"Mentor giúp em hiểu yêu cầu khách hàng, nhưng em cần thêm ví dụ để hoàn thành task.",Mentor,medium,low,low
+170,"Lộ trình học chưa gắn với công việc dự án, mong mentor đề xuất bài tập theo sprint.",Mentor,low,medium,medium
+171,Em muốn nhận phản hồi sau mỗi buổi thực hành để cải thiện kỹ năng code.,Mentor,low,low,low
+172,Mentor có thể giải đáp cách chuẩn bị demo và trình bày sản phẩm cho khách hàng không?,Mentor,medium,low,low
+173,"Bài giảng về quy trình dự án chưa có phần hỏi đáp, mong mentor bổ sung thời gian trao đổi.",Mentor,low,medium,medium
+174,Em cần mentor nhận xét biểu mẫu báo cáo để biết cách trình bày tiến độ đúng chuẩn.,Mentor,medium,low,low
+175,"Buổi 1-1 thường bị trùng lịch học, mong sắp xếp giờ trao đổi phù hợp hơn.",Mentor,medium,medium,medium
+176,Mentor có thể hướng dẫn cách viết test cho task trước khi nhóm đưa chức năng lên demo?,Mentor,medium,low,medium
+177,Em mong được đào tạo cách dùng công cụ và Jira trước khi bắt đầu sprint mới.,Mentor,medium,low,medium
+178,"Phản hồi về chức năng chưa nêu tiêu chí nghiệm thu, nhờ mentor giải thích rõ yêu cầu.",Mentor,medium,medium,medium
+179,Mentor có thể chia sẻ lộ trình học để em chuẩn bị kiến thức cho đề tài sắp tới không?,Mentor,low,low,low
+180,"Bài tập thực hành về API thiếu hướng dẫn, em mong mentor hỗ trợ gỡ lỗi code.",Mentor,medium,medium,medium
+181,Nhận xét cuối sprint nên chỉ rõ kỹ năng cần cải thiện và task phù hợp tiếp theo.,Mentor,low,low,low
+182,Em muốn có thêm workshop hướng dẫn cách viết báo cáo tiến độ dự án.,Mentor,low,low,low
+183,"Bài giảng về quy trình kiểm thử còn thiếu ví dụ, mong mentor bổ sung buổi thực hành.",Mentor,medium,medium,medium
+184,"Giáo trình onboarding chưa hướng dẫn cách nhận task trên Jira, mong được bổ sung.",Mentor,medium,medium,medium
+185,Em mong mentor góp ý cách trình bày kết quả kiểm thử trong báo cáo cuối sprint.,Mentor,low,low,low
+186,Em cần được hướng dẫn cách kiểm thử sản phẩm trước khi gửi khách hàng review.,Mentor,medium,low,medium
+187,Mentor review code kỹ nhưng em mong được giải thích thêm kiến thức công nghệ áp dụng cho sản phẩm.,Mentor,medium,low,medium
+188,"Phản hồi sau bài tập chưa rõ ràng, nhờ mentor nêu ví dụ để em áp dụng vào chức năng.",Mentor,medium,medium,medium
+189,Em mong mentor hỗ trợ xác định kỹ năng cần học để hoàn thành đề tài tốt hơn.,Mentor,low,low,low
+190,"Buổi thực hành thiếu người hướng dẫn, nhóm chưa biết cách xử lý lỗi trong task được giao.",Mentor,medium,medium,medium
+191,Mentor nên thống nhất cách đánh giá báo cáo và sản phẩm giữa các nhóm.,Mentor,medium,medium,medium
+192,Em mong có tài liệu hướng dẫn công nghệ để tự học trước khi nhận task mới.,Mentor,low,low,low
+193,"Workshop kết thúc chưa có phần giải đáp, mong mentor trả lời các câu hỏi về sprint.",Mentor,medium,medium,medium
+194,Mentor có thể góp ý cách viết yêu cầu chức năng để nhóm tránh sửa code nhiều lần không?,Mentor,medium,low,medium
+195,"Lộ trình đào tạo chưa đề cập kỹ năng trình bày demo, em mong được hướng dẫn thêm.",Mentor,low,low,low
+196,Em muốn nhận xét cụ thể sau mỗi lần review code để tiến bộ qua từng task.,Mentor,medium,low,medium
+197,Mentor hỗ trợ nhiệt tình nhưng tài liệu bài giảng chưa cập nhật công nghệ đang dùng.,Mentor,medium,low,medium
+198,"Buổi hỏi đáp về khách hàng thường trùng ca học, mong chuyển sang khung giờ khác.",Mentor,medium,medium,medium
+199,Em mong mentor giải thích cách ưu tiên task khi khối lượng công việc tăng cao.,Mentor,medium,low,medium
+200,Onboarding nên có hướng dẫn quy trình báo cáo và kênh nhận phản hồi của mentor.,Mentor,medium,low,medium
+201,"Lịch học ca chiều trùng buổi họp dự án, mong đổi sang ca sáng để kịp deadline.",Lịch học,medium,medium,medium
+202,"Thời khóa biểu tuần này quá dày, em khó hoàn thành task đúng hạn nộp.",Lịch học,medium,medium,medium
+203,Lịch nghỉ chưa được thông báo nên nhóm vẫn phân công việc vào ngày nghỉ.,Lịch học,medium,medium,medium
+204,"Buổi học bù trùng lịch demo sản phẩm, mong đổi lịch để khách hàng tham dự được.",Lịch học,medium,medium,medium
+205,"Ca sáng bắt đầu quá sớm sau buổi daily tối muộn, mong điều chỉnh giờ học.",Lịch học,medium,medium,medium
+206,Lịch học nên tránh ngày hạn nộp báo cáo để nhóm có thời gian hoàn thành dự án.,Lịch học,medium,low,medium
+207,"Lịch làm việc và lịch học bù bị trùng, em mong mentor hỗ trợ chọn ca khác.",Lịch học,medium,medium,medium
+208,Em xin nghỉ phép buổi sáng vì lịch học ở trường trùng buổi thực hành của công ty.,Lịch học,medium,medium,medium
+209,"Lịch đổi ca chưa thông báo rõ, em đến nhầm giờ và lỡ buổi hướng dẫn Jira.",Lịch học,medium,medium,medium
+210,"Buổi học bắt đầu muộn làm trễ lịch review code, mong điều chỉnh giờ cho đúng kế hoạch.",Lịch học,medium,medium,medium
+211,"Ca làm và ca học liền nhau không có giờ nghỉ, khiến em khó hoàn thành task đúng hạn.",Lịch học,medium,medium,medium
+212,"Lịch nghỉ lễ chưa rõ nên nhóm khó chốt deadline sprint, mong cập nhật sớm.",Lịch học,medium,medium,medium
+213,Em muốn đổi sang ca chiều vì buổi sáng có lịch làm việc và họp dự án.,Lịch học,medium,medium,medium
+214,Lịch học nên gửi trước một tuần để em sắp xếp buổi 1-1 với mentor.,Lịch học,medium,low,medium
+215,"Giờ học thực hành bị trùng buổi demo, mong chuyển buổi để khách hàng vẫn tham dự được.",Lịch học,medium,medium,medium
+216,"Lịch làm việc tuần tới thay đổi liên tục, em khó dành thời gian hoàn thành task.",Lịch học,medium,medium,medium
+217,"Ca sáng thiếu thời gian di chuyển sau giờ học ở trường, mong đổi lịch để kịp buổi review code.",Lịch học,medium,medium,medium
+218,"Lịch học bù trùng ngày nghỉ phép đã đăng ký, khiến em trễ deadline nộp bài tập.",Lịch học,high,medium,high
+219,"Thời khóa biểu có hai buổi kiến thức giống nhau, mong thay một buổi bằng workshop thực hành.",Lịch học,low,low,low
+220,Em mong lịch nghỉ giữa các buổi rõ hơn để kịp cập nhật báo cáo tiến độ dự án.,Lịch học,medium,medium,medium
+221,"Buổi học kiến thức nền trùng lịch giao task, mong chuyển giờ để em tham gia đầy đủ.",Lịch học,medium,medium,medium
+222,Công ty có thể gửi bảng kê các khoản khấu trừ để em đối chiếu thu nhập tháng này không?,Khác,low,low,low
+223,Giờ làm thay đổi khiến em trùng ca học với buổi review sản phẩm của nhóm.,Lịch học,medium,medium,medium
+224,Lịch học tuần thi nên giảm bớt vì khối lượng task dự án vẫn đang cao.,Lịch học,medium,medium,medium
+225,Em xin đổi lịch học vì buổi chiều phải tham gia buổi hỏi đáp với mentor.,Lịch học,medium,medium,medium
+226,"Lịch ca làm đang trùng giờ học ở trường, mong điều chỉnh ca học để em hoàn thành task.",Lịch học,medium,medium,medium
+227,"Lịch nghỉ chưa cập nhật trên hệ thống, em vẫn nhận task vào ngày đã đăng ký nghỉ phép.",Lịch học,medium,medium,medium
+228,Thời khóa biểu nên tránh buổi demo khách hàng để cả nhóm có thể tham gia.,Lịch học,medium,medium,medium
+229,"Buổi học bù trùng lịch làm việc, mong mentor giúp em chọn một ca học khác.",Lịch học,medium,medium,medium
+230,"Phòng học thiếu tai nghe cho phần thực hành trực tuyến, mong bổ sung thiết bị.",Cơ sở vật chất,medium,medium,medium
+231,"Ca học liên tiếp không có nghỉ giữa giờ, em khó tập trung nghe bài giảng.",Lịch học,medium,medium,medium
+232,Em muốn đổi lịch nghỉ để tham gia buổi họp chốt yêu cầu với khách hàng.,Lịch học,medium,medium,medium
+233,Lịch học nên cố định theo tuần để nhóm chủ động phân công task và deadline.,Lịch học,medium,low,medium
+234,"Giờ học buổi sáng trùng lịch làm việc ở trường, em không kịp buổi review code của nhóm.",Lịch học,medium,medium,medium
+235,Em mong được hướng dẫn cách chấm công trên phần mềm khi tham gia workshop bên ngoài.,Cơ sở vật chất,low,low,low
+236,"Lịch làm việc và lịch học thực hành quá sát nhau, em không kịp di chuyển đến phòng lab.",Lịch học,medium,medium,medium
+237,"Buổi học cuối tuần trùng lịch nghỉ phép đã đăng ký, mong đổi để kịp deadline task.",Lịch học,high,medium,high
+238,"Thời khóa biểu chưa ghi rõ giờ bắt đầu, em thường đến muộn phần hướng dẫn task.",Lịch học,medium,medium,medium
+239,"Lịch học tuần này trùng hai buổi 1-1, mong sắp xếp lại với mentor.",Lịch học,medium,medium,medium
+240,Em mong được báo lịch nghỉ sớm để nhóm điều chỉnh tiến độ sprint.,Lịch học,medium,low,medium
+241,Bài tập thực hành nên có thêm phần kiểm thử để em áp dụng kiến thức vào chức năng.,Mentor,low,low,low
+242,Buổi học bù nên tránh hạn nộp báo cáo để em có thời gian hoàn thiện nội dung.,Lịch học,medium,low,medium
+243,"Lịch học ca chiều trùng buổi review code, mong chuyển sang giờ khác.",Lịch học,medium,medium,medium
+244,Em cần lịch làm việc rõ ràng hơn để cân đối giờ học và khối lượng task.,Lịch học,medium,medium,medium
+245,"Ngày nghỉ giữa các buổi chưa được ghi trong thời khóa biểu, nhóm khó lên kế hoạch sprint.",Lịch học,medium,medium,medium
+246,Lịch học thay đổi liên tục làm em lỡ buổi onboarding về quy trình dự án.,Lịch học,medium,medium,medium
+247,Em mong có thêm giờ nghỉ giữa ca học để chuẩn bị cho buổi thực hành tiếp theo.,Lịch học,medium,low,medium
+248,"Buổi học về Jira trùng giờ làm, mong đổi lịch để em biết cách cập nhật task.",Lịch học,medium,medium,medium
+249,"Lịch nghỉ phép đã duyệt nhưng vẫn xếp lịch học bù, ảnh hưởng tiến độ sprint.",Lịch học,medium,medium,medium
+250,Thời khóa biểu nên gửi sớm để mentor và nhóm thống nhất lịch review sản phẩm.,Lịch học,medium,low,medium
+251,"Task kiểm thử thiếu dữ liệu mẫu nên em chưa đánh giá được chất lượng chức năng, mong mentor hướng dẫn.",Dự án,medium,medium,medium
+252,"Máy tính phòng họp chạy chậm, nhóm không kịp sửa code trước buổi demo.",Cơ sở vật chất,high,medium,high
+253,Buổi học thực hành nên có thêm hướng dẫn sử dụng công cụ quản lý task.,Mentor,low,low,low
+254,"Ghế khu vực làm việc bị lung lay, mong sửa trước lịch onboarding tuần tới.",Cơ sở vật chất,medium,medium,medium
+255,Màn hình phòng lab bị mờ nên em khó đọc bài giảng của mentor.,Cơ sở vật chất,medium,medium,medium
+256,"Điều hòa phòng họp quá lạnh, nhóm khó tập trung trao đổi yêu cầu dự án.",Cơ sở vật chất,medium,medium,medium
+257,Em mong đổi giờ làm để tham gia buổi review code cùng mentor và nhóm.,Lịch học,medium,medium,medium
+258,"Bàn phím ở chỗ ngồi bị liệt phím, ảnh hưởng việc viết code đúng deadline.",Cơ sở vật chất,high,medium,high
+259,Phòng học thiếu máy chiếu nên mentor khó trình bày giáo trình cho cả nhóm.,Cơ sở vật chất,medium,medium,medium
+260,"Tài khoản phần mềm chưa được cấp, em không thể làm bài tập thực hành trên máy công ty.",Cơ sở vật chất,medium,high,high
+261,"Nhà vệ sinh tầng làm việc thiếu giấy, mong kiểm tra thường xuyên như lịch vệ sinh phòng họp.",Cơ sở vật chất,medium,medium,medium
+262,"Bàn ghế khu vực mentor hướng dẫn đã cũ, mong thay để buổi 1-1 thoải mái hơn.",Cơ sở vật chất,low,low,low
+263,Em mong mentor nhận xét bài tập kiểm thử chức năng để biết phần nào cần ôn.,Mentor,low,low,low
+264,"Chỗ ngồi gần cửa rất ồn, em khó nghe mentor giải thích kiến thức trong giờ học.",Cơ sở vật chất,medium,medium,medium
+265,Mentor có thể gửi bài tập code mẫu để em luyện trước buổi review chức năng?,Mentor,low,low,low
+266,Lịch làm việc thay đổi khiến em khó tham gia buổi thực hành với mentor.,Lịch học,medium,medium,medium
+267,Phòng họp không có bảng trắng nên nhóm khó vẽ quy trình và thống nhất phân công task.,Cơ sở vật chất,medium,medium,medium
+268,"Laptop mượn thiếu công cụ lập trình, em cần hỗ trợ cài phần mềm trước sprint mới.",Cơ sở vật chất,medium,medium,medium
+269,"Đèn phòng học quá tối, em khó đọc tài liệu trong buổi hướng dẫn của mentor.",Cơ sở vật chất,medium,medium,medium
+270,"Chỗ để xe thường kín khiến em đến muộn ca sáng, ảnh hưởng lịch học thực hành.",Cơ sở vật chất,medium,medium,medium
+271,Máy tính phòng lab thiếu RAM nên mở công cụ code và chạy demo rất chậm.,Cơ sở vật chất,medium,medium,medium
+272,"Phòng họp cách âm kém, tiếng ồn làm mentor và nhóm khó trao đổi về dự án.",Cơ sở vật chất,medium,medium,medium
+273,"Cây nước gần khu làm việc thường hết nước, mong bổ sung cùng lịch dọn phòng.",Cơ sở vật chất,medium,medium,medium
+274,"Chuột máy tính bị đơ khi làm bài tập, nhờ thay thiết bị ở phòng thực hành.",Cơ sở vật chất,medium,medium,medium
+275,"Phần mềm họp trực tuyến chưa có trên máy phòng họp, nhóm khó tham gia hỏi đáp với mentor.",Cơ sở vật chất,medium,medium,medium
+276,Em mong mentor hướng dẫn cách trình bày báo cáo tiến độ khi có nhiều task cùng lúc.,Mentor,medium,low,medium
+277,"Phòng lab thiếu màn hình rời, nhóm khó review code và kiểm tra chức năng cùng lúc.",Cơ sở vật chất,medium,medium,medium
+278,Buổi học về kiểm thử nên có thêm bài tập thực tế để nhóm áp dụng cho sản phẩm.,Mentor,low,low,low
+279,Thời khóa biểu nên chừa thời gian để em chuẩn bị máy tính và công cụ trước buổi học.,Lịch học,low,low,low
+280,"Điều hòa văn phòng không hoạt động, em khó tập trung hoàn thành deadline.",Cơ sở vật chất,medium,medium,medium
+281,Tài khoản công cụ chưa được cấp nên em không thể tham gia workshop thực hành.,Cơ sở vật chất,medium,high,high
+282,"Phòng họp thiếu ghế, buổi 1-1 với mentor phải dời sang khu vực ồn ào.",Cơ sở vật chất,medium,medium,medium
+283,Em mong mentor hướng dẫn cách trình bày báo cáo khi khách hàng yêu cầu cập nhật sản phẩm.,Mentor,medium,low,medium
+284,"Bàn phím máy tính phòng lab bị lỗi, em mất nhiều thời gian sửa code cho sprint.",Cơ sở vật chất,medium,medium,medium
+285,Phòng học thiếu bảng trắng nên mentor khó giải thích cách phân công task.,Cơ sở vật chất,medium,medium,medium
+286,"Máy tính mượn không cài phần mềm cần thiết, em chưa làm được bài tập công nghệ mới.",Cơ sở vật chất,medium,high,high
+287,"Màn hình khu vực làm việc bị nhấp nháy, em khó review code trước buổi demo.",Cơ sở vật chất,medium,medium,medium
+288,"Thang máy thường chờ lâu vào ca sáng, em nhiều lần lỡ giờ học thực hành.",Cơ sở vật chất,medium,medium,medium
+289,"Phòng họp trực tuyến thiếu tai nghe, nhóm khó nghe mentor hướng dẫn từ xa.",Cơ sở vật chất,medium,medium,medium
+290,Nhóm cần hướng dẫn cách viết test tự động để kiểm tra task trước buổi demo.,Dự án,medium,low,medium
+291,"Văn phòng gần phòng họp quá ồn, em khó tập trung viết báo cáo; mong mentor hỗ trợ chọn chỗ làm việc yên tĩnh.",Cơ sở vật chất,medium,medium,medium
+292,Lịch học nên có một buổi để nhóm chạy thử sản phẩm trước khi nộp.,Lịch học,low,low,low
+293,"Phần mềm cần cho bài thực hành chưa được cài trên máy, mong hỗ trợ trước buổi học.",Cơ sở vật chất,medium,medium,medium
+294,"Phòng học quá nóng vì điều hòa hỏng, em khó tập trung nghe mentor giải thích kiến thức.",Cơ sở vật chất,medium,medium,medium
+295,"Bàn ghế phòng lab không đủ cho cả nhóm, buổi review code phải tổ chức ở hành lang.",Cơ sở vật chất,medium,medium,medium
+296,"Mạng internet chặn công cụ cần dùng, nhóm không cập nhật được task trên Jira.",Cơ sở vật chất,medium,high,high
+297,"Laptop cấp cho em hết dung lượng, không thể tải dữ liệu để hoàn thành chức năng dự án.",Cơ sở vật chất,medium,high,high
+298,Phòng họp thiếu bảng trắng nên mentor khó hướng dẫn cách vẽ luồng xử lý.,Cơ sở vật chất,medium,medium,medium
+299,"Chỗ để xe quá chật vào giờ học, mong sắp xếp lại để thực tập sinh không bị trễ ca.",Cơ sở vật chất,medium,medium,medium
+300,"Thiết bị âm thanh phòng học bị rè, em không nghe rõ phần hướng dẫn về deadline và task.",Cơ sở vật chất,medium,medium,medium
