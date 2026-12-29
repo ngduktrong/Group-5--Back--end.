@@ -1,3 +1,5 @@
+from typing import Literal
+
 from fastapi import APIRouter, Depends, HTTPException, Path, Query
 from sqlalchemy.orm import Session
 
@@ -66,14 +68,18 @@ def update_feedback_priority(
 
 
 @router.get("/management", response_model=list[FeedbackRead])
-def management_feedbacks(session: Session = Depends(get_db)) -> list[FeedbackRead]:
-    """Management view: all feedbacks, newest first."""
-    return fetch_feedbacks(session)
+def management_feedbacks(
+    sort: Literal["newest", "priority"] = Query(default="newest"),
+    session: Session = Depends(get_db),
+) -> list[FeedbackRead]:
+    """Management view: all feedbacks, sorted newest first or by priority."""
+    return fetch_feedbacks(session, sort=sort)
 
 
 @router.get("/owner/by-topic", response_model=FeedbackFilterResult)
 def owner_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
+    sort: Literal["newest", "priority"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
     """Owner view: feedback suggestions belonging to a selected topic."""
@@ -81,28 +87,32 @@ def owner_feedbacks_by_topic(
     if not normalized_topic:
         raise HTTPException(status_code=422, detail="topic must not be blank")
 
-    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic)
+    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic, sort=sort)
     return FeedbackFilterResult(items=feedbacks, count=len(feedbacks))
 
 
 @router.get(
     "",
     response_model=list[FeedbackRead],
-    summary="List feedbacks (newest first)",
+    summary="List feedbacks (newest first or by priority)",
 )
-def list_feedbacks(session: Session = Depends(get_db)) -> list[FeedbackRead]:
-    return fetch_feedbacks(session)
+def list_feedbacks(
+    sort: Literal["newest", "priority"] = Query(default="newest"),
+    session: Session = Depends(get_db),
+) -> list[FeedbackRead]:
+    return fetch_feedbacks(session, sort=sort)
 
 
 @router.get("/by-topic", response_model=FeedbackFilterResult)
 def list_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
+    sort: Literal["newest", "priority"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
     normalized_topic = topic.strip()
     if not normalized_topic:
         raise HTTPException(status_code=422, detail="topic must not be blank")
 
-    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic)
+    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic, sort=sort)
     return FeedbackFilterResult(items=feedbacks, count=len(feedbacks))
 

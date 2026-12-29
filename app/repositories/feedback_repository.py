@@ -1,3 +1,4 @@
+from sqlalchemy import case
 from sqlalchemy.orm import Session
 
 from app.models.feedback import Feedback
@@ -7,10 +8,18 @@ class FeedbackRepository:
     def __init__(self, session: Session) -> None:
         self.session = session
 
-    def list(self, *, topic: str | None = None) -> list[Feedback]:
+    def list(self, *, topic: str | None = None, sort: str = "newest") -> list[Feedback]:
         query = self.session.query(Feedback)
         if topic is not None:
             query = query.filter(Feedback.topic == topic)
+        if sort == "priority":
+            priority_rank = case(
+                (Feedback.priority == "high", 1),
+                (Feedback.priority == "medium", 2),
+                (Feedback.priority == "low", 3),
+                else_=4,
+            )
+            return query.order_by(priority_rank.asc(), Feedback.created_at.desc(), Feedback.id.desc()).all()
         return query.order_by(Feedback.created_at.desc(), Feedback.id.desc()).all()
 
     def get(self, feedback_id: int) -> Feedback | None:

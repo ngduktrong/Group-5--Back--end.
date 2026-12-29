@@ -59,9 +59,9 @@ def update_feedback_priority(db: Session, feedback_id: int, priority: str) -> Fe
     return repository.update_priority(feedback, priority=priority)
 
 
-def list_feedbacks(db: Session) -> list[Feedback]:
-    return FeedbackRepository(db).list()
+def list_feedbacks(db: Session, *, sort: str = "newest") -> list[Feedback]:
+    return FeedbackRepository(db).list(sort=sort)
 
 
-def list_feedbacks_by_topic(db: Session, topic: str) -> list[Feedback]:
-    return FeedbackRepository(db).list(topic=topic)
+def list_feedbacks_by_topic(db: Session, topic: str, *, sort: str = "newest") -> list[Feedback]:
+    return FeedbackRepository(db).list(topic=topic, sort=sort)
