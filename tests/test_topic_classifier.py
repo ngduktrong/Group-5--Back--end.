@@ -8,6 +8,7 @@ def test_classify_project_topic() -> None:
     text = "Deadline task sprint của dự án quá tải"
 
     assert classify(text) == "Dự án"
+    assert classify("Nhóm gặp khó khăn khi xử lý xung đột Git.") == "Dự án"
 
 
 def test_classify_mentor_topic() -> None:
