@@ -7,7 +7,7 @@ def classify_by_keyword(content: str, topics: list[str]) -> ClassificationResult
     if FALLBACK_TOPIC not in available_topics:
         raise ValueError(f"Required fallback topic {FALLBACK_TOPIC!r} is missing from the database")
 
-    detected_topic = classify(content)
+    detected_topic = classify(content) 
     if detected_topic not in available_topics:
         detected_topic = FALLBACK_TOPIC
 

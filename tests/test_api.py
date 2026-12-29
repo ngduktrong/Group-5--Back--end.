@@ -14,7 +14,7 @@ from app.core.config import settings
 from app.models.topic import Topic
 from app.llm.classification import ClassificationResult
 from app.llm.client import LLMError
-from app.services import feedback_service
+from app.services import classification_service
 
 
 client = TestClient(app)
@@ -103,11 +103,11 @@ def test_create_feedback_records_llm_source(monkeypatch: pytest.MonkeyPatch) -> 
         def is_configured(self) -> bool:
             return True
 
-    monkeypatch.setattr(feedback_service, "LLMClient", ConfiguredLLM)
+    monkeypatch.setattr(classification_service, "LLMClient", ConfiguredLLM)
     monkeypatch.setattr(
-        feedback_service,
+        classification_service,
         "classify_with_llm",
-        lambda content, topics: ClassificationResult("Mentor", "llm", 0.9),
+        lambda content, topics, client: ClassificationResult("Mentor", "llm", 0.9),
     )
 
     response = client.post(
@@ -127,11 +127,13 @@ def test_create_feedback_falls_back_to_keywords_on_llm_error(
         def is_configured(self) -> bool:
             return True
 
-    def fail_classification(content: str, topics: list[str]) -> ClassificationResult:
+    def fail_classification(
+        content: str, topics: list[str], client: ConfiguredLLM
+    ) -> ClassificationResult:
         raise LLMError("LLM unavailable")
 
-    monkeypatch.setattr(feedback_service, "LLMClient", ConfiguredLLM)
-    monkeypatch.setattr(feedback_service, "classify_with_llm", fail_classification)
+    monkeypatch.setattr(classification_service, "LLMClient", ConfiguredLLM)
+    monkeypatch.setattr(classification_service, "classify_with_llm", fail_classification)
 
     response = client.post(
         "/api/v1/feedbacks",
