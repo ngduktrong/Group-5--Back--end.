@@ -12,6 +12,7 @@ Interactive documentation is available at `/docs` when the application is runnin
 - `POST /api/v1/feedbacks`
 - `POST /api/v1/feedbacks/intern`
 - `PATCH /api/v1/feedbacks/{feedback_id}/topic`
+- `PATCH /api/v1/feedbacks/{feedback_id}/priority`
 - `GET /api/v1/topics`
 - `POST /api/v1/topics`
 - `DELETE /api/v1/topics/{topic_id}`
@@ -114,6 +115,29 @@ It returns HTTP 200 with the updated feedback:
 - HTTP 422: `detail` is `"Topic does not exist"` when the topic is not in
   `GET /api/v1/topics`, or FastAPI's `detail` array when `topic` is missing or
   blank, or the body has unknown fields.
+
+## Update the priority of a feedback
+
+`PATCH /api/v1/feedbacks/{feedback_id}/priority` lets management update a
+feedback's priority level (`high`, `medium`, or `low`):
+
+```json
+{
+  "priority": "high"
+}
+```
+
+- Returns HTTP 200 with the updated feedback (`priority` updated).
+- HTTP 404: the feedback does not exist (`detail` is `"Feedback not found"`).
+- HTTP 422: `priority` is invalid or the body contains unknown fields.
+
+Note: On list endpoints (`GET /api/v1/feedbacks`, `GET /api/v1/feedbacks/management`,
+`GET /api/v1/feedbacks/by-topic`, `GET /api/v1/feedbacks/owner/by-topic`),
+use query parameter `sort=priority` to sort `high → medium → low` (newest first
+within the same level). Default is `sort=newest`. Invalid values return HTTP 422.
+
+New feedback receives `priority` automatically via `assign_priority(content)`
+(`high`, `low`, or default `medium`).
 
 ## Topics
 
