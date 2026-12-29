@@ -7,6 +7,7 @@ _FENCE = re.compile(r"^```(?:json)?\s*|\s*```$", re.IGNORECASE)
 
 
 def normalize_confidence(value: Any) -> float | None:
+    """Chuẩn hóa confidence về float trong khoảng 0–1 hoặc trả None."""
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         return None
     try:
@@ -19,6 +20,7 @@ def normalize_confidence(value: Any) -> float | None:
 
 
 def _extract_json_text(text: str) -> str:
+    """Bóc object JSON khỏi code fence hoặc văn bản bao quanh."""
     cleaned = _FENCE.sub("", text.strip()).strip()
     if cleaned.startswith("{"):
         return cleaned
@@ -29,6 +31,7 @@ def _extract_json_text(text: str) -> str:
 
 
 def parse_json_response(text: str) -> dict[str, Any]:
+    """Parse phản hồi LLM thành object JSON và chuẩn hóa confidence."""
     parsed = json.loads(_extract_json_text(text))
     if not isinstance(parsed, dict):
         raise ValueError("LLM response JSON must be an object")

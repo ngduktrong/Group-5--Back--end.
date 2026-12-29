@@ -11,6 +11,7 @@ KEYWORDS_FILE = (
 
 
 def topic_names() -> list[str]:
+    """Đọc danh sách chủ đề có trong file từ khóa, luôn thêm ``Khác``."""
     with KEYWORDS_FILE.open("r", encoding="utf-8") as file:
         topic_keywords: dict[str, list[str]] = json.load(file)
     names = list(topic_keywords)
@@ -19,12 +20,13 @@ def topic_names() -> list[str]:
     return names
 
 def _remove_accents(text: str) -> str:
+    """Bỏ dấu tiếng Việt để hỗ trợ phân loại nội dung gõ không dấu."""
     decomposed = unicodedata.normalize("NFD", text)
     return "".join(c for c in decomposed if not unicodedata.combining(c)).replace("đ", "d")
 
 
 def _find_keywords(text: str, topic_keywords: dict[str, list[str]]) -> dict[str, set[str]]:
-    """Return the keywords of each topic that appear in the normalized text."""
+    """Tìm từ khóa từng chủ đề trong nội dung đã chuẩn hóa."""
 
     # Góp ý gõ không dấu: chỉ so từ khoá nhiều chữ, vì "họp" bỏ dấu sẽ trùng "phù hợp".
     is_unaccented = _remove_accents(text) == text
@@ -47,7 +49,7 @@ def _find_keywords(text: str, topic_keywords: dict[str, list[str]]) -> dict[str,
 
 
 def classify(text: str) -> str:
-    """Classify feedback text based on the topic keyword file."""
+    """Phân loại góp ý bằng số từ khóa phù hợp nhất trong file."""
 
     if not isinstance(text, str):
         return "Khác"

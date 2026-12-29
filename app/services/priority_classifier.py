@@ -35,7 +35,7 @@ LOW_PRIORITY_KEYWORDS: tuple[str, ...] = (
 
 
 def assign_priority(text: str) -> PriorityLevel:
-    """Assign a priority level ('high', 'medium', or 'low') from feedback text."""
+    """Gán ưu tiên high/medium/low theo từ khóa trong nội dung góp ý."""
     normalized = (text or "").strip().lower()
     if not normalized:
         return "medium"
