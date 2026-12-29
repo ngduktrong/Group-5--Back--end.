@@ -5,16 +5,95 @@ FastAPI backend for feedback and topic management.
 ## API theo giao diện vai trò
 
 - **Thực tập sinh:** `POST /api/v1/feedbacks/intern` với body
-  `{"content":"Nội dung góp ý"}`. Backend tự chạy `classify(content)` và lưu
-  chủ đề cùng nguồn phân loại (`classified`).
+  `{"content":"Nội dung góp ý"}`. Backend tự phân loại chủ đề bằng LLM nếu
+  được cấu hình, nếu không thì dùng từ khóa; nguồn được lưu là `llm` hoặc
+  `keyword`.
 - **Ban quản lý:** `GET /api/v1/feedbacks/management` trả tất cả góp ý theo
   thời gian mới nhất trước, kèm chủ đề và thời gian tạo/cập nhật.
 - **Owner:** `GET /api/v1/feedbacks/owner/by-topic?topic=<chủ đề>` trả góp ý
   thuộc chủ đề người dùng chọn.
 
-Các route chung cũ (`POST /api/v1/feedbacks`,
-`GET /api/v1/feedbacks/by-topic`) vẫn được giữ để tương thích. Frontend nên
+Các route chung `POST /api/v1/feedbacks`, `GET /api/v1/feedbacks` và
+`GET /api/v1/feedbacks/by-topic` vẫn dùng được. Các route tương thích cũ
+`POST /api/feedbacks` và `GET /api/feedbacks` cũng được giữ lại. Frontend nên
 đặt `VITE_API_URL` là origin backend và gọi đúng role route ở trên.
+
+## Luồng hoạt động backend
+
+### Gửi và phân loại góp ý
+
+1. FastAPI nhận request tại `POST /api/v1/feedbacks/intern` hoặc
+   `POST /api/v1/feedbacks`. Dependency `get_db` mở một SQLAlchemy session
+   cho request và đóng session sau khi xử lý.
+2. Schema `InternFeedbackCreate` hoặc `FeedbackCreate` chuẩn hóa nội dung,
+   loại bỏ khoảng trắng ở đầu/cuối, yêu cầu 10–1000 ký tự và từ chối các
+   trường ngoài hợp đồng. Client chỉ gửi `content`; không được tự gán `topic`
+   hoặc `topic_source`.
+3. Service lấy danh sách chủ đề từ database. Chủ đề `Khác` phải tồn tại để
+   làm phương án dự phòng; nếu thiếu, service từ chối tạo góp ý.
+4. Nếu `LLM_API_KEY`, `LLM_MODEL` và `LLM_BASE_URL` đều được cấu hình, backend
+   gửi nội dung cùng danh sách chủ đề đến LLM. Prompt yêu cầu chọn đúng một
+   chủ đề trong danh sách. Chủ đề không hợp lệ được đổi thành `Khác`.
+5. Nếu LLM chưa cấu hình hoặc phát sinh lỗi gọi/đọc kết quả, backend phân loại
+   bằng từ khóa. Bộ phân loại chuẩn hóa Unicode, so khớp từ khóa của các chủ
+   đề; khi không tìm thấy kết quả phù hợp, chủ đề là `Khác`.
+6. Repository lưu nội dung, chủ đề, nguồn (`llm` hoặc `keyword`) và thời gian
+   vào bảng `feedbacks`, sau đó commit và trả bản ghi mới. Mức ưu tiên mặc
+   định là `medium`.
+
+<!-- mermaid-checked: every participant uses `participant Id as "Label"`, no \n in aliases/messages/notes, every alt/opt/loop closed by end, no `:` inside any alias -->
+```mermaid
+sequenceDiagram
+    participant Intern as "Thuc tap sinh"
+    participant API as "FastAPI"
+    participant Service as "Feedback Service"
+    participant TopicRepo as "Topic Repository"
+    participant LLM as "LLM Provider"
+    participant Keyword as "Keyword Classifier"
+    participant FeedbackRepo as "Feedback Repository"
+    participant DB as "Database"
+
+    Intern->>API: Gui noi dung gop y
+    API->>Service: Validate va tao feedback
+    Service->>TopicRepo: Lay danh sach chu de
+    TopicRepo->>DB: Doc chu de
+    DB-->>TopicRepo: Danh sach chu de
+    TopicRepo-->>Service: Danh sach co Khac
+    alt LLM duoc cau hinh
+        Service->>LLM: Phan loai theo danh sach chu de
+        alt LLM tra ket qua hop le
+            LLM-->>Service: Chu de va confidence
+        else LLM loi hoac ket qua khong hop le
+            LLM-->>Service: Loi phan loai
+            Service->>Keyword: Phan loai du phong
+            Keyword-->>Service: Chu de hoac Khac
+        end
+    else LLM chua duoc cau hinh
+        Service->>Keyword: Phan loai bang tu khoa
+        Keyword-->>Service: Chu de hoac Khac
+    end
+    Service->>FeedbackRepo: Luu noi dung va chu de
+    FeedbackRepo->>DB: Insert feedback va commit
+    DB-->>FeedbackRepo: Ban ghi da luu
+    FeedbackRepo-->>Service: Feedback da tao
+    Service-->>API: Du lieu response
+    API-->>Intern: Tra feedback da phan loai
+```
+
+### Đọc và quản lý góp ý
+
+- Ban quản lý lấy danh sách qua `GET /api/v1/feedbacks/management`. Owner lọc
+  qua `GET /api/v1/feedbacks/owner/by-topic?topic=...`. Các truy vấn danh sách
+  hiện sắp xếp theo `created_at` giảm dần, rồi `id` giảm dần.
+- Quản lý sửa chủ đề qua `PATCH /api/v1/feedbacks/{feedback_id}/topic`.
+  Chủ đề mới phải tồn tại. Lần sửa đầu tiên lưu chủ đề trước đó vào
+  `original_topic`; các lần sửa tiếp theo không ghi đè giá trị ban đầu.
+- Quản lý sửa mức ưu tiên qua `PATCH /api/v1/feedbacks/{feedback_id}/priority`;
+  giá trị hợp lệ là `high`, `medium` hoặc `low`.
+- Chủ đề được tạo/liệt kê/xóa qua `POST`, `GET`, `DELETE /api/v1/topics`.
+  Tên chủ đề trùng bị từ chối.
+- Với ID feedback không tồn tại, các API cập nhật trả `404`. Dữ liệu request
+  không hợp lệ hoặc chủ đề không tồn tại khi sửa trả `422`.
 
 ## Requirements
 
@@ -205,7 +284,13 @@ needed). Do not put the backend Render URL in `allow_origins`.
 
 ## Quy tắc phân loại mức độ ưu tiên (SCRUM-16 / NCL-02-CN-003)
 
-Hệ thống gắn mức ưu tiên cho góp ý bằng một **hàm riêng** (không sửa đổi hàm `classify(text)` dùng cho chủ đề).
+> **Trạng thái triển khai:** Các quy tắc dưới đây là yêu cầu nghiệp vụ mục tiêu.
+> Hiện backend chưa tự phân loại mức ưu tiên từ nội dung: góp ý mới mặc định là
+> `medium`, quản lý có thể đổi mức qua API. Danh sách hiện sắp xếp theo thời gian
+> mới nhất trước, chưa ưu tiên `high` trước `medium` và `low`.
+
+Mức ưu tiên là luồng nghiệp vụ riêng, không dùng hàm phân loại chủ đề
+`classify(text)`.
 
 ### 1. Định nghĩa 3 mức ưu tiên
 
@@ -299,7 +384,10 @@ Ví dụ: `feat: add feedback topic filter`.
 | Driver PostgreSQL | psycopg 3 | Kết nối PostgreSQL |
 | Quản lý mã nguồn | Git và GitHub | Branch, review và tích hợp thay đổi |
 
-Repo có module chuẩn bị cho phân loại từ khóa và LLM, nhưng luồng tạo góp ý hiện chưa tích hợp phân loại tự động. Chỉ ghi nhận đây là công nghệ sử dụng chính thức khi nhóm đã triển khai và xác nhận cấu hình.
+Luồng tạo góp ý hiện đã tích hợp phân loại chủ đề bằng LLM khi cấu hình đầy đủ,
+và tự chuyển sang phân loại từ khóa nếu LLM chưa cấu hình hoặc gặp lỗi. Chi tiết
+cách hoạt động và các API liên quan được mô tả trong mục
+[Luồng hoạt động backend](#luồng-hoạt-động-backend).
 
 #### 15.1 Nghiên cứu LLM, cấu hình API
 
@@ -366,8 +454,10 @@ Theo tài liệu pricing đã kiểm tra, Gemini Helium có:
 - Đã thêm test mock cho LLM; unit test không gọi Gemini API thật.
 - Kiểm tra test toàn bộ: `51 passed`.
 
-Nếu `LLM_BASE_URL` lưu base URL `.../v1beta/openai`, code ghép
-`/chat/completions`; nếu lưu URL đầy đủ, code không ghép thêm phần đuôi.
+`LLM_BASE_URL` phải là base URL, ví dụ
+`https://generativelanguage.googleapis.com/v1beta/openai`. Client luôn nối
+`/chat/completions`; không đưa endpoint đầy đủ có sẵn phần đuôi này vào biến
+môi trường.
 
 **Nguồn chính thức**
 

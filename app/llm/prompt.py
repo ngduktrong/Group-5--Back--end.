@@ -1,3 +1,9 @@
+import unicodedata
+
+PROMPT_VERSION = "topic_prompt_v1"
+MAX_CONTENT_CHARS = 1000
+OPEN_TAG, CLOSE_TAG = "<gop_y>", "</gop_y>"
+
 TOPIC_GUIDE = {
     "Cơ sở vật chất": {
         "definition": "Góp ý về không gian, thiết bị và tiện ích vật lý phục vụ việc thực tập.",
@@ -86,14 +92,6 @@ TOPIC_GUIDE = {
         ],
     },
 }
-
-
-import unicodedata
-
-
-PROMPT_VERSION = "topic_prompt_v1"
-MAX_CONTENT_CHARS = 1000
-OPEN_TAG, CLOSE_TAG = "<gop_y>", "</gop_y>"
 
 
 def _nfc(text: str) -> str:
