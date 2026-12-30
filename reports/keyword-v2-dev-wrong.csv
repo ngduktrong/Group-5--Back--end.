@@ -1,0 +1,66 @@
+﻿id,input,expected_topic,predicted
+5,"Ghế ở Lab nhiều cái bị lung lay, mong được thay.",Cơ sở vật chất,Khác
+7,Cây nước hết nước từ sáng mà đến chiều vẫn chưa có bình mới.,Cơ sở vật chất,Khác
+144,"Phần mềm quản lý backlog thường lỗi khi nhóm giao việc, mong được cấp công cụ ổn định hơn.",Cơ sở vật chất,Dự án
+262,"Bàn ghế khu vực mentor hướng dẫn đã cũ, mong thay để buổi 1-1 thoải mái hơn.",Cơ sở vật chất,Mentor
+288,"Thang máy thường chờ lâu vào ca sáng, em nhiều lần lỡ giờ học thực hành.",Cơ sở vật chất,Lịch học
+254,"Ghế khu vực làm việc bị lung lay, mong sửa trước lịch onboarding tuần tới.",Cơ sở vật chất,Khác
+273,"Cây nước gần khu làm việc thường hết nước, mong bổ sung cùng lịch dọn phòng.",Cơ sở vật chất,Khác
+109,Phòng lab đóng cửa sớm khiến em không kịp chạy sản phẩm trước buổi demo.,Cơ sở vật chất,Lịch học
+150,"Hạn nộp báo cáo đến gần nhưng nhóm chưa tổng hợp code, mong mentor hỗ trợ chốt việc cần làm.",Dự án,Mentor
+105,"Quy trình review code chưa rõ, mong mentor thống nhất tiêu chí trước buổi demo.",Dự án,Mentor
+104,"Khối lượng code quá tải trước hạn nộp, em cần mentor hướng dẫn ưu tiên task.",Dự án,Khác
+138,"Khách hàng muốn thêm chức năng sát hạn nộp, nhờ mentor hỗ trợ đánh giá khối lượng phát sinh.",Dự án,Mentor
+59,Đến giờ nhóm em vẫn chưa biết khách hàng thật sự cần gì ở trang này.,Dự án,Lịch học
+43,"Đề tài sát thực tế, làm xong em có thể đưa vào CV.",Dự án,Khác
+51,Tiêu chí chấm điểm sản phẩm chưa được công bố nên nhóm không biết ưu tiên gì.,Dự án,Cơ sở vật chất
+139,"Code mẫu chưa có hướng dẫn chạy, em mong mentor giải thích quy trình trước khi nhận task.",Dự án,Mentor
+44,"Việc chia chưa đều, có bạn ôm ba phần còn có bạn chưa có gì làm.",Dự án,Khác
+143,"Báo cáo khách hàng chưa khớp với tiến độ thực tế, nhờ mentor hướng dẫn cập nhật số liệu.",Dự án,Mentor
+121,"Công nghệ của đề tài chưa được thống nhất, mong mentor hỗ trợ nhóm chốt lựa chọn.",Dự án,Mentor
+49,"Số lượng biểu mẫu phải điền nhiều quá, mất cả thời gian viết code.",Dự án,Khác
+47,Em chưa rõ phần thống kê có bắt buộc trong đợt này hay không.,Dự án,Khác
+117,"Khối lượng task chưa chia đều, mong mentor xem lại giao việc trước sprint mới.",Dự án,Khác
+58,"Lần đầu em được làm một thứ có người dùng thật, thấy rất hào hứng.",Dự án,Khác
+141,"Thời gian họp review chiếm mất buổi làm chức năng, mong mentor góp ý cách tổ chức sprint.",Dự án,Mentor
+55,"Em chỉ được giao viết tài liệu, em muốn thử làm cả phần code.",Dự án,Lịch học
+251,"Task kiểm thử thiếu dữ liệu mẫu nên em chưa đánh giá được chất lượng chức năng, mong mentor hướng dẫn.",Dự án,Khác
+120,"Deadline báo cáo và hạn nộp sản phẩm trùng nhau, nhờ mentor tư vấn thứ tự ưu tiên.",Dự án,Mentor
+147,"Demo bị lùi vì môi trường chạy sản phẩm chưa ổn định, mong mentor hướng dẫn phương án dự phòng.",Dự án,Mentor
+114,"Biểu mẫu báo cáo có nhiều mục trùng, em muốn mentor hướng dẫn phần nào cần nộp.",Dự án,Mentor
+110,"Khách hàng phản hồi muộn làm trễ demo, mong mentor hướng dẫn cách chốt yêu cầu sớm.",Dự án,Mentor
+103,"Khách hàng đề nghị bổ sung báo cáo ngay trước hạn nộp, mong mentor tư vấn cách cập nhật sản phẩm.",Dự án,Mentor
+124,"Khách hàng chưa xác nhận biểu mẫu đầu ra, mong mentor giúp làm rõ yêu cầu trước deadline.",Dự án,Mentor
+100,Em chỉ muốn thử xem hộp góp ý có hoạt động không thôi.,Khác,Lịch học
+83,Em đề xuất có kệ trao đổi đồ dùng cũ để sinh viên tặng lại vật dụng không còn sử dụng.,Khác,Mentor
+71,Em muốn tìm hiểu chính sách bảo hiểm tai nạn áp dụng cho sinh viên trong thời gian tham gia.,Khác,Lịch học
+94,Em chưa nhận được email mời vào nhóm chung.,Khác,Dự án
+98,Cuối đợt nên có phần thưởng nhỏ cho nhóm làm tốt.,Khác,Dự án
+62,Có thể cho biết quy định sử dụng ảnh cá nhân trên các kênh truyền thông của công ty không?,Khác,Lịch học
+84,Em muốn biết sau đợt này có cơ hội ở lại làm chính thức không.,Khác,Lịch học
+92,Em đề xuất chụp ảnh kỷ niệm cả đợt trước khi kết thúc.,Khác,Lịch học
+257,Em mong đổi giờ làm để tham gia buổi review code cùng mentor và nhóm.,Lịch học,Mentor
+233,Lịch học nên cố định theo tuần để nhóm chủ động phân công task và deadline.,Lịch học,Dự án
+35,"Thông báo trên nhóm chat ghi 8h30, trên trang web lại ghi 9h, em không biết theo cái nào.",Lịch học,Dự án
+214,Lịch học nên gửi trước một tuần để em sắp xếp buổi 1-1 với mentor.,Lịch học,Mentor
+130,Em mong đổi ca học để tham dự workshop hướng dẫn cách viết báo cáo.,Lịch học,Mentor
+119,"Lịch nhận task chưa phù hợp với ca học, mong nhóm điều chỉnh thời gian phân công.",Lịch học,Dự án
+203,Lịch nghỉ chưa được thông báo nên nhóm vẫn phân công việc vào ngày nghỉ.,Lịch học,Dự án
+175,"Buổi 1-1 thường bị trùng lịch học, mong sắp xếp giờ trao đổi phù hợp hơn.",Mentor,Lịch học
+155,Em mong có workshop hướng dẫn Jira để biết cách cập nhật task và tiến độ.,Mentor,Dự án
+278,Buổi học về kiểm thử nên có thêm bài tập thực tế để nhóm áp dụng cho sản phẩm.,Mentor,Lịch học
+72,Nhờ được xem code cùng từng dòng mà em hiểu mình sai ở đâu.,Mentor,Dự án
+170,"Lộ trình học chưa gắn với công việc dự án, mong mentor đề xuất bài tập theo sprint.",Mentor,Dự án
+74,Cảm ơn anh đã ở lại muộn giúp nhóm em sửa lỗi hôm thứ Sáu.,Mentor,Khác
+76,"Có vẻ nhóm nào hỏi nhiều thì được quan tâm hơn, nhóm ít nói bị bỏ quên.",Mentor,Dự án
+80,Buổi 1-1 tuần trước giúp em biết mình cần học thêm gì.,Mentor,Lịch học
+184,"Giáo trình onboarding chưa hướng dẫn cách nhận task trên Jira, mong được bổ sung.",Mentor,Dự án
+77,"Anh hướng dẫn giao việc rõ, nói luôn vì sao cần làm như vậy.",Mentor,Khác
+151,Mentor hướng dẫn cách chia task rõ hơn để nhóm theo kịp deadline sprint.,Mentor,Dự án
+171,Em muốn nhận phản hồi sau mỗi buổi thực hành để cải thiện kỹ năng code.,Mentor,Lịch học
+69,Cách anh ấy chỉ ra lỗi thẳng thắn nhưng vẫn tôn trọng tụi em.,Mentor,Khác
+177,Em mong được đào tạo cách dùng công cụ và Jira trước khi bắt đầu sprint mới.,Mentor,Dự án
+78,"Em cần người chỉ cho cách đọc log lỗi, tự mò mất cả ngày.",Mentor,Khác
+181,Nhận xét cuối sprint nên chỉ rõ kỹ năng cần cải thiện và task phù hợp tiếp theo.,Mentor,Dự án
+241,Bài tập thực hành nên có thêm phần kiểm thử để em áp dụng kiến thức vào chức năng.,Mentor,Dự án
+195,"Lộ trình đào tạo chưa đề cập kỹ năng trình bày demo, em mong được hướng dẫn thêm.",Mentor,Dự án
