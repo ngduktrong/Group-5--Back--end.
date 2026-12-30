@@ -1,3 +1,5 @@
+from typing import Literal
+
 from fastapi import APIRouter, Depends, HTTPException, Path, Query
 from sqlalchemy.orm import Session
 
@@ -24,6 +26,7 @@ router = APIRouter(prefix="/feedbacks", tags=["feedbacks"])
 
 @router.post("", response_model=FeedbackRead, status_code=201)
 def create_feedback(feedback: FeedbackCreate, session: Session = Depends(get_db)) -> FeedbackRead:
+    """Tạo góp ý chung; backend tự gán topic và topic_source."""
     return save_feedback(session, feedback)
 
 
@@ -32,7 +35,7 @@ def submit_intern_feedback(
     feedback: InternFeedbackCreate,
     session: Session = Depends(get_db),
 ) -> FeedbackRead:
-    """Intern submission endpoint: topic is always assigned by the backend."""
+    """Tạo góp ý thực tập sinh; topic luôn do backend gán."""
     return save_feedback(session, FeedbackCreate(content=feedback.content))
 
 
@@ -42,7 +45,7 @@ def update_feedback_topic(
     feedback_id: int = Path(le=2_147_483_647),  # PostgreSQL integer limit
     session: Session = Depends(get_db),
 ) -> FeedbackRead:
-    """Management view: correct a wrong topic; the original topic is kept."""
+    """Sửa chủ đề từ màn quản lý và giữ chủ đề ban đầu."""
     try:
         feedback = save_feedback_topic(session, feedback_id, data.topic)
     except ValueError as exc:
@@ -58,7 +61,7 @@ def update_feedback_priority(
     feedback_id: int = Path(le=2_147_483_647),  # PostgreSQL integer limit
     session: Session = Depends(get_db),
 ) -> FeedbackRead:
-    """Management view: update priority level (high, medium, or low)."""
+    """Cập nhật mức ưu tiên từ màn quản lý."""
     feedback = save_feedback_priority(session, feedback_id, data.priority)
     if feedback is None:
         raise HTTPException(status_code=404, detail="Feedback not found")
@@ -66,43 +69,53 @@ def update_feedback_priority(
 
 
 @router.get("/management", response_model=list[FeedbackRead])
-def management_feedbacks(session: Session = Depends(get_db)) -> list[FeedbackRead]:
-    """Management view: all feedbacks, newest first."""
-    return fetch_feedbacks(session)
+def management_feedbacks(
+    sort: Literal["newest", "priority"] = Query(default="newest"),
+    session: Session = Depends(get_db),
+) -> list[FeedbackRead]:
+    """Lấy toàn bộ góp ý theo thời gian hoặc mức ưu tiên."""
+    return fetch_feedbacks(session, sort=sort)
 
 
 @router.get("/owner/by-topic", response_model=FeedbackFilterResult)
 def owner_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
+    sort: Literal["newest", "priority"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
-    """Owner view: feedback suggestions belonging to a selected topic."""
+    """Lấy góp ý của owner theo chủ đề đã chọn."""
     normalized_topic = topic.strip()
     if not normalized_topic:
         raise HTTPException(status_code=422, detail="topic must not be blank")
 
-    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic)
+    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic, sort=sort)
     return FeedbackFilterResult(items=feedbacks, count=len(feedbacks))
 
 
 @router.get(
     "",
     response_model=list[FeedbackRead],
-    summary="List feedbacks (newest first)",
+    summary="List feedbacks (newest first or by priority)",
 )
-def list_feedbacks(session: Session = Depends(get_db)) -> list[FeedbackRead]:
-    return fetch_feedbacks(session)
+def list_feedbacks(
+    sort: Literal["newest", "priority"] = Query(default="newest"),
+    session: Session = Depends(get_db),
+) -> list[FeedbackRead]:
+    """Lấy toàn bộ góp ý theo thứ tự mới nhất hoặc ưu tiên."""
+    return fetch_feedbacks(session, sort=sort)
 
 
 @router.get("/by-topic", response_model=FeedbackFilterResult)
 def list_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
+    sort: Literal["newest", "priority"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
+    """Lọc góp ý theo chủ đề và trả số lượng kết quả."""
     normalized_topic = topic.strip()
     if not normalized_topic:
         raise HTTPException(status_code=422, detail="topic must not be blank")
 
-    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic)
+    feedbacks = fetch_feedbacks_by_topic(session, normalized_topic, sort=sort)
     return FeedbackFilterResult(items=feedbacks, count=len(feedbacks))
 

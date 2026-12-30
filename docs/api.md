@@ -1,8 +1,8 @@
 # API
 
-Interactive documentation is available at `/docs` when the application is running.
+Tài liệu tương tác có tại `/docs` khi ứng dụng đang chạy.
 
-## Endpoints
+## Các endpoint
 
 - `GET /health`
 - `GET /api/v1/feedbacks`
@@ -12,22 +12,23 @@ Interactive documentation is available at `/docs` when the application is runnin
 - `POST /api/v1/feedbacks`
 - `POST /api/v1/feedbacks/intern`
 - `PATCH /api/v1/feedbacks/{feedback_id}/topic`
+- `PATCH /api/v1/feedbacks/{feedback_id}/priority`
 - `GET /api/v1/topics`
 - `POST /api/v1/topics`
 - `DELETE /api/v1/topics/{topic_id}`
 
-## Submit feedback
+## Gửi góp ý
 
-`POST /api/v1/feedbacks` accepts this contract:
+`POST /api/v1/feedbacks` chấp nhận hợp đồng sau:
 
-- `content` (string, required): 10–1,000 characters after leading and trailing
-  whitespace is trimmed. Shorter, longer or blank content is rejected with
+- `content` (chuỗi, bắt buộc): 10–1.000 ký tự sau khi bỏ khoảng trắng ở đầu
+  và cuối. Nội dung ngắn hơn, dài hơn hoặc chỉ có khoảng trắng bị từ chối với
   HTTP 422.
 
-The server assigns the topic using the configured LLM when available, with
-keyword classification from `app/core/topic_keywords.json` as a fallback.
-Both methods use topics already present in the database; clients must not send
-`topic` or `topic_source`. Unknown request fields are rejected with HTTP 422.
+Server gán chủ đề bằng LLM đã cấu hình khi có thể; nếu không, dùng bộ phân
+loại từ khóa trong `app/core/topic_keywords.json`. Cả hai phương pháp chỉ dùng
+chủ đề hiện có trong database. Client không được gửi `topic` hoặc
+`topic_source`. Trường không hợp đồng bị từ chối với HTTP 422.
 
 ```json
 {
@@ -35,7 +36,7 @@ Both methods use topics already present in the database; clients must not send
 }
 ```
 
-Successful requests respond with HTTP 201 and the persisted feedback:
+Request thành công trả HTTP 201 và góp ý đã lưu:
 
 ```json
 {
@@ -50,20 +51,54 @@ Successful requests respond with HTTP 201 and the persisted feedback:
 }
 ```
 
-`topic` is one of `Cơ sở vật chất`, `Lịch học`, `Dự án`, `Mentor` or `Khác`;
-`Khác` is used when no keyword matches. New feedback has `topic_source` set to
-`keyword` when the keyword classifier assigns its topic, or `llm` when the LLM
-classifier succeeds. Older `classified` values remain valid for compatibility.
-Invalid input responds with HTTP 422 and FastAPI's standard `detail` array,
-including the field location and validation message.
-`POST /api/v1/feedbacks/intern` accepts and returns the same payload.
+`topic` là một trong `Cơ sở vật chất`, `Lịch học`, `Dự án`, `Mentor` hoặc
+`Khác`; `Khác` được dùng khi không có từ khóa phù hợp. Góp ý mới có
+`topic_source` là `keyword` khi bộ phân loại từ khóa gán chủ đề, hoặc `llm`
+khi LLM phân loại thành công. Giá trị cũ `classified` vẫn được giữ để tương
+thích. Dữ liệu không hợp lệ trả HTTP 422 với mảng `detail` chuẩn của FastAPI,
+bao gồm vị trí trường và thông báo kiểm tra.
+`POST /api/v1/feedbacks/intern` chấp nhận và trả cùng payload.
 
-`GET /api/v1/feedbacks` returns persisted feedbacks ordered newest first;
-`GET /api/v1/feedbacks/management` returns the same list.
+## Kết quả nghiệm thu API
 
-`GET /api/v1/feedbacks/by-topic` requires a `topic` query parameter containing
-1–255 non-whitespace characters. It returns only feedbacks whose topic exactly
-matches the supplied value, together with the result count:
+Tích hợp tạo góp ý đã được nghiệm thu ở cấp code và API:
+
+- `POST /api/v1/feedbacks` và `POST /api/v1/feedbacks/intern` cùng gọi feedback
+  service.
+- Feedback service đọc chủ đề từ database và gọi `classification_service`.
+- `classification_service` thử LLM đã cấu hình trước. Nếu LLM chưa cấu hình,
+  hoặc phát sinh `LLMError`, service fallback sang phân loại từ khóa.
+- Chủ đề và nguồn được chọn được truyền tới `FeedbackRepository.create`.
+- Repository lưu `topic` và `topic_source`; response API chứa cả hai giá trị.
+- API từ chối client tự gửi `topic` hoặc `topic_source` với HTTP 422.
+- Test tạo API, LLM thành công, fallback LLM, phân loại từ khóa và nguồn đã
+  lưu đều đạt.
+
+Nghiệm thu LLM live hiện bị giới hạn bởi quota Gemini. Một request
+chat-completion live trực tiếp trả HTTP 429, nên kết quả live hiện dùng
+fallback từ khóa và trả `topic_source: "keyword"`. Điều này xác nhận luồng
+fallback nhưng chưa xác nhận kết quả live `topic_source: "llm"`.
+
+Khi Gemini có quota trở lại:
+
+1. Khởi động lại tiến trình Uvicorn để nạp môi trường hiện tại.
+2. Gửi một góp ý mới qua `POST /api/v1/feedbacks/intern`.
+3. Xác nhận response chứa `topic_source: "llm"`.
+4. Gọi `GET /api/v1/feedbacks/management` và xác nhận `topic_source` đã lưu
+   cũng là `"llm"`.
+
+Trước khi lần kiểm tra live này đạt, kết quả được nghiệm thu là:
+
+- Tích hợp API và lưu database: đạt.
+- Fallback từ khóa: đạt.
+- Phân loại Gemini live: chưa đạt vì quota đã hết.
+
+`GET /api/v1/feedbacks` trả góp ý đã lưu theo thứ tự mới nhất trước;
+`GET /api/v1/feedbacks/management` trả cùng danh sách.
+
+`GET /api/v1/feedbacks/by-topic` yêu cầu query `topic` có 1–255 ký tự không
+chỉ là khoảng trắng. Endpoint trả các góp ý có chủ đề khớp chính xác với giá trị
+được gửi cùng tổng số kết quả:
 
 ```json
 {
@@ -72,16 +107,15 @@ matches the supplied value, together with the result count:
 }
 ```
 
-An unknown topic returns HTTP 200 with an empty `items` list and `count` of
-`0`. The existing unfiltered feedback endpoint keeps its original response
-shape.
+Chủ đề không tồn tại trả HTTP 200 với `items` rỗng và `count` là `0`. Endpoint
+góp ý không lọc hiện có vẫn giữ nguyên cấu trúc response.
 
-`GET /api/v1/feedbacks/owner/by-topic` behaves the same way.
+`GET /api/v1/feedbacks/owner/by-topic` hoạt động cùng cách.
 
-## Update the topic of a feedback
+## Cập nhật chủ đề góp ý
 
-`PATCH /api/v1/feedbacks/{feedback_id}/topic` lets management correct a wrong
-topic:
+`PATCH /api/v1/feedbacks/{feedback_id}/topic` cho phép ban quản lý sửa chủ đề
+không đúng:
 
 ```json
 {
@@ -89,7 +123,7 @@ topic:
 }
 ```
 
-It returns HTTP 200 with the updated feedback:
+Endpoint trả HTTP 200 với góp ý đã cập nhật:
 
 ```json
 {
@@ -104,39 +138,67 @@ It returns HTTP 200 with the updated feedback:
 }
 ```
 
-- `original_topic` is the topic before the first correction. It is `null` until
-  the topic is changed, and later corrections do not overwrite it.
-- `topic_source` still describes how the original topic was assigned.
-- Sending the current topic changes nothing.
-- When a feedback is changed back, `original_topic` equals `topic`. Treat it as
-  corrected only when `original_topic` is not `null` and differs from `topic`.
-- HTTP 404: the feedback does not exist (`detail` is `"Feedback not found"`).
-- HTTP 422: `detail` is `"Topic does not exist"` when the topic is not in
-  `GET /api/v1/topics`, or FastAPI's `detail` array when `topic` is missing or
-  blank, or the body has unknown fields.
+- `original_topic` là chủ đề trước lần sửa đầu tiên. Giá trị là `null` cho đến
+  khi chủ đề thay đổi; các lần sửa sau không ghi đè giá trị này.
+- `topic_source` vẫn mô tả cách chủ đề ban đầu được gán.
+- Gửi lại chủ đề hiện tại không làm thay đổi gì.
+- Khi góp ý được đổi về chủ đề cũ, `original_topic` bằng `topic`. Chỉ xem là
+  đã sửa khi `original_topic` không phải `null` và khác `topic`.
+- HTTP 404: góp ý không tồn tại (`detail` là `"Feedback not found"`).
+- HTTP 422: `detail` là `"Topic does not exist"` khi chủ đề không có trong
+  `GET /api/v1/topics`, hoặc mảng `detail` chuẩn của FastAPI khi `topic` bị
+  thiếu, rỗng hoặc body có trường không hợp lệ.
 
-## Topics
+## Cập nhật mức ưu tiên góp ý
 
-- `GET /api/v1/topics` returns persisted topics alphabetically by name.
-- `POST /api/v1/topics` accepts `{"name": "Mentor"}` and returns HTTP 201 with
-  the created topic. Names are trimmed, must contain 1–255 characters, and
-  must be unique. Blank or oversized names return HTTP 422; duplicate names
-  return HTTP 409.
-- `DELETE /api/v1/topics/{topic_id}` returns HTTP 204, or HTTP 404 when the
-  topic does not exist.
+`PATCH /api/v1/feedbacks/{feedback_id}/priority` cho phép ban quản lý cập nhật
+mức ưu tiên (`high`, `medium` hoặc `low`):
 
-The compatibility endpoints `GET /api/feedbacks` and `POST /api/feedbacks`
-expose the same newest-first feedback list and creation payload as `/api/v1/feedbacks`.
-The `POST /api/feedbacks` response omits `original_topic`, `topic_source` and
+```json
+{
+  "priority": "high"
+}
+```
+
+- Trả HTTP 200 với góp ý đã cập nhật (`priority` được thay đổi).
+- HTTP 404: góp ý không tồn tại (`detail` là `"Feedback not found"`).
+- HTTP 422: `priority` không hợp lệ hoặc body có trường không hợp lệ.
+
+Lưu ý: ở các endpoint danh sách (`GET /api/v1/feedbacks`,
+`GET /api/v1/feedbacks/management`, `GET /api/v1/feedbacks/by-topic`,
+`GET /api/v1/feedbacks/owner/by-topic`), dùng query `sort=priority` để sắp xếp
+`high → medium → low`, trong cùng mức ưu tiên lấy mới nhất trước. Mặc định là
+`sort=newest`. Giá trị không hợp lệ trả HTTP 422.
+
+Góp ý mới nhận `priority` tự động qua `assign_priority(content)` (`high`, `low`
+hoặc mặc định `medium`).
+
+## Chủ đề
+
+- `GET /api/v1/topics` trả chủ đề đã lưu theo thứ tự tên A–Z.
+- `POST /api/v1/topics` nhận `{"name": "Mentor"}` và trả HTTP 201 cùng chủ đề
+  mới tạo. Tên được bỏ khoảng trắng đầu/cuối, phải có 1–255 ký tự và không
+  trùng. Tên rỗng hoặc quá dài trả HTTP 422; tên trùng trả HTTP 409.
+- `DELETE /api/v1/topics/{topic_id}` trả HTTP 204 hoặc HTTP 404 khi chủ đề
+  không tồn tại.
+
+Các endpoint tương thích `GET /api/feedbacks` và `POST /api/feedbacks` cung cấp
+cùng danh sách mới nhất trước và payload tạo góp ý như `/api/v1/feedbacks`.
+Response `POST /api/feedbacks` bỏ `original_topic`, `topic_source` và
 `updated_at`.
 
-## Frontend integration checklist
+## Danh sách kiểm tra tích hợp frontend
 
-1. Submit only `content`. The API assigns `topic` and `topic_source`.
-2. Treat HTTP 201 as success and clear the form only after receiving it.
-3. For HTTP 422, read `detail`; each item provides `loc` and `msg` for field
-   feedback. Keep the entered text so the user can correct or retry it.
-4. For network or server errors, show a retry message and keep the form values.
-5. Do not attach name, email, account ID, or other identity fields to this
-   request. The current feedback table stores no sender identity.
+1. Chỉ gửi `content`. API gán `topic` và `topic_source`.
+2. Coi HTTP 201 là thành công và chỉ xóa form sau khi nhận response.
+3. Với HTTP 422, đọc `detail`; mỗi phần tử cung cấp `loc` và `msg` để hiển thị
+   lỗi theo trường. Giữ nội dung đã nhập để người dùng sửa hoặc thử lại.
+4. Với lỗi mạng hoặc server, hiển thị thông báo thử lại và giữ nguyên form.
+5. Không gửi tên, email, account ID hoặc trường định danh khác trong request.
+   Bảng feedback hiện không lưu định danh người gửi.
 
+API tạo góp ý → Feedback Service → Classification Service
+                                  ├─ LLM thành công → source="llm"
+                                  └─ LLM lỗi/chưa cấu hình → Keyword → source="keyword"
+                → Feedback Repository lưu topic + topic_source
+                → trả FeedbackRead về frontend

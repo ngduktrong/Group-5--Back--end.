@@ -16,6 +16,7 @@ class FeedbackCreate(BaseModel):
     @field_validator("content", mode="before")
     @classmethod
     def normalize_content(cls, value: object) -> object:
+        """Bỏ khoảng trắng đầu/cuối và từ chối nội dung rỗng."""
         if not isinstance(value, str):
             return value
 
@@ -35,6 +36,7 @@ class InternFeedbackCreate(BaseModel):
     @field_validator("content")
     @classmethod
     def content_must_not_be_blank(cls, value: str) -> str:
+        """Chuẩn hóa nội dung thực tập sinh và từ chối chuỗi rỗng."""
         value = value.strip()
         if not value:
             raise ValueError("content must contain at least one non-whitespace character")
@@ -66,6 +68,7 @@ class FeedbackResponse(BaseModel):
 
 
 class FeedbackRead(FeedbackResponse):
+    """Schema response đầy đủ của một góp ý."""
     original_topic: str | None = None
     topic_source: Literal["manual", "classified", "keyword", "llm"] | None = None
     priority: PriorityLevel = "medium"
@@ -73,6 +76,7 @@ class FeedbackRead(FeedbackResponse):
 
 
 class FeedbackFilterResult(BaseModel):
+    """Kết quả lọc góp ý kèm tổng số phần tử."""
     items: list[FeedbackRead]
     count: int
 

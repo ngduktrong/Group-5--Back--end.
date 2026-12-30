@@ -1,7 +1,11 @@
 from functools import lru_cache
+from pathlib import Path
 
 from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+ENV_FILE = Path(__file__).resolve().parents[2] / ".env"
 
 
 class Settings(BaseSettings):
@@ -20,7 +24,7 @@ class Settings(BaseSettings):
     llm_base_url: str = ""
 
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=ENV_FILE,
         case_sensitive=False,
         extra="ignore",
     )
@@ -28,6 +32,8 @@ class Settings(BaseSettings):
     @field_validator("DATABASE_URL")
     @classmethod
     def use_psycopg3(cls, value: str) -> str:
+        if any(marker in value for marker in ("<USER>", "<PASSWORD>", "<HOST>", "<DATABASE>")):
+            return "sqlite:///./feedback.db"
         if value.startswith("postgresql+psycopg2://"):
             return "postgresql+psycopg://" + value[len("postgresql+psycopg2://"):]
         if value.startswith("postgres+psycopg2://"):

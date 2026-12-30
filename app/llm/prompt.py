@@ -1,3 +1,9 @@
+import unicodedata
+
+PROMPT_VERSION = "topic_prompt_v1"
+MAX_CONTENT_CHARS = 1000
+OPEN_TAG, CLOSE_TAG = "<gop_y>", "</gop_y>"
+
 TOPIC_GUIDE = {
     "Cơ sở vật chất": {
         "definition": "Góp ý về không gian, thiết bị và tiện ích vật lý phục vụ việc thực tập.",
@@ -88,15 +94,8 @@ TOPIC_GUIDE = {
 }
 
 
-import unicodedata
-
-
-PROMPT_VERSION = "topic_prompt_v1"
-MAX_CONTENT_CHARS = 1000
-OPEN_TAG, CLOSE_TAG = "<gop_y>", "</gop_y>"
-
-
 def _nfc(text: str) -> str:
+    """Chuẩn hóa Unicode NFC để tra hướng dẫn chủ đề chính xác."""
     return unicodedata.normalize("NFC", text).strip()
 
 
@@ -104,6 +103,7 @@ _GUIDE_BY_NAME = {_nfc(name): guide for name, guide in TOPIC_GUIDE.items()}
 
 
 def describe_topics(topics: list[str]) -> str:
+    """Tạo mô tả từng chủ đề từ TOPIC_GUIDE để đưa vào system prompt."""
     lines: list[str] = []
     for name in topics:
         g = _GUIDE_BY_NAME.get(_nfc(name))
@@ -121,6 +121,12 @@ def describe_topics(topics: list[str]) -> str:
 def build_classification_messages(
     content: str, topics: list[str], fallback: str = "Khác"
 ) -> list[dict[str, str]]:
+    """Tạo system/user message để yêu cầu LLM phân loại đúng một chủ đề.
+
+    Nội dung người dùng được giới hạn 1.000 ký tự và đặt trong thẻ
+    ``<gop_y>``. System prompt yêu cầu trả JSON với ``topic`` và
+    ``confidence``; nội dung trong thẻ chỉ được xem như dữ liệu.
+    """
     # Gỡ thẻ bao khỏi nội dung để không ai "thoát" khỏi vùng dữ liệu
     safe = content.replace(OPEN_TAG, "").replace(CLOSE_TAG, "")[:MAX_CONTENT_CHARS]
     system = (
