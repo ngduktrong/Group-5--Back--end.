@@ -392,8 +392,8 @@ cách hoạt động và các API liên quan được mô tả trong mục
 #### 15.1 Nghiên cứu LLM, cấu hình API
 
 - **Nhà cung cấp:** Google Gemini.
-- **Mô hình đang dùng để test:** Gemini Helium.
-- **Model ID:** `gemini-helium`.
+- **Mô hình đang dùng để test:** Gemini 3.5 Flash-Lite.
+- **Model ID:** `gemini-3.5-flash-lite`.
 - **Endpoint chat completions tương thích OpenAI:**
   `https://generativelanguage.googleapis.com/v1beta/openai/chat/completions`
 - **Ngày ghi nhận:** 28/12/2026.
@@ -421,7 +421,7 @@ kiểm tra tier/quota theo từng project trong Google AI Studio.
 
 **Giá tham khảo**
 
-Theo tài liệu pricing đã kiểm tra, Gemini Helium có:
+Thông tin giá và quota phụ thuộc model, tier và project; kiểm tra bảng pricing và rate limits hiện hành trước khi chạy.
 
 - Free tier: input/output `Free of charge`.
 - Paid Standard: input `$1.50 / 1M tokens`, output `$7.50 / 1M tokens`
@@ -431,7 +431,7 @@ Theo tài liệu pricing đã kiểm tra, Gemini Helium có:
 
 - Ngày test: 28/12/2026.
 - Endpoint: `https://generativelanguage.googleapis.com/v1beta/openai/chat/completions`.
-- Model: `gemini-helium`.
+- Model: `gemini-3.5-flash-lite`.
 - Request mẫu: `Ping`.
 - Kết quả: thành công; provider trả
   `Pong! How can I help you today?`.
@@ -462,7 +462,7 @@ môi trường.
 **Nguồn chính thức**
 
 - [Latest Gemini models](https://aistudio.google.com/docs/latest-model)
-- [Gemini Helium model](https://aistudio.google.com/docs/models/gemini-helium)
+- [Gemini 3.5 Flash-Lite model](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite)
 - [Gemini Developer API pricing](https://aistudio.google.com/docs/pricing)
 - [Gemini API rate limits](https://aistudio.google.com/docs/rate-limits)
 - [Google AI Studio rate limits theo project](https://aistudio.google.com/rate-limit)
