@@ -21,8 +21,8 @@ class LLMClient:
     def __init__(
         self,
         *,
-        timeout: float = 15.0,
-        max_retries: int = 2,
+        timeout: float = 45.0,
+        max_retries: int = 1,
         backoff: float = 1.0,
         transport: httpx.BaseTransport | None = None,
         sleep: Callable[[float], None] = time.sleep,
