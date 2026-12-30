@@ -168,7 +168,9 @@ Lưu ý: ở các endpoint danh sách (`GET /api/v1/feedbacks`,
 `GET /api/v1/feedbacks/management`, `GET /api/v1/feedbacks/by-topic`,
 `GET /api/v1/feedbacks/owner/by-topic`), dùng query `sort=priority` để sắp xếp
 `high → medium → low`, trong cùng mức ưu tiên lấy mới nhất trước. Mặc định là
-`sort=newest`. Giá trị không hợp lệ trả HTTP 422.
+`sort=newest`. Dùng `sort=priority_asc` để sắp xếp `low → medium → high`;
+cùng mức vẫn theo `created_at DESC, id DESC` (không đảo thời gian).
+Cả hai chiều đều kết hợp được với bộ lọc chủ đề. Giá trị không hợp lệ trả HTTP 422.
 
 Góp ý mới nhận `priority` tự động qua `assign_priority(content)` (`high`, `low`
 hoặc mặc định `medium`).

@@ -134,7 +134,8 @@ def test_list_feedbacks_invalid_sort_returns_422(isolated_client) -> None:
 
 # ## Kiểm tra sắp xếp ổn định theo ID khi hai góp ý có cùng mức và thời gian gửi.
 @pytest.mark.parametrize("path", ["", "/management", "/by-topic", "/owner/by-topic"])
-def test_priority_ties_and_topic_filter(isolated_client, path: str) -> None:
+@pytest.mark.parametrize("sort", ["priority", "priority_asc"])
+def test_priority_ties_and_topic_filter(isolated_client, path: str, sort: str) -> None:
     client, SessionLocal = isolated_client
     timestamp = datetime(2026, 12, 30, 8, 0, tzinfo=timezone.utc)
     with SessionLocal() as db:
@@ -142,11 +143,11 @@ def test_priority_ties_and_topic_filter(isolated_client, path: str) -> None:
                          priority=priority, created_at=timestamp, updated_at=timestamp)
                 for index, (priority, topic) in enumerate([
                     ("low", "Dự án"), ("high", "Dự án"), ("medium", "Dự án"),
-                    ("high", "Dự án"), ("high", "Mentor")])]
+                    ("high", "Dự án"), ("high", "Mentor"), ("low", "Dự án")])]
         db.add_all(rows)
         db.commit()
         ids = [row.id for row in rows]
-    params = {"sort": "priority"}
+    params = {"sort": sort}
     filtered = path.endswith("by-topic")
     if filtered:
         params["topic"] = "Dự án"
@@ -154,12 +155,13 @@ def test_priority_ties_and_topic_filter(isolated_client, path: str) -> None:
     assert response.status_code == 200
     payload = response.json()
     items = payload["items"] if filtered else payload
-    expected = [ids[3], ids[1], ids[2], ids[0]]
-    if not filtered:
-        expected.insert(0, ids[4])
+    expected = [ids[4], ids[3], ids[1], ids[2], ids[5], ids[0]] if sort == "priority" else [
+        ids[5], ids[0], ids[2], ids[4], ids[3], ids[1]]
+    if filtered:
+        expected.remove(ids[4])
     assert [item["id"] for item in items] == expected
     if filtered:
-        assert payload["count"] == 4
+        assert payload["count"] == 5
         assert all(item["topic"] == "Dự án" for item in items)
 
 
@@ -181,7 +183,7 @@ def test_update_priority_persists_and_reorders(isolated_client) -> None:
 
 # ## Tham số sai không được âm thầm trả về một thứ tự khác với yêu cầu.
 @pytest.mark.parametrize("path", ["", "/management", "/by-topic", "/owner/by-topic"])
-@pytest.mark.parametrize("sort", ["invalid", "priority_asc"])
+@pytest.mark.parametrize("sort", ["invalid", "oldest"])
 def test_invalid_sort_on_all_list_routes(isolated_client, path: str, sort: str) -> None:
     client, _ = isolated_client
     response = client.get(f"/api/v1/feedbacks{path}", params={"topic": "Mentor", "sort": sort})
@@ -190,21 +192,33 @@ def test_invalid_sort_on_all_list_routes(isolated_client, path: str, sort: str) 
 
 # ## Chủ đề không có dữ liệu vẫn trả kết quả rỗng hợp lệ khi bật sắp xếp ưu tiên.
 @pytest.mark.parametrize("path", ["/by-topic", "/owner/by-topic"])
-def test_priority_sort_empty_topic(isolated_client, path: str) -> None:
+@pytest.mark.parametrize("sort", ["priority", "priority_asc"])
+def test_priority_sort_empty_topic(isolated_client, path: str, sort: str) -> None:
     client, SessionLocal = isolated_client
     _seed_priorities(SessionLocal)
-    response = client.get(f"/api/v1/feedbacks{path}", params={"topic": "Chưa có", "sort": "priority"})
+    response = client.get(f"/api/v1/feedbacks{path}", params={"topic": "Chưa có", "sort": sort})
     assert response.status_code == 200
     assert response.json() == {"items": [], "count": 0}
 
 
 # ## Chọn lại mới nhất phải khôi phục thứ tự thời gian, không giữ thứ tự ưu tiên.
-def test_switch_back_to_newest(isolated_client) -> None:
+@pytest.mark.parametrize("sort,first_key", [("priority", "high_newer"), ("priority_asc", "low_newest")])
+def test_switch_back_to_newest(isolated_client, sort: str, first_key: str) -> None:
     client, SessionLocal = isolated_client
     ids = _seed_priorities(SessionLocal)
-    assert client.get("/api/v1/feedbacks", params={"sort": "priority"}).json()[0]["id"] == ids["high_newer"]
+    assert client.get("/api/v1/feedbacks", params={"sort": sort}).json()[0]["id"] == ids[first_key]
     for params in [{}, {"sort": "newest"}]:
         response = client.get("/api/v1/feedbacks", params=params)
         assert response.status_code == 200
         assert [item["id"] for item in response.json()] == [
             ids["low_newest"], ids["medium_mid"], ids["high_newer"], ids["high_older"]]
+
+
+# ## Thấp lên cao chỉ đảo mức ưu tiên, không đảo thứ tự thời gian giữa hai góp ý high.
+def test_priority_ascending_keeps_newest_first_within_level(isolated_client) -> None:
+    client, SessionLocal = isolated_client
+    ids = _seed_priorities(SessionLocal)
+    response = client.get("/api/v1/feedbacks", params={"sort": "priority_asc"})
+    assert response.status_code == 200
+    assert [item["id"] for item in response.json()] == [
+        ids["low_newest"], ids["medium_mid"], ids["high_newer"], ids["high_older"]]

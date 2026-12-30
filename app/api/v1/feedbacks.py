@@ -69,8 +69,9 @@ def update_feedback_priority(
 
 
 @router.get("/management", response_model=list[FeedbackRead])
+# ## Nhận newest, ưu tiên cao xuống thấp hoặc thấp lên cao từ màn quản lý.
 def management_feedbacks(
-    sort: Literal["newest", "priority"] = Query(default="newest"),
+    sort: Literal["newest", "priority", "priority_asc"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> list[FeedbackRead]:
     """Lấy toàn bộ góp ý theo thời gian hoặc mức ưu tiên."""
@@ -78,9 +79,10 @@ def management_feedbacks(
 
 
 @router.get("/owner/by-topic", response_model=FeedbackFilterResult)
+# ## Lọc chủ đề cho Owner và áp dụng cùng hợp đồng sắp xếp hai chiều.
 def owner_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
-    sort: Literal["newest", "priority"] = Query(default="newest"),
+    sort: Literal["newest", "priority", "priority_asc"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
     """Lấy góp ý của owner theo chủ đề đã chọn."""
@@ -97,8 +99,9 @@ def owner_feedbacks_by_topic(
     response_model=list[FeedbackRead],
     summary="List feedbacks (newest first or by priority)",
 )
+# ## Giữ newest mặc định và hỗ trợ cả hai chiều ưu tiên cho danh sách chung.
 def list_feedbacks(
-    sort: Literal["newest", "priority"] = Query(default="newest"),
+    sort: Literal["newest", "priority", "priority_asc"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> list[FeedbackRead]:
     """Lấy toàn bộ góp ý theo thứ tự mới nhất hoặc ưu tiên."""
@@ -106,9 +109,10 @@ def list_feedbacks(
 
 
 @router.get("/by-topic", response_model=FeedbackFilterResult)
+# ## Kết hợp bộ lọc chủ đề với newest, priority hoặc priority_asc.
 def list_feedbacks_by_topic(
     topic: str = Query(min_length=1, max_length=255),
-    sort: Literal["newest", "priority"] = Query(default="newest"),
+    sort: Literal["newest", "priority", "priority_asc"] = Query(default="newest"),
     session: Session = Depends(get_db),
 ) -> FeedbackFilterResult:
     """Lọc góp ý theo chủ đề và trả số lượng kết quả."""
