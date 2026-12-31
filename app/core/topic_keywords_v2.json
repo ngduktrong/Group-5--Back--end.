@@ -1,0 +1,150 @@
+{
+  "Cơ sở vật chất": {
+    "strong": [
+      "ổ cắm",
+      "ổ điện",
+      "cầu dao",
+      "nhảy cầu dao",
+      "cắm sạc",
+      "nước dột",
+      "ngả lưng",
+      "chỗ ngồi",
+      "bàn ghế",
+      "nhà vệ sinh",
+      "thang máy",
+      "chỗ để xe",
+      "máy chiếu",
+      "máy lạnh",
+      "điều hòa",
+      "điều hoà",
+      "wifi",
+      "wi fi",
+      "mạng yếu",
+      "cách âm",
+      "âm thanh",
+      "bảng trắng",
+      "bàn phím",
+      "màn hình",
+      "laptop",
+      "máy tính",
+      "hết giấy",
+      "ánh sáng",
+      "tiếng ồn",
+      "dung lượng",
+      "phòng họp",
+      "phòng học"
+    ],
+    "weak": [
+      "phòng",
+      "thiết bị",
+      "máy",
+      "mạng",
+      "điện",
+      "nóng",
+      "lạnh",
+      "hỏng",
+      "rè",
+      "chậm",
+      "chuột"
+    ]
+  },
+  "Lịch học": {
+    "strong": [
+      "lịch học",
+      "thời khóa biểu",
+      "thời khoá biểu",
+      "ca sáng",
+      "ca chiều",
+      "buổi sáng",
+      "buổi chiều",
+      "đổi lịch",
+      "trùng lịch",
+      "xin nghỉ",
+      "nghỉ lễ",
+      "tết dương lịch",
+      "nghỉ tết",
+      "bắt đầu lúc",
+      "xếp học",
+      "học bù",
+      "giờ học",
+      "giờ bắt đầu",
+      "lịch cả tuần",
+      "báo lịch",
+      "giờ thi"
+    ],
+    "weak": [
+      "lịch",
+      "ca",
+      "buổi",
+      "giờ",
+      "nghỉ",
+      "muộn",
+      "sớm",
+      "trễ"
+    ]
+  },
+  "Dự án": {
+    "strong": [
+      "deadline dự án",
+      "yêu cầu chức năng",
+      "chức năng dự án",
+      "phạm vi",
+      "sprint",
+      "jira",
+      "backlog",
+      "phân công",
+      "tiến độ dự án",
+      "họp dự án",
+      "tài liệu yêu cầu",
+      "product owner"
+    ],
+    "weak": [
+      "dự án",
+      "task",
+      "deadline",
+      "code",
+      "demo",
+      "nhóm",
+      "chức năng",
+      "yêu cầu",
+      "git"
+    ]
+  },
+  "Mentor": {
+    "strong": [
+      "mentor",
+      "người hướng dẫn",
+      "review code",
+      "phản hồi chậm",
+      "1-1 với mentor",
+      "giải đáp",
+      "trả lời tin nhắn",
+      "hướng dẫn chưa rõ"
+    ],
+    "weak": [
+      "hướng dẫn",
+      "phản hồi",
+      "review",
+      "nhận xét",
+      "trao đổi"
+    ]
+  },
+  "Khác": {
+    "strong": [
+      "phụ cấp",
+      "chế độ",
+      "thủ tục",
+      "giấy xác nhận",
+      "hồ sơ",
+      "liên hệ khẩn cấp",
+      "học bổng",
+      "ăn trưa",
+      "căn tin",
+      "gắn kết",
+      "cảm ơn",
+      "tặng sách",
+      "lương"
+    ],
+    "weak": []
+  }
+}

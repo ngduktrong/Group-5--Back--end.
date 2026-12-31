@@ -8,4 +8,6 @@ __pycache__/
 htmlcov/
 .idea/
 .vscode/
+*.db
+*.dump
 
