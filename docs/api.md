@@ -323,136 +323,47 @@ FastAPI trả mảng `detail`:
 }
 ```
 
-Frontend nên đọc `detail[].loc` và `detail[].msg`.
+- Trả HTTP 200 với góp ý đã cập nhật (`priority` được thay đổi).
+- HTTP 404: góp ý không tồn tại (`detail` là `"Feedback not found"`).
+- HTTP 422: `priority` không hợp lệ hoặc body có trường không hợp lệ.
 
-### 404
+Lưu ý: ở các endpoint danh sách (`GET /api/v1/feedbacks`,
+`GET /api/v1/feedbacks/management`, `GET /api/v1/feedbacks/by-topic`,
+`GET /api/v1/feedbacks/owner/by-topic`), dùng query `sort=priority` để sắp xếp
+`high → medium → low`, trong cùng mức ưu tiên lấy mới nhất trước. Mặc định là
+`sort=newest`. Dùng `sort=priority_asc` để sắp xếp `low → medium → high`;
+cùng mức vẫn theo `created_at DESC, id DESC` (không đảo thời gian).
+Cả hai chiều đều kết hợp được với bộ lọc chủ đề. Giá trị không hợp lệ trả HTTP 422.
 
-```json
-{
-  "detail": "Feedback not found"
-}
-```
+Góp ý mới nhận `priority` tự động qua `assign_priority(content)` (`high`, `low`
+hoặc mặc định `medium`).
 
-hoặc:
+## Chủ đề
 
-```json
-{
-  "detail": "Topic not found"
-}
-```
+- `GET /api/v1/topics` trả chủ đề đã lưu theo thứ tự tên A–Z.
+- `POST /api/v1/topics` nhận `{"name": "Mentor"}` và trả HTTP 201 cùng chủ đề
+  mới tạo. Tên được bỏ khoảng trắng đầu/cuối, phải có 1–255 ký tự và không
+  trùng. Tên rỗng hoặc quá dài trả HTTP 422; tên trùng trả HTTP 409.
+- `DELETE /api/v1/topics/{topic_id}` trả HTTP 204 hoặc HTTP 404 khi chủ đề
+  không tồn tại.
 
-### 409
+Các endpoint tương thích `GET /api/feedbacks` và `POST /api/feedbacks` cung cấp
+cùng danh sách mới nhất trước và payload tạo góp ý như `/api/v1/feedbacks`.
+Response `POST /api/feedbacks` bỏ `original_topic`, `topic_source` và
+`updated_at`.
 
-```json
-{
-  "detail": "A topic with this name already exists"
-}
-```
+## Danh sách kiểm tra tích hợp frontend
 
-## 10. Database
+1. Chỉ gửi `content`. API gán `topic` và `topic_source`.
+2. Coi HTTP 201 là thành công và chỉ xóa form sau khi nhận response.
+3. Với HTTP 422, đọc `detail`; mỗi phần tử cung cấp `loc` và `msg` để hiển thị
+   lỗi theo trường. Giữ nội dung đã nhập để người dùng sửa hoặc thử lại.
+4. Với lỗi mạng hoặc server, hiển thị thông báo thử lại và giữ nguyên form.
+5. Không gửi tên, email, account ID hoặc trường định danh khác trong request.
+   Bảng feedback hiện không lưu định danh người gửi.
 
-Backend hiện dùng:
-
-- SQLite local mặc định.
-- PostgreSQL/Neon qua `DATABASE_URL`.
-- PostgreSQL driver chuẩn: `postgresql+psycopg`.
-
-Bảng chính:
-
-- `feedbacks`: feedback, topic, topic_source, priority, created_at, updated_at.
-- `topics`: danh sách chủ đề.
-
-Kiểm tra feedback mới nhất:
-
-```sql
-SELECT id, content, topic, topic_source, priority, created_at
-FROM feedbacks
-ORDER BY id DESC
-LIMIT 10;
-```
-
-Kiểm tra topic hợp lệ:
-
-```sql
-SELECT f.id, f.topic, f.topic_source, t.name AS topic_in_topics
-FROM feedbacks f
-LEFT JOIN topics t ON t.name = f.topic
-WHERE f.id = <ID_FEEDBACK>;
-```
-
-Kết quả mong đợi: `topic_in_topics` bằng `topic`.
-
-## 11. Cấu hình môi trường
-
-Backend:
-
-```env
-CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,https://group-5-font-end.vercel.app
-LLM_API_KEY=<API_KEY>
-LLM_MODEL=<MODEL_NAME>
-LLM_BASE_URL=<OPENAI_COMPATIBLE_BASE_URL>
-```
-
-Frontend Vercel:
-
-```env
-VITE_API_URL=https://group-5-bankend.onrender.com
-```
-
-Không commit `.env`, API key, password hoặc connection string thật.
-
-## 12. Kiểm thử API
-
-### Swagger
-
-Mở:
-
-```text
-http://127.0.0.1:8000/docs
-```
-
-hoặc:
-
-```text
-https://group-5-bankend.onrender.com/docs
-```
-
-### PowerShell
-
-```powershell
-$body = @{
-  content = "Máy chiếu ở phòng học bị mờ"
-} | ConvertTo-Json
-
-Invoke-RestMethod `
-  -Uri "https://group-5-bankend.onrender.com/api/v1/feedbacks/intern" `
-  -Method Post `
-  -ContentType "application/json" `
-  -Body $body
-```
-
-Kết quả mong đợi:
-
-- HTTP 201.
-- `topic` đúng chủ đề.
-- `topic_source` là `llm` hoặc `keyword`.
-- Database lưu cùng `topic` và `topic_source`.
-
-Nếu response `keyword`:
-
-1. Kiểm tra Render Environment có đủ 3 biến LLM.
-2. Kiểm tra Render Logs có warning fallback.
-3. Kiểm tra 401/403/404/429 hoặc timeout/network.
-4. Restart/redeploy sau khi sửa environment.
-
-## 13. Checklist tích hợp frontend
-
-- Chỉ gửi `content`.
-- Dùng URL backend Render, không gọi `/api/v1/...` trên domain Vercel.
-- Coi HTTP 201 là thành công.
-- Chỉ xóa form sau khi nhận response thành công.
-- HTTP 422: đọc `detail[].loc` và `detail[].msg`.
-- Lỗi mạng/server: giữ form và hiển thị nút thử lại.
-- Không gửi tên, email, account ID hoặc dữ liệu định danh.
-- Hiển thị `topic_source` chỉ để debug/admin; người dùng cuối không cần phụ thuộc vào source.
-- Không giả định mọi request đều `topic_source="llm"`; `keyword` là fallback hợp lệ.
+API tạo góp ý → Feedback Service → Classification Service
+                                  ├─ LLM thành công → source="llm"
+                                  └─ LLM lỗi/chưa cấu hình → Keyword → source="keyword"
+                → Feedback Repository lưu topic + topic_source
+                → trả FeedbackRead về frontend
