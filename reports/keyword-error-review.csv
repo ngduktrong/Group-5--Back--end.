@@ -1,121 +1,121 @@
 ﻿id,input,expected_topic,predicted_topic,nguoi_1_nguyen_nhan,nguoi_1_nhan_chuan_hop_ly,nguoi_1_de_xuat,nguoi_2_nguyen_nhan,nguoi_2_nhan_chuan_hop_ly,nguoi_2_de_xuat,trang_thai_doi_chieu
-16,Buổi trưa không có chỗ nào để ngả lưng nên chiều ai cũng mệt.,Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
-18,"Hôm trước mưa, nước dột xuống ngay cạnh chỗ em ngồi.",Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
-20,Lúc cả nhóm cùng cắm sạc là bị nhảy cầu dao.,Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
-26,cho em hoi tet duong lich co duoc nghi khong a,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-28,Hôm qua em đến đúng giờ nhưng lớp đã chuyển sang buổi chiều mà không ai báo.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-29,"Em thích cách xếp học buổi sáng, tự làm buổi chiều như hiện tại.",Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-30,"Bắt đầu lúc 8 giờ thì sớm quá, em đi xe buýt gần một tiếng rưỡi mới tới.",Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-31,Có thể ghi hình buổi training cho bạn nào hôm đó phải lên trường không ạ?,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-32,Tuần này xếp ba buổi liền nhau nên không còn thời gian ôn lại.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-33,Xin ban quản lý chốt sớm ngày 01/01 có phải đi hay không.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-34,Buổi thứ Ba kết thúc muộn hơn thông báo gần một tiếng.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-35,"Thông báo trên nhóm chat ghi 8h30, trên trang web lại ghi 9h, em không biết theo cái nào.",Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-37,"Nên dời buổi cuối tuần sang giữa tuần, thứ Sáu nhiều bạn phải về quê.",Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-38,"Các buổi được báo trước ba ngày nên em chủ động được, rất ổn.",Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-39,Có hôm chờ gần nửa tiếng mới bắt đầu vì đợi đủ người.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-40,Tuần thi cuối kỳ mong được giảm số buổi phải có mặt.,Lịch học,Khác,"Kiểm tra câu diễn đạt lịch bằng ngày, giờ, buổi, thông báo hoặc cách viết không dấu mà thiếu từ khóa lịch hiện có không.",,,,,,,Chưa review
-44,"Việc chia chưa đều, có bạn ôm ba phần còn có bạn chưa có gì làm.",Dự án,Khác,"Kiểm tra câu mô tả chia việc, yêu cầu, đề tài hoặc sản phẩm bằng cách diễn đạt không nằm trong từ khóa hiện tại không.",,,,,,,Chưa review
-47,Em chưa rõ phần thống kê có bắt buộc trong đợt này hay không.,Dự án,Khác,"Kiểm tra câu mô tả chia việc, yêu cầu, đề tài hoặc sản phẩm bằng cách diễn đạt không nằm trong từ khóa hiện tại không.",,,,,,,Chưa review
-57,"Hai nhóm làm đề gần giống hệt nhau, nên đa dạng hơn ở đợt sau.",Dự án,Khác,"Kiểm tra câu mô tả chia việc, yêu cầu, đề tài hoặc sản phẩm bằng cách diễn đạt không nằm trong từ khóa hiện tại không.",,,,,,,Chưa review
-58,"Lần đầu em được làm một thứ có người dùng thật, thấy rất hào hứng.",Dự án,Khác,"Kiểm tra câu mô tả chia việc, yêu cầu, đề tài hoặc sản phẩm bằng cách diễn đạt không nằm trong từ khóa hiện tại không.",,,,,,,Chưa review
-65,"Mỗi lần hỏi thì được bảo tự tìm trên mạng, em không biết bắt đầu từ đâu.",Mentor,Cơ sở vật chất,Kiểm tra từ khóa liên quan đến mạng/thiết bị có khớp theo nghĩa đen dù ý chính là cần được hướng dẫn không.,,,,,,,Chưa review
-69,Cách anh ấy chỉ ra lỗi thẳng thắn nhưng vẫn tôn trọng tụi em.,Mentor,Khác,"Kiểm tra câu có mô tả gián tiếp về cách hướng dẫn, phản hồi hoặc hỗ trợ mà thiếu từ khóa nhận diện Mentor không.",,,,,,,Chưa review
-70,Em ngại hỏi vì lần trước hỏi bị chê là câu cơ bản.,Mentor,Khác,"Kiểm tra câu có mô tả gián tiếp về cách hướng dẫn, phản hồi hoặc hỗ trợ mà thiếu từ khóa nhận diện Mentor không.",,,,,,,Chưa review
-72,Nhờ được xem code cùng từng dòng mà em hiểu mình sai ở đâu.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-74,Cảm ơn anh đã ở lại muộn giúp nhóm em sửa lỗi hôm thứ Sáu.,Mentor,Khác,"Kiểm tra câu có mô tả gián tiếp về cách hướng dẫn, phản hồi hoặc hỗ trợ mà thiếu từ khóa nhận diện Mentor không.",,,,,,,Chưa review
-75,"Em mong được góp ý ngay trong lúc làm, đừng đợi đến cuối sprint mới nói.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-76,"Có vẻ nhóm nào hỏi nhiều thì được quan tâm hơn, nhóm ít nói bị bỏ quên.",Mentor,Khác,"Kiểm tra câu có mô tả gián tiếp về cách hướng dẫn, phản hồi hoặc hỗ trợ mà thiếu từ khóa nhận diện Mentor không.",,,,,,,Chưa review
-77,"Anh hướng dẫn giao việc rõ, nói luôn vì sao cần làm như vậy.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-78,"Em cần người chỉ cho cách đọc log lỗi, tự mò mất cả ngày.",Mentor,Khác,"Kiểm tra câu có mô tả gián tiếp về cách hướng dẫn, phản hồi hoặc hỗ trợ mà thiếu từ khóa nhận diện Mentor không.",,,,,,,Chưa review
-95,Thực tập có được hỗ trợ tiền gửi xe hay ăn trưa không ạ?,Khác,Mentor,"Kiểm tra nội dung quyền lợi/chính sách có thực sự thuộc Khác theo tiêu chí gán nhãn, hay nhãn chuẩn cần người phụ trách xác nhận.",,,,,,,Chưa review
-109,Phòng lab đóng cửa sớm khiến em không kịp chạy sản phẩm trước buổi demo.,Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-119,"Lịch nhận task chưa phù hợp với ca học, mong nhóm điều chỉnh thời gian phân công.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-126,"Laptop dùng chung không đủ cấu hình chạy sản phẩm, mong cấp máy phù hợp cho buổi demo.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-130,Em mong đổi ca học để tham dự workshop hướng dẫn cách viết báo cáo.,Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-132,Mentor có thể hướng dẫn cách chuẩn bị báo cáo kiểm thử sau mỗi chức năng không?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-137,"Buổi 1-1 thường được xếp trong ca học, mong thống nhất lịch hẹn với mentor.",Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-148,Em mong có thêm buổi thực hành công nghệ để áp dụng vào chức năng đang code.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-151,Mentor hướng dẫn cách chia task rõ hơn để nhóm theo kịp deadline sprint.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-152,Em mong mentor review code sớm để kịp sửa chức năng trước buổi demo.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-153,Em muốn mentor góp ý bản trình bày demo để cải thiện kỹ năng thuyết trình sản phẩm.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-155,Em mong có workshop hướng dẫn Jira để biết cách cập nhật task và tiến độ.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-161,Mentor có thể hướng dẫn cách báo cáo tiến độ và chuẩn bị nội dung cho buổi daily không?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-163,"Phản hồi về sản phẩm đến sau deadline, em mong mentor review bản demo sớm hơn.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-164,"Buổi onboarding chưa hướng dẫn quy trình giao việc, nhờ mentor giới thiệu cách nhận task.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-165,Em mong mentor hướng dẫn cách chuẩn bị nội dung báo cáo sau khi hoàn thành task.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-166,Em mong được hướng dẫn cách đọc log lỗi trước khi tự sửa chức năng.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-169,"Mentor giúp em hiểu yêu cầu khách hàng, nhưng em cần thêm ví dụ để hoàn thành task.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-172,Mentor có thể giải đáp cách chuẩn bị demo và trình bày sản phẩm cho khách hàng không?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-174,Em cần mentor nhận xét biểu mẫu báo cáo để biết cách trình bày tiến độ đúng chuẩn.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-175,"Buổi 1-1 thường bị trùng lịch học, mong sắp xếp giờ trao đổi phù hợp hơn.",Mentor,Lịch học,Kiểm tra câu về mentor/1-1 có nhắc trùng lịch khiến classifier nhận nhãn Lịch học không.,,,,,,,Chưa review
-176,Mentor có thể hướng dẫn cách viết test cho task trước khi nhóm đưa chức năng lên demo?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-177,Em mong được đào tạo cách dùng công cụ và Jira trước khi bắt đầu sprint mới.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-181,Nhận xét cuối sprint nên chỉ rõ kỹ năng cần cải thiện và task phù hợp tiếp theo.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-182,Em muốn có thêm workshop hướng dẫn cách viết báo cáo tiến độ dự án.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-185,Em mong mentor góp ý cách trình bày kết quả kiểm thử trong báo cáo cuối sprint.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-186,Em cần được hướng dẫn cách kiểm thử sản phẩm trước khi gửi khách hàng review.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-191,Mentor nên thống nhất cách đánh giá báo cáo và sản phẩm giữa các nhóm.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-192,Em mong có tài liệu hướng dẫn công nghệ để tự học trước khi nhận task mới.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-194,Mentor có thể góp ý cách viết yêu cầu chức năng để nhóm tránh sửa code nhiều lần không?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-198,"Buổi hỏi đáp về khách hàng thường trùng ca học, mong chuyển sang khung giờ khác.",Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-199,Em mong mentor giải thích cách ưu tiên task khi khối lượng công việc tăng cao.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-201,"Lịch học ca chiều trùng buổi họp dự án, mong đổi sang ca sáng để kịp deadline.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-202,"Thời khóa biểu tuần này quá dày, em khó hoàn thành task đúng hạn nộp.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-203,Lịch nghỉ chưa được thông báo nên nhóm vẫn phân công việc vào ngày nghỉ.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-206,Lịch học nên tránh ngày hạn nộp báo cáo để nhóm có thời gian hoàn thành dự án.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-209,"Lịch đổi ca chưa thông báo rõ, em đến nhầm giờ và lỡ buổi hướng dẫn Jira.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-212,"Lịch nghỉ lễ chưa rõ nên nhóm khó chốt deadline sprint, mong cập nhật sớm.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-213,Em muốn đổi sang ca chiều vì buổi sáng có lịch làm việc và họp dự án.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-214,Lịch học nên gửi trước một tuần để em sắp xếp buổi 1-1 với mentor.,Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-215,"Giờ học thực hành bị trùng buổi demo, mong chuyển buổi để khách hàng vẫn tham dự được.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-216,"Lịch làm việc tuần tới thay đổi liên tục, em khó dành thời gian hoàn thành task.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-219,"Thời khóa biểu có hai buổi kiến thức giống nhau, mong thay một buổi bằng workshop thực hành.",Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-220,Em mong lịch nghỉ giữa các buổi rõ hơn để kịp cập nhật báo cáo tiến độ dự án.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-224,Lịch học tuần thi nên giảm bớt vì khối lượng task dự án vẫn đang cao.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-225,Em xin đổi lịch học vì buổi chiều phải tham gia buổi hỏi đáp với mentor.,Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-228,Thời khóa biểu nên tránh buổi demo khách hàng để cả nhóm có thể tham gia.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-232,Em muốn đổi lịch nghỉ để tham gia buổi họp chốt yêu cầu với khách hàng.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-233,Lịch học nên cố định theo tuần để nhóm chủ động phân công task và deadline.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-235,Em mong được hướng dẫn cách chấm công trên phần mềm khi tham gia workshop bên ngoài.,Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-238,"Thời khóa biểu chưa ghi rõ giờ bắt đầu, em thường đến muộn phần hướng dẫn task.",Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-239,"Lịch học tuần này trùng hai buổi 1-1, mong sắp xếp lại với mentor.",Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-240,Em mong được báo lịch nghỉ sớm để nhóm điều chỉnh tiến độ sprint.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-242,Buổi học bù nên tránh hạn nộp báo cáo để em có thời gian hoàn thiện nội dung.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-244,Em cần lịch làm việc rõ ràng hơn để cân đối giờ học và khối lượng task.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-246,Lịch học thay đổi liên tục làm em lỡ buổi onboarding về quy trình dự án.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-251,"Task kiểm thử thiếu dữ liệu mẫu nên em chưa đánh giá được chất lượng chức năng, mong mentor hướng dẫn.",Dự án,Mentor,Kiểm tra câu về công việc dự án có thêm yêu cầu mentor hướng dẫn khiến nhãn bị chuyển không.,,,,,,,Chưa review
-252,"Máy tính phòng họp chạy chậm, nhóm không kịp sửa code trước buổi demo.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-254,"Ghế khu vực làm việc bị lung lay, mong sửa trước lịch onboarding tuần tới.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-255,Màn hình phòng lab bị mờ nên em khó đọc bài giảng của mentor.,Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-256,"Điều hòa phòng họp quá lạnh, nhóm khó tập trung trao đổi yêu cầu dự án.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-257,Em mong đổi giờ làm để tham gia buổi review code cùng mentor và nhóm.,Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-258,"Bàn phím ở chỗ ngồi bị liệt phím, ảnh hưởng việc viết code đúng deadline.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-259,Phòng học thiếu máy chiếu nên mentor khó trình bày giáo trình cho cả nhóm.,Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-260,"Tài khoản phần mềm chưa được cấp, em không thể làm bài tập thực hành trên máy công ty.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-262,"Bàn ghế khu vực mentor hướng dẫn đã cũ, mong thay để buổi 1-1 thoải mái hơn.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-264,"Chỗ ngồi gần cửa rất ồn, em khó nghe mentor giải thích kiến thức trong giờ học.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-265,Mentor có thể gửi bài tập code mẫu để em luyện trước buổi review chức năng?,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-266,Lịch làm việc thay đổi khiến em khó tham gia buổi thực hành với mentor.,Lịch học,Mentor,"Kiểm tra yêu cầu chính là sắp xếp lịch nhưng có từ khóa workshop, 1-1, hỏi đáp hoặc mentor không.",,,,,,,Chưa review
-267,Phòng họp không có bảng trắng nên nhóm khó vẽ quy trình và thống nhất phân công task.,Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-269,"Đèn phòng học quá tối, em khó đọc tài liệu trong buổi hướng dẫn của mentor.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-270,"Chỗ để xe thường kín khiến em đến muộn ca sáng, ảnh hưởng lịch học thực hành.",Cơ sở vật chất,Lịch học,"Kiểm tra câu có vấn đề chính về cơ sở vật chất gây trễ ca/lỡ giờ, khiến tín hiệu lịch học lấn át không.",,,,,,,Chưa review
-272,"Phòng họp cách âm kém, tiếng ồn làm mentor và nhóm khó trao đổi về dự án.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-275,"Phần mềm họp trực tuyến chưa có trên máy phòng họp, nhóm khó tham gia hỏi đáp với mentor.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-276,Em mong mentor hướng dẫn cách trình bày báo cáo tiến độ khi có nhiều task cùng lúc.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-278,Buổi học về kiểm thử nên có thêm bài tập thực tế để nhóm áp dụng cho sản phẩm.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-281,Tài khoản công cụ chưa được cấp nên em không thể tham gia workshop thực hành.,Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-282,"Phòng họp thiếu ghế, buổi 1-1 với mentor phải dời sang khu vực ồn ào.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-283,Em mong mentor hướng dẫn cách trình bày báo cáo khi khách hàng yêu cầu cập nhật sản phẩm.,Mentor,Dự án,"Kiểm tra câu có nội dung chính là hướng dẫn/phản hồi nhưng chứa từ khóa code, task, sprint, deadline hoặc demo khiến bị nghiêng sang Dự án không.",,,,,,,Chưa review
-285,Phòng học thiếu bảng trắng nên mentor khó giải thích cách phân công task.,Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-287,"Màn hình khu vực làm việc bị nhấp nháy, em khó review code trước buổi demo.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-288,"Thang máy thường chờ lâu vào ca sáng, em nhiều lần lỡ giờ học thực hành.",Cơ sở vật chất,Lịch học,"Kiểm tra câu có vấn đề chính về cơ sở vật chất gây trễ ca/lỡ giờ, khiến tín hiệu lịch học lấn át không.",,,,,,,Chưa review
-289,"Phòng họp trực tuyến thiếu tai nghe, nhóm khó nghe mentor hướng dẫn từ xa.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-291,"Văn phòng gần phòng họp quá ồn, em khó tập trung viết báo cáo; mong mentor hỗ trợ chọn chỗ làm việc yên tĩnh.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-292,Lịch học nên có một buổi để nhóm chạy thử sản phẩm trước khi nộp.,Lịch học,Dự án,"Kiểm tra yêu cầu chính về lịch/ca/ngày nghỉ có bị từ khóa task, deadline, báo cáo hoặc dự án lấn át không.",,,,,,,Chưa review
-293,"Phần mềm cần cho bài thực hành chưa được cài trên máy, mong hỗ trợ trước buổi học.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-294,"Phòng học quá nóng vì điều hòa hỏng, em khó tập trung nghe mentor giải thích kiến thức.",Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-297,"Laptop cấp cho em hết dung lượng, không thể tải dữ liệu để hoàn thành chức năng dự án.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
-298,Phòng họp thiếu bảng trắng nên mentor khó hướng dẫn cách vẽ luồng xử lý.,Cơ sở vật chất,Mentor,"Kiểm tra vấn đề chính là phòng/thiết bị/tài khoản/phần mềm nhưng câu nhắc hoạt động mentor, workshop hoặc bài giảng không.",,,,,,,Chưa review
-299,"Chỗ để xe quá chật vào giờ học, mong sắp xếp lại để thực tập sinh không bị trễ ca.",Cơ sở vật chất,Lịch học,"Kiểm tra câu có vấn đề chính về cơ sở vật chất gây trễ ca/lỡ giờ, khiến tín hiệu lịch học lấn át không.",,,,,,,Chưa review
-300,"Thiết bị âm thanh phòng học bị rè, em không nghe rõ phần hướng dẫn về deadline và task.",Cơ sở vật chất,Dự án,"Kiểm tra vấn đề chính là cơ sở vật chất nhưng ngữ cảnh code, demo, deadline hoặc dự án lấn át không.",,,,,,,Chưa review
+16,Buổi trưa không có chỗ nào để ngả lưng nên chiều ai cũng mệt.,Cơ sở vật chất,Khác,,,,,,,Chưa review
+18,"Hôm trước mưa, nước dột xuống ngay cạnh chỗ em ngồi.",Cơ sở vật chất,Khác,,,,,,,Chưa review
+20,Lúc cả nhóm cùng cắm sạc là bị nhảy cầu dao.,Cơ sở vật chất,Khác,,,,,,,Chưa review
+26,cho em hoi tet duong lich co duoc nghi khong a,Lịch học,Khác,,,,,,,Chưa review
+28,Hôm qua em đến đúng giờ nhưng lớp đã chuyển sang buổi chiều mà không ai báo.,Lịch học,Khác,,,,,,,Chưa review
+29,"Em thích cách xếp học buổi sáng, tự làm buổi chiều như hiện tại.",Lịch học,Khác,,,,,,,Chưa review
+30,"Bắt đầu lúc 8 giờ thì sớm quá, em đi xe buýt gần một tiếng rưỡi mới tới.",Lịch học,Khác,,,,,,,Chưa review
+31,Có thể ghi hình buổi training cho bạn nào hôm đó phải lên trường không ạ?,Lịch học,Khác,,,,,,,Chưa review
+32,Tuần này xếp ba buổi liền nhau nên không còn thời gian ôn lại.,Lịch học,Khác,,,,,,,Chưa review
+33,Xin ban quản lý chốt sớm ngày 01/01 có phải đi hay không.,Lịch học,Khác,,,,,,,Chưa review
+34,Buổi thứ Ba kết thúc muộn hơn thông báo gần một tiếng.,Lịch học,Khác,,,,,,,Chưa review
+35,"Thông báo trên nhóm chat ghi 8h30, trên trang web lại ghi 9h, em không biết theo cái nào.",Lịch học,Khác,,,,,,,Chưa review
+37,"Nên dời buổi cuối tuần sang giữa tuần, thứ Sáu nhiều bạn phải về quê.",Lịch học,Khác,,,,,,,Chưa review
+38,"Các buổi được báo trước ba ngày nên em chủ động được, rất ổn.",Lịch học,Khác,,,,,,,Chưa review
+39,Có hôm chờ gần nửa tiếng mới bắt đầu vì đợi đủ người.,Lịch học,Khác,,,,,,,Chưa review
+40,Tuần thi cuối kỳ mong được giảm số buổi phải có mặt.,Lịch học,Khác,,,,,,,Chưa review
+44,"Việc chia chưa đều, có bạn ôm ba phần còn có bạn chưa có gì làm.",Dự án,Khác,,,,,,,Chưa review
+47,Em chưa rõ phần thống kê có bắt buộc trong đợt này hay không.,Dự án,Khác,,,,,,,Chưa review
+57,"Hai nhóm làm đề gần giống hệt nhau, nên đa dạng hơn ở đợt sau.",Dự án,Khác,,,,,,,Chưa review
+58,"Lần đầu em được làm một thứ có người dùng thật, thấy rất hào hứng.",Dự án,Khác,,,,,,,Chưa review
+65,"Mỗi lần hỏi thì được bảo tự tìm trên mạng, em không biết bắt đầu từ đâu.",Mentor,Cơ sở vật chất,,,,,,,Chưa review
+69,Cách anh ấy chỉ ra lỗi thẳng thắn nhưng vẫn tôn trọng tụi em.,Mentor,Khác,,,,,,,Chưa review
+70,Em ngại hỏi vì lần trước hỏi bị chê là câu cơ bản.,Mentor,Khác,,,,,,,Chưa review
+72,Nhờ được xem code cùng từng dòng mà em hiểu mình sai ở đâu.,Mentor,Dự án,,,,,,,Chưa review
+74,Cảm ơn anh đã ở lại muộn giúp nhóm em sửa lỗi hôm thứ Sáu.,Mentor,Khác,,,,,,,Chưa review
+75,"Em mong được góp ý ngay trong lúc làm, đừng đợi đến cuối sprint mới nói.",Mentor,Dự án,,,,,,,Chưa review
+76,"Có vẻ nhóm nào hỏi nhiều thì được quan tâm hơn, nhóm ít nói bị bỏ quên.",Mentor,Khác,,,,,,,Chưa review
+77,"Anh hướng dẫn giao việc rõ, nói luôn vì sao cần làm như vậy.",Mentor,Dự án,,,,,,,Chưa review
+78,"Em cần người chỉ cho cách đọc log lỗi, tự mò mất cả ngày.",Mentor,Khác,,,,,,,Chưa review
+95,Thực tập có được hỗ trợ tiền gửi xe hay ăn trưa không ạ?,Khác,Mentor,,,,,,,Chưa review
+109,Phòng lab đóng cửa sớm khiến em không kịp chạy sản phẩm trước buổi demo.,Cơ sở vật chất,Dự án,,,,,,,Chưa review
+119,"Lịch nhận task chưa phù hợp với ca học, mong nhóm điều chỉnh thời gian phân công.",Lịch học,Dự án,,,,,,,Chưa review
+126,"Laptop dùng chung không đủ cấu hình chạy sản phẩm, mong cấp máy phù hợp cho buổi demo.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+130,Em mong đổi ca học để tham dự workshop hướng dẫn cách viết báo cáo.,Lịch học,Mentor,,,,,,,Chưa review
+132,Mentor có thể hướng dẫn cách chuẩn bị báo cáo kiểm thử sau mỗi chức năng không?,Mentor,Dự án,,,,,,,Chưa review
+137,"Buổi 1-1 thường được xếp trong ca học, mong thống nhất lịch hẹn với mentor.",Lịch học,Mentor,,,,,,,Chưa review
+148,Em mong có thêm buổi thực hành công nghệ để áp dụng vào chức năng đang code.,Mentor,Dự án,,,,,,,Chưa review
+151,Mentor hướng dẫn cách chia task rõ hơn để nhóm theo kịp deadline sprint.,Mentor,Dự án,,,,,,,Chưa review
+152,Em mong mentor review code sớm để kịp sửa chức năng trước buổi demo.,Mentor,Dự án,,,,,,,Chưa review
+153,Em muốn mentor góp ý bản trình bày demo để cải thiện kỹ năng thuyết trình sản phẩm.,Mentor,Dự án,,,,,,,Chưa review
+155,Em mong có workshop hướng dẫn Jira để biết cách cập nhật task và tiến độ.,Mentor,Dự án,,,,,,,Chưa review
+161,Mentor có thể hướng dẫn cách báo cáo tiến độ và chuẩn bị nội dung cho buổi daily không?,Mentor,Dự án,,,,,,,Chưa review
+163,"Phản hồi về sản phẩm đến sau deadline, em mong mentor review bản demo sớm hơn.",Mentor,Dự án,,,,,,,Chưa review
+164,"Buổi onboarding chưa hướng dẫn quy trình giao việc, nhờ mentor giới thiệu cách nhận task.",Mentor,Dự án,,,,,,,Chưa review
+165,Em mong mentor hướng dẫn cách chuẩn bị nội dung báo cáo sau khi hoàn thành task.,Mentor,Dự án,,,,,,,Chưa review
+166,Em mong được hướng dẫn cách đọc log lỗi trước khi tự sửa chức năng.,Mentor,Dự án,,,,,,,Chưa review
+169,"Mentor giúp em hiểu yêu cầu khách hàng, nhưng em cần thêm ví dụ để hoàn thành task.",Mentor,Dự án,,,,,,,Chưa review
+172,Mentor có thể giải đáp cách chuẩn bị demo và trình bày sản phẩm cho khách hàng không?,Mentor,Dự án,,,,,,,Chưa review
+174,Em cần mentor nhận xét biểu mẫu báo cáo để biết cách trình bày tiến độ đúng chuẩn.,Mentor,Dự án,,,,,,,Chưa review
+175,"Buổi 1-1 thường bị trùng lịch học, mong sắp xếp giờ trao đổi phù hợp hơn.",Mentor,Lịch học,,,,,,,Chưa review
+176,Mentor có thể hướng dẫn cách viết test cho task trước khi nhóm đưa chức năng lên demo?,Mentor,Dự án,,,,,,,Chưa review
+177,Em mong được đào tạo cách dùng công cụ và Jira trước khi bắt đầu sprint mới.,Mentor,Dự án,,,,,,,Chưa review
+181,Nhận xét cuối sprint nên chỉ rõ kỹ năng cần cải thiện và task phù hợp tiếp theo.,Mentor,Dự án,,,,,,,Chưa review
+182,Em muốn có thêm workshop hướng dẫn cách viết báo cáo tiến độ dự án.,Mentor,Dự án,,,,,,,Chưa review
+185,Em mong mentor góp ý cách trình bày kết quả kiểm thử trong báo cáo cuối sprint.,Mentor,Dự án,,,,,,,Chưa review
+186,Em cần được hướng dẫn cách kiểm thử sản phẩm trước khi gửi khách hàng review.,Mentor,Dự án,,,,,,,Chưa review
+191,Mentor nên thống nhất cách đánh giá báo cáo và sản phẩm giữa các nhóm.,Mentor,Dự án,,,,,,,Chưa review
+192,Em mong có tài liệu hướng dẫn công nghệ để tự học trước khi nhận task mới.,Mentor,Dự án,,,,,,,Chưa review
+194,Mentor có thể góp ý cách viết yêu cầu chức năng để nhóm tránh sửa code nhiều lần không?,Mentor,Dự án,,,,,,,Chưa review
+198,"Buổi hỏi đáp về khách hàng thường trùng ca học, mong chuyển sang khung giờ khác.",Mentor,Dự án,,,,,,,Chưa review
+199,Em mong mentor giải thích cách ưu tiên task khi khối lượng công việc tăng cao.,Mentor,Dự án,,,,,,,Chưa review
+201,"Lịch học ca chiều trùng buổi họp dự án, mong đổi sang ca sáng để kịp deadline.",Lịch học,Dự án,,,,,,,Chưa review
+202,"Thời khóa biểu tuần này quá dày, em khó hoàn thành task đúng hạn nộp.",Lịch học,Dự án,,,,,,,Chưa review
+203,Lịch nghỉ chưa được thông báo nên nhóm vẫn phân công việc vào ngày nghỉ.,Lịch học,Dự án,,,,,,,Chưa review
+206,Lịch học nên tránh ngày hạn nộp báo cáo để nhóm có thời gian hoàn thành dự án.,Lịch học,Dự án,,,,,,,Chưa review
+209,"Lịch đổi ca chưa thông báo rõ, em đến nhầm giờ và lỡ buổi hướng dẫn Jira.",Lịch học,Dự án,,,,,,,Chưa review
+212,"Lịch nghỉ lễ chưa rõ nên nhóm khó chốt deadline sprint, mong cập nhật sớm.",Lịch học,Dự án,,,,,,,Chưa review
+213,Em muốn đổi sang ca chiều vì buổi sáng có lịch làm việc và họp dự án.,Lịch học,Dự án,,,,,,,Chưa review
+214,Lịch học nên gửi trước một tuần để em sắp xếp buổi 1-1 với mentor.,Lịch học,Mentor,,,,,,,Chưa review
+215,"Giờ học thực hành bị trùng buổi demo, mong chuyển buổi để khách hàng vẫn tham dự được.",Lịch học,Dự án,,,,,,,Chưa review
+216,"Lịch làm việc tuần tới thay đổi liên tục, em khó dành thời gian hoàn thành task.",Lịch học,Dự án,,,,,,,Chưa review
+219,"Thời khóa biểu có hai buổi kiến thức giống nhau, mong thay một buổi bằng workshop thực hành.",Lịch học,Mentor,,,,,,,Chưa review
+220,Em mong lịch nghỉ giữa các buổi rõ hơn để kịp cập nhật báo cáo tiến độ dự án.,Lịch học,Dự án,,,,,,,Chưa review
+224,Lịch học tuần thi nên giảm bớt vì khối lượng task dự án vẫn đang cao.,Lịch học,Dự án,,,,,,,Chưa review
+225,Em xin đổi lịch học vì buổi chiều phải tham gia buổi hỏi đáp với mentor.,Lịch học,Mentor,,,,,,,Chưa review
+228,Thời khóa biểu nên tránh buổi demo khách hàng để cả nhóm có thể tham gia.,Lịch học,Dự án,,,,,,,Chưa review
+232,Em muốn đổi lịch nghỉ để tham gia buổi họp chốt yêu cầu với khách hàng.,Lịch học,Dự án,,,,,,,Chưa review
+233,Lịch học nên cố định theo tuần để nhóm chủ động phân công task và deadline.,Lịch học,Dự án,,,,,,,Chưa review
+235,Em mong được hướng dẫn cách chấm công trên phần mềm khi tham gia workshop bên ngoài.,Cơ sở vật chất,Mentor,,,,,,,Chưa review
+238,"Thời khóa biểu chưa ghi rõ giờ bắt đầu, em thường đến muộn phần hướng dẫn task.",Lịch học,Dự án,,,,,,,Chưa review
+239,"Lịch học tuần này trùng hai buổi 1-1, mong sắp xếp lại với mentor.",Lịch học,Mentor,,,,,,,Chưa review
+240,Em mong được báo lịch nghỉ sớm để nhóm điều chỉnh tiến độ sprint.,Lịch học,Dự án,,,,,,,Chưa review
+242,Buổi học bù nên tránh hạn nộp báo cáo để em có thời gian hoàn thiện nội dung.,Lịch học,Dự án,,,,,,,Chưa review
+244,Em cần lịch làm việc rõ ràng hơn để cân đối giờ học và khối lượng task.,Lịch học,Dự án,,,,,,,Chưa review
+246,Lịch học thay đổi liên tục làm em lỡ buổi onboarding về quy trình dự án.,Lịch học,Dự án,,,,,,,Chưa review
+251,"Task kiểm thử thiếu dữ liệu mẫu nên em chưa đánh giá được chất lượng chức năng, mong mentor hướng dẫn.",Dự án,Mentor,,,,,,,Chưa review
+252,"Máy tính phòng họp chạy chậm, nhóm không kịp sửa code trước buổi demo.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+254,"Ghế khu vực làm việc bị lung lay, mong sửa trước lịch onboarding tuần tới.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+255,Màn hình phòng lab bị mờ nên em khó đọc bài giảng của mentor.,Cơ sở vật chất,Mentor,,,,,,,Chưa review
+256,"Điều hòa phòng họp quá lạnh, nhóm khó tập trung trao đổi yêu cầu dự án.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+257,Em mong đổi giờ làm để tham gia buổi review code cùng mentor và nhóm.,Lịch học,Mentor,,,,,,,Chưa review
+258,"Bàn phím ở chỗ ngồi bị liệt phím, ảnh hưởng việc viết code đúng deadline.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+259,Phòng học thiếu máy chiếu nên mentor khó trình bày giáo trình cho cả nhóm.,Cơ sở vật chất,Mentor,,,,,,,Chưa review
+260,"Tài khoản phần mềm chưa được cấp, em không thể làm bài tập thực hành trên máy công ty.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+262,"Bàn ghế khu vực mentor hướng dẫn đã cũ, mong thay để buổi 1-1 thoải mái hơn.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+264,"Chỗ ngồi gần cửa rất ồn, em khó nghe mentor giải thích kiến thức trong giờ học.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+265,Mentor có thể gửi bài tập code mẫu để em luyện trước buổi review chức năng?,Mentor,Dự án,,,,,,,Chưa review
+266,Lịch làm việc thay đổi khiến em khó tham gia buổi thực hành với mentor.,Lịch học,Mentor,,,,,,,Chưa review
+267,Phòng họp không có bảng trắng nên nhóm khó vẽ quy trình và thống nhất phân công task.,Cơ sở vật chất,Dự án,,,,,,,Chưa review
+269,"Đèn phòng học quá tối, em khó đọc tài liệu trong buổi hướng dẫn của mentor.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+270,"Chỗ để xe thường kín khiến em đến muộn ca sáng, ảnh hưởng lịch học thực hành.",Cơ sở vật chất,Lịch học,,,,,,,Chưa review
+272,"Phòng họp cách âm kém, tiếng ồn làm mentor và nhóm khó trao đổi về dự án.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+275,"Phần mềm họp trực tuyến chưa có trên máy phòng họp, nhóm khó tham gia hỏi đáp với mentor.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+276,Em mong mentor hướng dẫn cách trình bày báo cáo tiến độ khi có nhiều task cùng lúc.,Mentor,Dự án,,,,,,,Chưa review
+278,Buổi học về kiểm thử nên có thêm bài tập thực tế để nhóm áp dụng cho sản phẩm.,Mentor,Dự án,,,,,,,Chưa review
+281,Tài khoản công cụ chưa được cấp nên em không thể tham gia workshop thực hành.,Cơ sở vật chất,Mentor,,,,,,,Chưa review
+282,"Phòng họp thiếu ghế, buổi 1-1 với mentor phải dời sang khu vực ồn ào.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+283,Em mong mentor hướng dẫn cách trình bày báo cáo khi khách hàng yêu cầu cập nhật sản phẩm.,Mentor,Dự án,,,,,,,Chưa review
+285,Phòng học thiếu bảng trắng nên mentor khó giải thích cách phân công task.,Cơ sở vật chất,Dự án,,,,,,,Chưa review
+287,"Màn hình khu vực làm việc bị nhấp nháy, em khó review code trước buổi demo.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+288,"Thang máy thường chờ lâu vào ca sáng, em nhiều lần lỡ giờ học thực hành.",Cơ sở vật chất,Lịch học,,,,,,,Chưa review
+289,"Phòng họp trực tuyến thiếu tai nghe, nhóm khó nghe mentor hướng dẫn từ xa.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+291,"Văn phòng gần phòng họp quá ồn, em khó tập trung viết báo cáo; mong mentor hỗ trợ chọn chỗ làm việc yên tĩnh.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+292,Lịch học nên có một buổi để nhóm chạy thử sản phẩm trước khi nộp.,Lịch học,Dự án,,,,,,,Chưa review
+293,"Phần mềm cần cho bài thực hành chưa được cài trên máy, mong hỗ trợ trước buổi học.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+294,"Phòng học quá nóng vì điều hòa hỏng, em khó tập trung nghe mentor giải thích kiến thức.",Cơ sở vật chất,Mentor,,,,,,,Chưa review
+297,"Laptop cấp cho em hết dung lượng, không thể tải dữ liệu để hoàn thành chức năng dự án.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
+298,Phòng họp thiếu bảng trắng nên mentor khó hướng dẫn cách vẽ luồng xử lý.,Cơ sở vật chất,Mentor,,,,,,,Chưa review
+299,"Chỗ để xe quá chật vào giờ học, mong sắp xếp lại để thực tập sinh không bị trễ ca.",Cơ sở vật chất,Lịch học,,,,,,,Chưa review
+300,"Thiết bị âm thanh phòng học bị rè, em không nghe rõ phần hướng dẫn về deadline và task.",Cơ sở vật chất,Dự án,,,,,,,Chưa review
