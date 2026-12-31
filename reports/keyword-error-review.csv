@@ -1,4 +1,4 @@
-﻿id,input,expected_topic,predicted_topic,goi_y_nguyen_nhan_so_bo,nguoi_1_nguyen_nhan,nguoi_1_nhan_chuan_hop_ly,nguoi_1_de_xuat,nguoi_2_nguyen_nhan,nguoi_2_nhan_chuan_hop_ly,nguoi_2_de_xuat,trang_thai_doi_chieu
+﻿id,input,expected_topic,predicted_topic,nguoi_1_nguyen_nhan,nguoi_1_nhan_chuan_hop_ly,nguoi_1_de_xuat,nguoi_2_nguyen_nhan,nguoi_2_nhan_chuan_hop_ly,nguoi_2_de_xuat,trang_thai_doi_chieu
 16,Buổi trưa không có chỗ nào để ngả lưng nên chiều ai cũng mệt.,Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
 18,"Hôm trước mưa, nước dột xuống ngay cạnh chỗ em ngồi.",Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
 20,Lúc cả nhóm cùng cắm sạc là bị nhảy cầu dao.,Cơ sở vật chất,Khác,Kiểm tra vấn đề thiết bị/không gian có được mô tả bằng hậu quả hoặc cách nói đời thường thay vì từ khóa trực tiếp không.,,,,,,,Chưa review
