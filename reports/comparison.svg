@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">So sánh Keyword v2 và LLM trên tập test 92 câu</title>
+  <desc id="desc">Accuracy end-to-end: Keyword v2 79,35%, LLM 75%. Macro-F1: Keyword v2 79,25%, LLM 78,90%. Sáu request LLM lỗi được tính không đúng trong mẫu số.</desc>
+  <style>
+    text { font-family: Arial, "DejaVu Sans", sans-serif; fill: #172033; }
+    .title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 14px; fill: #536078; }
+    .axis { font-size: 13px; fill: #536078; }
+    .metric { font-size: 16px; font-weight: 700; }
+    .value { font-size: 14px; font-weight: 700; }
+    .legend { font-size: 14px; }
+    .note { font-size: 12px; fill: #334155; }
+  </style>
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="56" y="48" class="title">So sánh chất lượng phân loại</text>
+  <text x="56" y="74" class="subtitle">Cùng tập test phân tầng 92 câu · lỗi request LLM tính là không đúng</text>
+
+  <rect x="610" y="98" width="16" height="16" rx="3" fill="#64748b"/>
+  <text x="635" y="111" class="legend">Keyword v2</text>
+  <rect x="770" y="98" width="16" height="16" rx="3" fill="#2563eb"/>
+  <text x="795" y="111" class="legend">LLM</text>
+
+  <line x1="205" y1="430" x2="870" y2="430" stroke="#94a3b8" stroke-width="1.5"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="205" y1="370" x2="870" y2="370"/>
+    <line x1="205" y1="310" x2="870" y2="310"/>
+    <line x1="205" y1="250" x2="870" y2="250"/>
+    <line x1="205" y1="190" x2="870" y2="190"/>
+    <line x1="205" y1="130" x2="870" y2="130"/>
+  </g>
+  <g class="axis" text-anchor="end">
+    <text x="190" y="435">0%</text>
+    <text x="190" y="375">20%</text>
+    <text x="190" y="315">40%</text>
+    <text x="190" y="255">60%</text>
+    <text x="190" y="195">80%</text>
+    <text x="190" y="135">100%</text>
+  </g>
+
+  <text x="84" y="257" class="metric">Accuracy</text>
+  <rect x="290" y="191.95" width="145" height="238.05" rx="7" fill="#64748b"/>
+  <text x="362.5" y="181" class="value" text-anchor="middle">79,35%</text>
+  <rect x="455" y="205" width="145" height="225" rx="7" fill="#2563eb"/>
+  <text x="527.5" y="194" class="value" text-anchor="middle">75,00%</text>
+
+  <text x="84" y="357" class="metric">Macro-F1</text>
+  <rect x="630" y="192.25" width="100" height="237.75" rx="7" fill="#64748b"/>
+  <text x="680" y="181" class="value" text-anchor="middle">79,25%</text>
+  <rect x="750" y="193.3" width="100" height="236.7" rx="7" fill="#2563eb"/>
+  <text x="800" y="182" class="value" text-anchor="middle">78,90%</text>
+
+  <text x="362.5" y="462" class="axis" text-anchor="middle">Keyword v2</text>
+  <text x="527.5" y="462" class="axis" text-anchor="middle">LLM</text>
+  <text x="680" y="462" class="axis" text-anchor="middle">Keyword v2</text>
+  <text x="800" y="462" class="axis" text-anchor="middle">LLM</text>
+
+  <rect x="56" y="492" width="848" height="42" rx="7" fill="#eff6ff"/>
+  <text x="74" y="518" class="note">End-to-end: Keyword v2 hơn 4,35 điểm % Accuracy và 0,35 điểm % Macro-F1; LLM có 6/92 request lỗi.</text>
+</svg>
