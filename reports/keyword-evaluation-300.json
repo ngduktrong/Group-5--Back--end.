@@ -8,8 +8,8 @@
   "keyword_file_sha256": "35f82071e535ed1c4fe46ac6177d04b979551b3924da2ea905b10f92fbef1609",
   "accuracy": 0.6,
   "macro_f1": 0.6065510714855951,
-  "elapsed_seconds": 0.016860041010659188,
-  "average_seconds_per_sample": 5.6200136702197296e-05,
+  "elapsed_seconds": 0.017072040995117277,
+  "average_seconds_per_sample": 5.690680331705759e-05,
   "per_topic": {
     "Dự án": {
       "support": 60,
